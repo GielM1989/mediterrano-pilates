@@ -1422,6 +1422,33 @@ footer a{white-space:nowrap}
 .cookie-btn.decline:hover{background:#fff;color:#22261F}
 .cookie-actions .cookie-btn{min-width:150px;text-align:center}
 </style>
+<style id="garantie-css">.hero{padding-bottom:72px}
+.gF{display:flex;gap:18px;align-items:center;margin-top:26px;background:rgba(245,238,224,.06);border:1px solid rgba(245,238,224,.14);border-left:3px solid var(--ochre);border-radius:18px;padding:16px 22px 16px 16px;max-width:560px}
+.gF img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:center 20%;flex:none;border:2px solid var(--ochre)}
+.gF-q{font-family:'Fraunces',serif;font-style:italic;font-size:1.2rem;line-height:1.38;color:var(--cream);max-width:none}
+.gF-q b{font-weight:600;color:var(--ochre)}
+.gF-n{margin-top:6px;font-size:.8rem;font-weight:600;color:rgba(247,243,232,.62)}
+@media(max-width:860px){.gF{padding:13px 14px 13px 12px}.gF img{width:50px;height:50px}.gF-q{font-size:1rem}}
+.mbr{display:none}
+.gA{margin-top:52px;background:var(--cream);color:var(--ink);border-radius:24px;box-shadow:0 30px 60px -30px rgba(0,0,0,.55);overflow:hidden}
+.gA-top{padding:26px 32px 0;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.gA-k{display:inline-flex;align-items:center;gap:8px;background:var(--terra-2);color:#fff;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;padding:8px 16px 8px 13px;border-radius:999px;box-shadow:0 8px 20px -10px rgba(180,85,46,.7)}
+.gA-h{font-size:1.75rem;font-weight:800;letter-spacing:-.025em;line-height:1.12}
+.gA-h .fx{color:var(--terra-2)}
+.gA-sub{display:none}
+.gA-tl{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:22px 32px 24px;position:relative}
+.gA-tl:before{content:"";position:absolute;left:52px;right:calc(25% + 10px);top:41px;border-top:2px dashed #D3C29E}
+.gA-tl li{position:relative;display:flex;flex-direction:column;gap:3px}
+.gA-tl .n{width:38px;height:38px;border-radius:50%;background:var(--green);color:var(--ochre);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px;position:relative;z-index:1;box-shadow:0 0 0 6px var(--cream)}
+.gA-tl b{font-size:1.02rem;line-height:1.25}
+.gA-tl .d{font-size:.88rem;color:#5b6157;line-height:1.4}
+.gA-end{display:flex;align-items:center;gap:14px;background:var(--terra-2);color:#fff;padding:16px 32px}
+.gA-end p{max-width:none;font-size:1.02rem}.gA-note{display:block;font-size:.84rem;opacity:.88;margin-top:2px}.gA-end b{font-weight:800}
+.gA-ic{width:38px;height:38px;border-radius:50%;background:#fff;color:var(--terra-2);display:flex;align-items:center;justify-content:center;flex:none}
+@media(max-width:860px){.mbr{display:inline}.gA-top{padding:22px 20px 0;display:block}.gA-k{font-size:.72rem}.gA-h{font-size:1.42rem;margin-top:12px}
+.gA-tl{grid-template-columns:1fr;gap:16px;padding:20px 20px 22px}.gA-tl:before{left:38px;right:auto;top:40px;bottom:60px;border-top:none;border-left:2px dashed #D3C29E}
+.gA-tl li{padding-left:54px;min-height:38px}.gA-tl .n{position:absolute;left:0;top:0;margin:0}.gA-end{padding:16px 20px;align-items:flex-start}}
+.gm-b{color:var(--ochre);font-weight:800}</style>
 </head>
 <body>
 
@@ -1479,6 +1506,8 @@ footer a{white-space:nowrap}
         <a class="btn btn-wa hero-wa js-wa" href="#" hidden data-wa-loc="hero"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0012.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.9-4.45 9.91-9.91a9.82 9.82 0 00-2.9-7.02zm-7.01 15.24h-.01a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.39c0-4.54 3.7-8.23 8.24-8.23a8.2 8.2 0 015.82 2.42 8.18 8.18 0 012.41 5.82c-.01 4.54-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43-.14-.01-.31-.01-.47-.01-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.06 0 1.21.88 2.38 1.01 2.55.12.16 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.68-1.18.2-.58.2-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg><span>Ou posez-nous la question sur WhatsApp</span></a>
       </div>
       <p class="hero-proof"><b>Maquette gratuite en 24 heures</b> · Sans engagement · Dès 50 paires · <a class="hero-link4" href="#que-cambia">Voici ce que cela vous rapporte ↓</a></p>
+      <div class="gF"><img src="../images/sobre-mi.jpg" alt="Giel Mallens, fondateur de Mediterrano Pilates" width="64" height="64">
+      <div><p class="gF-q">« Ce que vous validez sur la photo <b>est exactement ce que vous recevez.</b> Et s’il y a malgré tout un défaut de fabrication, je le refais gratuitement. »</p><p class="gF-n">Giel Mallens, fondateur et votre interlocuteur attitré</p></div></div>
     </div>
     <div class="hero-visual">
       <span class="badge b1">Votre marque à l'accueil</span>
@@ -1487,6 +1516,11 @@ footer a{white-space:nowrap}
       </div>
     </div>
   </div>
+<div class="wrap"><div class="gA" id="garantie">
+<div class="gA-top"><span class="gA-k"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.6-3.4 8-8 9-4.6-1-8-4.4-8-9V6z"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8"/></svg>Garantie Mediterrano</span><h3 class="gA-h">Livré exactement <br class="mbr"><span class="fx">comme vous le voulez.</span></h3></div>
+<ol class="gA-tl"><li><span class="n">1</span><b>Vous validez le design</b><span class="d">chaque détail ajusté ensemble</span></li><li><span class="n">2</span><b>Une photo à chaque étape</b><span class="d">vos chaussettes prennent forme</span></li><li><span class="n">3</span><b>Vous validez l’échantillon</b><span class="d">vous donnez votre accord</span></li><li><span class="n">4</span><b>Puis, la commande</b><span class="d">jamais sans votre accord</span></li></ol>
+<div class="gA-end"><span class="gA-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 11-2.4-5.7"/><path d="M20 4v5h-5"/></svg></span><p><b>Un défaut de fabrication malgré tout ?</b> Nous le refaisons gratuitement. 100 % gratuit.<span class="gA-note">Confirmé noir sur blanc dans votre confirmation de commande officielle.</span></p></div>
+</div></div>
 </header>
 <!-- MP-JANUARI:start (tijdelijk, verdwijnt vanzelf op 16-12-2026) -->
 <section class="sheet cream" id="januari">
@@ -1940,7 +1974,7 @@ footer a{white-space:nowrap}
       <p class="risk-title">Vous ne payez rien avant d'avoir validé :</p>
       <ul class="points">
         <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Maquette gratuite, sans aucun engagement</li>
-        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Vous ne commandez qu'après avoir validé le design</li>
+        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b class="gm-b">Garantie Mediterrano :</b> livré exactement comme vous l’avez validé, ou nous le refaisons gratuitement</span></li>
         <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Une chaussette échantillon avec votre logo, quand vous le souhaitez</li>
         <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Livraison gratuite, sans frais cachés</li>
         <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Réponse personnelle sous 24 heures</li>
