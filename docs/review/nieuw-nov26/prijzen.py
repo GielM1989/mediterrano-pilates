@@ -49,7 +49,7 @@ def run(lg, files=None):
     c = CFG[lg]; pr = re.compile(c['price']); changed = {}
     if not files and c['dirs'] is None:
         files = [f for f in glob.glob(os.path.join(SITE, '**', 'index.html'), recursive=True)
-                 if not re.match(r'(en|de|nl|fr|it)/', os.path.relpath(f, SITE))]
+                 if not re.match(r'(en|de|nl|fr|it|pt)/', os.path.relpath(f, SITE))]
     files = files or [f for d in c['dirs'] for f in glob.glob(os.path.join(SITE, d, '**', 'index.html'), recursive=True)]
     for f in files:
         t = open(f, encoding='utf-8').read(); out = []; pos = 0; n = 0
