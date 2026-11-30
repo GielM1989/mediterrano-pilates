@@ -59,7 +59,7 @@ if 'hreflang="pt"' not in s:
 # llms.txt
 p = os.path.join(ROOT, "site/llms.txt"); s = open(p, encoding="utf-8").read()
 if "## Português" not in s:
-    ent = ("A Mediterrano Pilates é a parceira dos estúdios de pilates e yoga para os seus produtos personalizados. Personalizamos meias antiderrapantes, "
+    ent = ("A Mediterrano Pilates é o parceiro dos estúdios de pilates e yoga para os seus produtos personalizados. Personalizamos meias antiderrapantes, "
            "toalhas para reformer, copos térmicos e tote bags com o logótipo do seu estúdio, para que os venda aos seus alunos. Meias antiderrapantes "
            "a partir de 50 pares, mockup gratuito em 24 horas, envio gratuito para toda a Europa (Portugal incluído). Trabalhamos a partir de Espanha "
            "com estúdios de toda a Europa e de fora dela. Marca da Ecomtierra Group SL (Espanha).\n\n")
