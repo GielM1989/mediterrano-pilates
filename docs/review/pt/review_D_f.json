@@ -1,0 +1,191 @@
+[
+ {
+  "page": "home",
+  "line": 20,
+  "old": "volto a fazê-lo sem qualquer custo",
+  "new": "refaço o produto sem qualquer custo",
+  "why": "\"fazê-lo\" verwijst grammaticaal naar \"defeito\": je maakt het defect opnieuw"
+ },
+ {
+  "page": "home",
+  "line": 35,
+  "old": "Refazemo-lo gratuitamente. Sem qualquer custo.",
+  "new": "Refazemos o produto, sem qualquer custo.",
+  "why": "\"-lo\" verwijst naar \"defeito\"; bovendien dubbel (gratuitamente + sem qualquer custo)"
+ },
+ {
+  "page": "home",
+  "line": 125,
+  "old": "antes de ser enviado",
+  "new": "antes de ser enviada",
+  "why": "geslacht: verwijst naar \"a sua encomenda\""
+ },
+ {
+  "page": "home",
+  "line": 129,
+  "old": "especialmente no Reformer",
+  "new": "especialmente no reformer",
+  "why": "inconsistent hoofdletter; overal elders \"reformer\""
+ },
+ {
+  "page": "home",
+  "line": 135,
+  "old": "que permanece bem fixa",
+  "new": "que a mantém bem fixa",
+  "why": "\"verso\" is mannelijk; \"fixa\" moet op de toalha slaan"
+ },
+ {
+  "page": "home",
+  "line": 181,
+  "old": "profissionais de impressão",
+  "new": "profissionais da impressão",
+  "why": "vaste formule elders: \"a referência dos profissionais da impressão\""
+ },
+ {
+  "page": "_common",
+  "line": 77,
+  "old": "profissionais de impressão",
+  "new": "profissionais da impressão",
+  "why": "consistent met de vaste formule elders"
+ },
+ {
+  "page": "fisio",
+  "line": 73,
+  "old": "profissionais de impressão",
+  "new": "profissionais da impressão",
+  "why": "consistent met de vaste formule elders"
+ },
+ {
+  "page": "b_calze",
+  "line": 12,
+  "old": "com a regulamento europeu REACH",
+  "new": "com o regulamento europeu REACH",
+  "why": "geslacht: \"o regulamento\""
+ },
+ {
+  "page": "b_calze",
+  "line": 18,
+  "old": "com a regulamento europeu REACH",
+  "new": "com o regulamento europeu REACH",
+  "why": "geslacht: \"o regulamento\""
+ },
+ {
+  "page": "b_fatturato",
+  "line": 13,
+  "old": "Bain & Company/Harvard",
+  "new": "Bain & Company / Harvard",
+  "why": "bronvermelding overal elders met spaties"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 6,
+  "old": "a atenção do professor",
+  "new": "a atenção do instrutor",
+  "why": "site gebruikt \"instrutor\" (home, b_vendere); \"professor\" klinkt als schoolles"
+ },
+ {
+  "page": "chisiamo",
+  "line": 8,
+  "old": "mas considero-a uma disciplina de grande beleza.",
+  "new": "mas é uma disciplina de grande beleza.",
+  "why": "\"o pilates\" is mannelijk; \"considero-a\" klopt niet met het antecedent"
+ },
+ {
+  "page": "fisio",
+  "line": 8,
+  "old": "para propor aos seus pacientes na receção",
+  "new": "para vender aos seus pacientes na receção",
+  "why": "\"propor\" is italianisme (proporre); pagina pleit zelf voor \"vender, não oferecer\""
+ },
+ {
+  "page": "fisio",
+  "line": 11,
+  "old": "para propor aos seus pacientes na receção",
+  "new": "para vender aos seus pacientes na receção",
+  "why": "italianisme \"propor\"; zie r. 8"
+ },
+ {
+  "page": "fisio",
+  "line": 17,
+  "old": "para que os possa propor aos seus alunos",
+  "new": "para que os possa vender aos seus alunos",
+  "why": "italianisme \"propor\"; elders op de site \"para que os possa vender\""
+ },
+ {
+  "page": "fisio",
+  "line": 14,
+  "old": "respetiva ordem profissional",
+  "new": "respetiva Ordem profissional",
+  "why": "inconsistent: elders \"Ordem profissional\" met hoofdletter"
+ },
+ {
+  "page": "fisio",
+  "line": 66,
+  "old": "junto da sua ordem profissional",
+  "new": "junto da sua Ordem profissional",
+  "why": "inconsistent: elders \"Ordem profissional\" met hoofdletter"
+ },
+ {
+  "page": "tote",
+  "line": 7,
+  "old": "Preço de aquisição",
+  "new": "Preço de compra",
+  "why": "vaste term op de site (prezzi, tabellen): \"preço de compra\""
+ },
+ {
+  "page": "tumbler",
+  "line": 7,
+  "old": "Preço de aquisição",
+  "new": "Preço de compra",
+  "why": "vaste term op de site: \"preço de compra\""
+ },
+ {
+  "page": "tote",
+  "line": 24,
+  "old": "Porque é que deve propor uma tote bag",
+  "new": "Porque é que vale a pena vender uma tote bag",
+  "why": "\"propor\" is italianisme; \"deve\" klinkt opdringerig"
+ },
+ {
+  "page": "telo",
+  "line": 4,
+  "old": "Calma é a toalha",
+  "new": "A Calma é a toalha",
+  "why": "productnaam krijgt in PT-PT een lidwoord (vgl. \"Com a Calma\" r. 12); zonder lidwoord leest \"Calma é\" als bijvoeglijk naamwoord"
+ },
+ {
+  "page": "telo",
+  "line": 5,
+  "old": "Calma é uma toalha",
+  "new": "A Calma é uma toalha",
+  "why": "idem, lidwoord bij productnaam"
+ },
+ {
+  "page": "mockup",
+  "line": 18,
+  "old": "alterações à cor, dimensão e posição",
+  "new": "alterações à cor, à dimensão e à posição",
+  "why": "PT-PT herhaalt het voorzetsel+lidwoord in de opsomming"
+ },
+ {
+  "page": "prezzi",
+  "line": 33,
+  "old": "com envio gratuito incluído",
+  "new": "com envio gratuito",
+  "why": "dubbel: gratuito + incluído"
+ },
+ {
+  "page": "prezzi",
+  "line": 36,
+  "old": "e margem após dedução do IVA de meias antiderrapantes",
+  "new": "e margem, deduzido o IVA, das meias antiderrapantes",
+  "why": "dubbelzinnig: leest als \"IVA de meias\""
+ },
+ {
+  "page": "yoga",
+  "line": 36,
+  "old": "é o aluno com a mensalidade, aquele que se sente em casa,",
+  "new": "é o aluno habitual, aquele que se sente em casa,",
+  "why": "vertaald (allievo con l'abbonamento); klinkt onnatuurlijk"
+ }
+]

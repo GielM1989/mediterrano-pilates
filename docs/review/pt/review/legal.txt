@@ -1,0 +1,91 @@
+1	Aviso legal, privacidade e condições · Mediterrano Pilates
+2	← Voltar ao site
+3	Informações legais
+4	Para nós, a transparência é tão importante como a qualidade dos nossos produtos. Aqui, poderá saber quem somos, como tratamos os seus dados e quais as condições em que trabalhamos.
+5	Informação prestada nos termos do artigo 10.º da lei espanhola 34/2002 (LSSI-CE), que transpõe a Diretiva 2000/31/CE sobre o comércio eletrónico (transposta em Portugal pelo Decreto-Lei n.º 7/2004, de 7 de janeiro, na sua redação atual)
+6	Este site,
+7	mediterranopilates.com
+8	, é gerido por:
+9	Denominação social:
+10	Sede social:
+11	Calle Luis Santangel 20, piso 4, puerta 13, 46005 Valencia, Espanha
+12	CIF (número de identificação fiscal espanhol):
+13	B24923328
+14	Registo Comercial:
+15	inscrita no Registo Comercial de Valência (Registro Mercantil de Valencia), folha V-230506, inscrição 1
+16	E-mail:
+17	Telefone:
+18	A Mediterrano Pilates é uma marca da Ecomtierra Group SL. Trabalhamos a partir de Espanha e fornecemos produtos personalizados a clientes profissionais (estúdios de pilates, yoga e barre e clínicas de fisioterapia) em Portugal, no resto da Europa e fora dela.
+19	Alojamento
+20	O site está alojado na Netlify, Inc., 101 2nd Street, São Francisco, CA 94105, Estados Unidos (netlify.com).
+21	Propriedade intelectual
+22	Todos os conteúdos deste site (textos, imagens, nome comercial, logótipos) pertencem à Ecomtierra Group SL ou são utilizados com a autorização dos respetivos titulares. Não podem ser reproduzidos sem consentimento prévio por escrito.
+23	Nos termos do Regulamento Geral sobre a Proteção de Dados (RGPD, UE 2016/679) e da lei espanhola LOPDGDD
+24	Quem é o responsável pelo tratamento?
+25	A Ecomtierra Group SL (Mediterrano Pilates), que pode ser contactada através do endereço hola@mediterranopilates.com.
+26	Que dados recolhemos e porquê?
+27	Através do nosso formulário de pedido, recolhemos o seu nome, o seu endereço de e-mail, o nome do seu estúdio, os produtos que lhe interessam, a sua mensagem, o logótipo que carregar e, se desejar, a sua conta do Instagram e o seu número de telefone. Utilizamos estes dados apenas para:
+28	responder ao seu pedido e enviar-lhe um mockup e um orçamento;
+29	manter-nos em contacto consigo relativamente a uma possível colaboração;
+30	emitir orçamentos, encomendas e faturas e cumprir as nossas obrigações contabilísticas e fiscais, caso seja efetuada uma encomenda.
+31	As bases jurídicas são as medidas pré-contratuais adotadas a seu pedido (art. 6.1.b do RGPD), a execução do contrato e as nossas obrigações legais (art. 6.1.b e 6.1.c), bem como o nosso interesse legítimo em responder a pedidos profissionais (art. 6.1.f). A análise estatística e publicitária baseia-se exclusivamente no seu consentimento (art. 6.1.a). Não enviamos newsletters sem o seu consentimento e nunca vendemos os seus dados.
+32	Durante quanto tempo conservamos os seus dados?
+33	Durante o tempo necessário para processar o seu pedido. Caso se inicie uma colaboração, os dados serão conservados durante a vigência da relação comercial e, posteriormente, durante os prazos de conservação contabilística e fiscal previstos na legislação espanhola.
+34	Que prestadores de serviços intervêm no tratamento?
+35	O nosso site e o respetivo formulário são alojados na Netlify, Inc. (alojamento e receção de formulários, Estados Unidos). Se aceitar os cookies, utilizamos também o pixel da Meta (Meta Platforms Ireland Ltd.) para medir os resultados dos nossos anúncios no Facebook e no Instagram, e o Google Analytics 4 (Google Ireland Ltd.) para compreender, de forma agregada, como o site é utilizado. A Meta e a Google podem tratar dados como o seu endereço IP, identificadores do seu navegador e as páginas que visita.
+36	Transferências para fora da União Europeia
+37	Alguns destes fornecedores estão sediados nos Estados Unidos. As transferências baseiam-se na decisão de adequação da Comissão Europeia relativa ao quadro UE-EUA para a proteção de dados (Data Privacy Framework, 10 de julho de 2023) para os destinatários certificados ou, na sua ausência, nas cláusulas contratuais-tipo da Comissão Europeia. Para mais informações, consulte as políticas de privacidade da Netlify, da Meta e da Google.
+38	Os seus direitos
+39	Tem o direito de acesso, retificação, apagamento, limitação, oposição e portabilidade dos seus dados, bem como o direito de revogar o consentimento a qualquer momento. Escreva-nos para hola@mediterranopilates.com: responderemos no prazo de um mês.
+40	Reclamação junto de uma autoridade de controlo
+41	Se considerar que os seus direitos não estão a ser respeitados, pode apresentar reclamação à autoridade de controlo que preferir, em especial à Agencia Española de Protección de Datos (AEPD, aepd.es), competente para a Ecomtierra Group SL, ou à autoridade do seu país: em Portugal, a Comissão Nacional de Proteção de Dados (CNPD, cnpd.pt).
+42	Nos termos do artigo 5.º da Lei n.º 41/2004, de 18 de agosto, na redação dada pela Lei n.º 46/2012, de 29 de agosto, e do Regulamento Geral sobre a Proteção de Dados (RGPD)
+43	Este site utiliza cookies e outras ferramentas estritamente necessárias ao seu funcionamento, as quais não requerem o seu consentimento. Os cookies estatísticos e de marketing apenas serão instalados com a sua autorização.
+44	Finalidade
+45	Ferramenta
+46	Consentimento
+47	Funcionamento do site e memorização da sua escolha
+48	Memória local do seu navegador (chaves mp_cookie_consent e mp_cookie_consent_ts)
+49	Não exigido
+50	Estatísticas
+51	Google Analytics 4 (Google Ireland Ltd.; cookies _ga e _ga_*, até 2 anos)
+52	Exigido
+53	Estatísticas: canal da sua primeira visita (por exemplo, Google ou um anúncio), no máximo 30 dias
+54	Memória local do seu navegador (chave mp_first_touch)
+55	Medição dos nossos anúncios
+56	pixel da Meta (Meta Platforms Ireland Ltd.; cookie _fbp, 90 dias)
+57	Na sua primeira visita, um banner permite-lhe escolher «Aceitar tudo» ou «Rejeitar tudo», com a mesma visibilidade, ou selecionar as finalidades individualmente com «Personalizar». Fechar o banner com o X equivale a recusar. Enquanto não fizer a sua escolha, nenhuma ferramenta de medição é carregada. O site funciona da mesma forma em todos os casos.
+58	Guardamos a sua escolha durante 6 meses no seu navegador; depois, voltamos a perguntar-lhe. Pode alterá-la a qualquer momento através do link «Gestão de cookies» na parte inferior das páginas do site, apagando os dados deste site do seu navegador ou escrevendo-nos para hola@mediterranopilates.com.
+59	Válidas para todos os orçamentos e todas as entregas a clientes profissionais
+60	1. Âmbito de aplicação
+61	As presentes condições aplicam-se a todas as ofertas, mockups, orçamentos e contratos celebrados entre a Ecomtierra Group SL (Mediterrano Pilates) e clientes profissionais, tais como estúdios de pilates e yoga. Os nossos produtos e preços destinam-se a empresas e não a consumidores. Salvo indicação em contrário, os preços indicados não incluem IVA.
+62	2. Mockups e orçamentos
+63	Os mockups e os orçamentos são gratuitos e sem compromisso. A encomenda só se torna vinculativa após a sua aprovação por escrito (por e-mail) do esboço gráfico definitivo e a confirmação da encomenda.
+64	3. Personalização e aprovação
+65	Todos os produtos são fabricados especificamente para o seu estúdio, com o seu logótipo e as suas cores. Ao aprovar o mockup, aceita o esboço gráfico, as cores e as especificações. Podem existir ligeiras diferenças de cor entre o ecrã e o produto acabado. Dentro de uma tolerância razoável, estas não constituem um defeito; a referência ao código Pantone permite reduzi-las ao mínimo.
+66	4. Preços, IVA e direitos aduaneiros
+67	Os preços são indicados em euros, IVA não incluído. Para os profissionais estabelecidos na União Europeia com um número de identificação fiscal comunitário válido, a fatura é emitida sem IVA: a transmissão intracomunitária está isenta de IVA em Espanha e o IVA é autoliquidado pelo comprador no seu próprio país (reverse charge). Sem um número de IVA ativo no VIES, a fatura indica o IVA aplicável de acordo com a regulamentação europeia: normalmente o IVA espanhol (21%) ou, nos casos previstos, o IVA do país de destino. A taxa aplicada é sempre indicada no orçamento.
+68	No caso da Suíça, a fatura é emitida sem IVA. No entanto, na importação, o IVA suíço, os eventuais direitos aduaneiros e as despesas de desalfandegamento são sempre suportados pelo destinatário.
+69	5. Ausência de direito de livre resolução para produtos personalizados
+70	Não é possível devolver nem substituir produtos personalizados.
+71	Dado que cada produto é fabricado de acordo com as especificações e o logótipo do cliente, não pode ser revendido a terceiros. Além disso, as nossas vendas são efetuadas entre profissionais, pelo que não se aplica o direito de livre resolução do consumidor.
+72	6. Qualidade e defeitos
+73	A ausência do direito de livre resolução não exclui a garantia. Durante a produção, receberá fotografias nítidas de cada fase, para que possa ver com os seus próprios olhos como a sua encomenda é fabricada antes de ser enviada. Recebeu um produto com um defeito de fabrico ou a entrega não corresponde ao mockup aprovado? Comunique-nos o facto no prazo de 14 dias após a entrega, com fotografias, para hola@mediterranopilates.com. Nestes casos, refazemos os produtos em questão sem custos adicionais.
+74	7. Entrega
+75	O prazo de entrega estimado é de cerca de 4 semanas após a aprovação do orçamento e o pagamento. O envio é gratuito em toda a Europa. Os prazos são indicativos; os atrasos alheios à nossa vontade (alfândega, transporte) não dão direito nem ao cancelamento nem a uma indemnização, mas informá-lo-emos atempadamente. Para envios para fora da União Europeia, por exemplo, para a Suíça, o Reino Unido ou o Brasil, o IVA de importação, os direitos aduaneiros e as despesas de desalfandegamento são sempre a cargo do cliente.
+76	8. Pagamento
+77	Todas as encomendas devem ser pagas antecipadamente e na totalidade. Após a aprovação do design definitivo, enviaremos a fatura com um link de pagamento seguro. Também é possível efetuar o pagamento por transferência bancária. A produção terá início assim que recebermos o pagamento. Os preços apresentados não incluem IVA, sendo este indicado no orçamento e na fatura. Qualquer atraso no pagamento implica, por direito e sem necessidade de interpelação, a aplicação de juros de mora à taxa prevista na Lei espanhola n.º 3/2004, bem como o pagamento de um montante fixo de 40 € a título de custos de cobrança, nos termos da Diretiva 2011/7/UE.
+78	9. Responsabilidade
+79	A nossa responsabilidade está limitada ao valor faturado da encomenda em causa. Nos limites permitidos por lei, não nos responsabilizamos por quaisquer danos indiretos, como a perda de receitas ou de lucros.
+80	10. Propriedade intelectual
+81	O cliente garante que detém os direitos de utilização do logótipo e dos elementos da marca que nos fornece. O seu logótipo continua a ser da sua propriedade; utilizamo-lo exclusivamente para os seus produtos e, apenas com o seu consentimento, como referência no nosso portfólio.
+82	11. Lei aplicável e foro competente
+83	Todos os contratos estão sujeitos à lei espanhola, sem prejuízo das disposições imperativas em vigor no país do cliente. Qualquer litígio que não possa ser resolvido de forma amigável será da competência dos tribunais espanhóis.
+84	12. Conteúdos informativos do site
+85	As informações publicadas neste site (incluindo o blog, as páginas de produtos e as páginas por setor) têm caráter geral e informativo. Não constituem aconselhamento jurídico, fiscal, médico ou profissional de qualquer tipo e não substituem o parecer da sua Ordem profissional, da sua federação ou do seu consultor. Quando citamos legislação, fazemo-lo de acordo com a nossa interpretação à data da publicação; esta pode alterar-se e ser diferente no seu país. Antes de tomar qualquer decisão com base nestes conteúdos, verifique as informações junto de um profissional qualificado. A Ecomtierra Group SL declina qualquer responsabilidade por decisões tomadas exclusivamente com base nas informações deste site.
+86	13. Línguas
+87	Estas condições estão disponíveis em português, espanhol, inglês, alemão, neerlandês, francês e italiano. Em caso de divergência, prevalece a versão espanhola.
+88	Última atualização: novembro de 2026. Tem alguma dúvida sobre estas condições? Escreva-nos para hola@mediterranopilates.com.
+89	Mediterrano Pilates · Ecomtierra Group SL · CIF B24923328 · Calle Luis Santangel 20, piso 4, puerta 13, 46005 Valencia, Espanha · hola@mediterranopilates.com · +31657408010 ·
+90	Notas legais, política de privacidade, cookies e condições gerais de venda da Mediterrano Pilates, marca da Ecomtierra Group SL (Espanha).
+91	Notas legais, política de privacidade, cookies e condições gerais de venda da Mediterrano Pilates.

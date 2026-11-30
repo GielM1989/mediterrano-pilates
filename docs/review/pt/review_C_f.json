@@ -1,0 +1,370 @@
+[
+ {
+  "page": "fisio",
+  "line": 8,
+  "old": "para oferecer aos seus pacientes na receção",
+  "new": "para propor aos seus pacientes na receção",
+  "why": "IT \"da proporre\" = aanbieden/voorstellen. \"oferecer\" leest in PT-PT als cadeau geven en spreekt de kernregel van dezelfde pagina tegen (\"Vender, não oferecer\", r.45; \"Oferecê-la como presente\" vermijden, r.63). Bij een zorgpagina juridisch gevoelig.",
+  "severity": "hoog"
+ },
+ {
+  "page": "fisio",
+  "line": 11,
+  "old": "para oferecer aos seus pacientes na receção",
+  "new": "para propor aos seus pacientes na receção",
+  "why": "Zelfde probleem als r.8: \"oferecer\" = weggeven, terwijl de pagina juist uitlegt dat weggeven aan patiënten te vermijden is.",
+  "severity": "hoog"
+ },
+ {
+  "page": "home",
+  "line": 153,
+  "old": "Certificado segundo a norma REACH",
+  "new": "Verificado de acordo com o REACH",
+  "why": "IT \"Verificato secondo REACH\". \"Certificado\" is een nieuwe, sterkere claim; REACH kent geen productcertificaat. Overal elders staat \"verificado\"/\"em conformidade\".",
+  "severity": "hoog"
+ },
+ {
+  "page": "home",
+  "line": 32,
+  "old": "Só então a encomenda fica completa",
+  "new": "Só então, a encomenda completa",
+  "why": "IT \"Solo allora l'ordine completo\" (pas dan de volledige bestelling). PT zegt \"pas dan wordt de bestelling compleet\": betekenis verschoven.",
+  "severity": "middel"
+ },
+ {
+  "page": "home",
+  "line": 63,
+  "old": "Uma aluno vê a meia no estendal e pensa: «Tenho de voltar a fazer pilates.» E o que ela vê é o seu logótipo.",
+  "new": "Um aluno vê a meia no estendal e pensa: «Tenho de voltar a fazer pilates.» E o que vê é o seu logótipo.",
+  "why": "Grammaticale fout \"Uma aluno\" (zichtbare tekst). Huisstijl is \"alunos\" (m.); in de rest van de alinea ook \"ela/precisava/ela não aparece\" aanpassen naar mannelijk of neutraal (\"de que precisava\", \"em que não aparece\").",
+  "severity": "middel"
+ },
+ {
+  "page": "home",
+  "line": 170,
+  "old": "a sua primeira aluno regressou",
+  "new": "o seu primeiro aluno regressou",
+  "why": "Grammaticale fout (geslacht) in FAQ-antwoord op de homepage.",
+  "severity": "middel"
+ },
+ {
+  "page": "home",
+  "line": 269,
+  "old": "Uma aluno paga na receção",
+  "new": "Um aluno paga na receção",
+  "why": "Grammaticale fout in alt-tekst (wordt door Google en AI-crawlers gelezen).",
+  "severity": "middel"
+ },
+ {
+  "page": "mockup",
+  "line": 22,
+  "old": "acompanha pessoalmente cada encomenda",
+  "new": "acompanha pessoalmente cada pedido",
+  "why": "IT \"ogni richiesta\" = elke aanvraag (ook mockup-aanvragen zonder bestelling). \"encomenda\" vernauwt dit tot bestellingen; op de mockuppagina juist de aanvraag bedoeld.",
+  "severity": "middel"
+ },
+ {
+  "page": "faq",
+  "line": 32,
+  "old": "Cada vez mais estúdios de pilates, yoga e barre, em toda a Europa e não só, vendem produtos com a sua própria marca graças à Mediterrano Pilates.",
+  "new": "A Mediterrano Pilates ajuda estúdios de pilates, yoga e barre, em toda a Europa e não só, a vender produtos com a sua própria marca.",
+  "why": "Merkregel: nog geen klanten, geen aantallen/sociale bewijskracht. \"Cada vez mais estúdios ... graças à Mediterrano Pilates\" suggereert een groeiend klantenbestand. Staat ook in de IT-bron; daar eveneens aanpassen.",
+  "severity": "middel"
+ },
+ {
+  "page": "chisiamo",
+  "line": 30,
+  "old": "Cada vez mais estúdios de pilates, yoga e barre, em toda a Europa e não só, vendem produtos com a sua própria marca graças à Mediterrano Pilates.",
+  "new": "A Mediterrano Pilates ajuda estúdios de pilates, yoga e barre, em toda a Europa e não só, a vender produtos com a sua própria marca.",
+  "why": "Zelfde klantclaim als faq r.32 (ook in IT-bron).",
+  "severity": "middel"
+ },
+ {
+  "page": "fisio",
+  "line": 65,
+  "old": "Misturar o produto com o ato médico na comunicação",
+  "new": "Misturar o produto com o ato de saúde na comunicação",
+  "why": "IT \"atto sanitario\". \"Ato médico\" is in Portugal een begrip voorbehouden aan artsen; fysiotherapeuten verrichten geen \"ato médico\". Neutraal: \"ato de saúde\" (of \"ato clínico\").",
+  "severity": "middel"
+ },
+ {
+  "page": "fisio",
+  "line": 68,
+  "old": "sem ligação ao ato médico",
+  "new": "sem ligação ao ato de saúde",
+  "why": "Zelfde als r.65.",
+  "severity": "middel"
+ },
+ {
+  "page": "legal",
+  "line": 67,
+  "old": "a venda não está sujeita a imposto em Espanha e o IVA é liquidado pelo comprador no seu próprio país através do mecanismo de autoliquidação (reverse charge)",
+  "new": "a transmissão intracomunitária está isenta de IVA em Espanha e o IVA é autoliquidado pelo comprador no seu próprio país (reverse charge)",
+  "why": "IT \"non imponibile\" = vrijgesteld (Spaans: exenta, art. 25 LIVA), niet \"niet onderworpen\". Juiste PT-term: isenta / transmissão intracomunitária isenta. Bron: https://www.pwc.pt/pt/pwcinforfisco/guia-fiscal/2026/iva.html (intracommunautaire levering is volledig vrijgestelde handeling).",
+  "severity": "middel"
+ },
+ {
+  "page": "prezzi",
+  "line": 35,
+  "old": "por exemplo no caso de uma associação ou de um profissional isento ao abrigo do artigo 53.º do Código do IVA,",
+  "new": "por exemplo no caso de uma associação, de um profissional isento ao abrigo do artigo 53.º do Código do IVA ou de uma clínica que só presta serviços isentos ao abrigo do artigo 9.º,",
+  "why": "Verwijzing art. 53.º CIVA klopt en is actueel (sinds DL 35/2025 drempel 15 000 € omzet; bron https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/artigo-53-o-do-civa.aspx). Belangrijk voor de fysio-doelgroep: fysiotherapiediensten zijn vrijgesteld op grond van art. 9.º n.º 1 CIVA (paramedische beroepen, bron https://occ.pt/pt-pt/noticias/iva-isencoes-9); zulke klinieken hebben vaak geen geldig VIES-nummer. Zolang hun intracommunautaire aankopen onder 10 000 €/jaar blijven (art. 5.º RITI) betalen ze Spaanse btw; daarboven moeten ze zich registreren en Portugese btw autoliquideren (bron https://www.occ.pt/index.php/pt-pt/noticias/iva-aquisicao-intracomunitaria-por-sujeito-passivo-isento). De huidige zin is dus juist, maar mist deze voor fysio relevante groep.",
+  "severity": "middel"
+ },
+ {
+  "page": "faq",
+  "line": 46,
+  "old": "por exemplo no caso de uma associação ou de um profissional isento ao abrigo do artigo 53.º do Código do IVA,",
+  "new": "por exemplo no caso de uma associação, de um profissional isento ao abrigo do artigo 53.º do Código do IVA ou de uma clínica que só presta serviços isentos ao abrigo do artigo 9.º,",
+  "why": "Zie prezzi r.35 (identieke tekst). Bronnen: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/artigo-53-o-do-civa.aspx ; https://occ.pt/pt-pt/noticias/iva-isencoes-9 ; https://www.occ.pt/index.php/pt-pt/noticias/iva-aquisicao-intracomunitaria-por-sujeito-passivo-isento",
+  "severity": "middel"
+ },
+ {
+  "page": "prezzi",
+  "line": 29,
+  "old": "calculadas com base na taxa de IVA portuguesa de 23%",
+  "new": "calculadas com base na taxa normal de IVA de 23% em vigor em Portugal continental (22% na Madeira e 16% nos Açores)",
+  "why": "23% is het normale tarief op het vasteland; Madeira 22%, Azoren 16% (PwC Guia Fiscal 2026: https://www.pwc.pt/pt/pwcinforfisco/guia-fiscal/2026/iva.html). Verstandig om dit één keer te noemen, hier in de btw-FAQ, zodat studio's op de eilanden niet met een verkeerde marge rekenen. Niet in elke regel herhalen: de hoofdcijfers blijven op 23%.",
+  "severity": "middel"
+ },
+ {
+  "page": "prezzi",
+  "line": 35,
+  "old": "(inversão do sujeito passivo, reverse charge)",
+  "new": "(aquisição intracomunitária de bens, reverse charge)",
+  "why": "Inhoud klopt: bij geldig VIES-nummer is de levering vanuit Spanje vrijgesteld en autoliquideert de Portugese afnemer (RITI; AT-code M41 \"aquisição intracomunitária\", bron https://www.cgd.pt/Site/Saldo-Positivo/leis-e-impostos/Pages/tudo-sobre-iva.aspx ; RITI art. 2.º: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/riti_rep/Pages/riti2.aspx). \"Inversão do sujeito passivo\" is in PT-PT vooral de term voor binnenlandse verlegging (bouw, art. 2.º n.º 1 j) CIVA); voor een contabilista certificado is \"aquisição intracomunitária de bens\" de precieze term.",
+  "severity": "laag"
+ },
+ {
+  "page": "faq",
+  "line": 46,
+  "old": "(inversão do sujeito passivo, reverse charge)",
+  "new": "(aquisição intracomunitária de bens, reverse charge)",
+  "why": "Zie prezzi r.35.",
+  "severity": "laag"
+ },
+ {
+  "page": "fisio",
+  "line": 50,
+  "old": "está sujeita a IVA à taxa de 23%",
+  "new": "está sujeita a IVA à taxa normal (23% no continente, 22% na Madeira e 16% nos Açores)",
+  "why": "Klopt inhoudelijk: zorgdiensten van fysiotherapeuten zijn vrijgesteld (art. 9.º n.º 1 CIVA, https://occ.pt/pt-pt/noticias/iva-isencoes-9), de verkoop van goederen valt daar niet onder en is belast tegen het normale tarief. Tarief verschilt per regio (https://www.pwc.pt/pt/pwcinforfisco/guia-fiscal/2026/iva.html).",
+  "severity": "laag"
+ },
+ {
+  "page": "fisio",
+  "line": 49,
+  "old": "",
+  "new": "",
+  "why": "Gecontroleerd, klopt en is actueel: Decreto-Lei n.º 238/2015 (de 14 de outubro) regelt reclame voor zorgdiensten; toezicht en boetes door de ERS (art. 8.º), op de Azoren en Madeira door de regionale diensten (art. 11.º). Art. 7.º verbiedt o.a. valse garanties van resultaat, diensten \"gratuito/desconto/promoção\" aanprijzen en zorgdiensten als brinde/prijs aanbieden; dat sluit aan bij de \"evitar\"-lijst. De Ordem dos Fisioterapeutas (Lei 122/2019) ziet toe op het Código Deontológico; volgens de Ordem gaat art. 19.º (cap. XVI) over reclame en het voorrang geven aan het belang van de patiënt boven commerciële belangen. Optioneel: \"Decreto-Lei n.º 238/2015, de 14 de outubro\" voluit schrijven. Bronnen: https://www.omd.pt/content/uploads/2017/12/decreto-lei-238-2015-publicidade-saude.pdf ; https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2015-70686132 ; https://ordemdosfisioterapeutas.pt/en/?p=12744",
+  "severity": "laag"
+ },
+ {
+  "page": "legal",
+  "line": 5,
+  "old": "transposta em Portugal pelo Decreto-Lei n.º 7/2004)",
+  "new": "transposta em Portugal pelo Decreto-Lei n.º 7/2004, de 7 de janeiro, na sua redação atual)",
+  "why": "Gecontroleerd, klopt: DL 7/2004 zet richtlijn 2000/31/EG om (https://www.wipo.int/wipolex/en/legislation/details/5537). Is in 2026 nog gewijzigd door Lei n.º 12-A/2026 (uitvoering DSA; o.a. art. 11.º, 13.º-A, 37.º; art. 12.º–19.º ingetrokken, informatieplicht art. 10.º blijft): https://files.diariodarepublica.pt/1s/2026/04/07301/0000200025.pdf. Daarom \"na sua redação atual\" toevoegen. Verwijzing naar art. 10 LSSI-CE (Ley 34/2002) is juist omdat de dienstverlener in Spanje gevestigd is.",
+  "severity": "laag"
+ },
+ {
+  "page": "legal",
+  "line": 42,
+  "old": "na redação dada pela Lei n.º 46/2012",
+  "new": "na redação dada pela Lei n.º 46/2012, de 29 de agosto",
+  "why": "Gecontroleerd, klopt: art. 5.º Lei 41/2004 regelt opslag van en toegang tot informatie op het eindapparaat (cookies); Lei 46/2012 maakte voorafgaande toestemming verplicht. Toezicht en boetes voor art. 5.º liggen bij de CNPD (art. 15.º Lei 41/2004). Alleen de datum toevoegen voor volledigheid. Bronnen: https://diariodarepublica.pt/dr/detalhe/lei/41-2004-480710 ; https://www.uc.pt/site/assets/files/475840/20040818_lei_41_protecao_privacidade_com_eletronicas.pdf ; https://diariodarepublica.pt/dr/detalhe/lei/46-2012-174793 ; https://www.uminho.pt/PT/uminho/protecao-de-dados/Documents/DPO-Orientacao-relativa-ao-Consentimento-de-Cookies.pdf",
+  "severity": "laag"
+ },
+ {
+  "page": "legal",
+  "line": 41,
+  "old": "",
+  "new": "",
+  "why": "Gecontroleerd, klopt: CNPD (cnpd.pt) is de Portugese toezichthouder voor gegevensbescherming en ook bevoegd voor overtredingen van art. 5.º Lei 41/2004 (cookies, art. 15.º). AEPD blijft hoofdtoezichthouder omdat de verwerkingsverantwoordelijke in Spanje zit; klacht in eigen land is toegestaan (art. 77 AVG). Bron: https://www.uc.pt/site/assets/files/475840/20040818_lei_41_protecao_privacidade_com_eletronicas.pdf",
+  "severity": "laag"
+ },
+ {
+  "page": "legal",
+  "line": 23,
+  "old": "",
+  "new": "",
+  "why": "Optioneel, geen fout: de Portugese uitvoeringswet van de AVG is Lei n.º 58/2019. Niet nodig te noemen, want de verantwoordelijke is Spaans (LOPDGDD is correct). Bron: https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "severity": "laag"
+ },
+ {
+  "page": "legal",
+  "line": 77,
+  "old": "sem necessidade de notificação de incumprimento",
+  "new": "sem necessidade de interpelação",
+  "why": "IT \"messa in mora\": de PT-juridische term is \"interpelação\" (art. 805.º Código Civil). Inhoud (Ley 3/2004, richtlijn 2011/7/EU, 40 €) ongewijzigd en correct.",
+  "severity": "laag"
+ },
+ {
+  "page": "home",
+  "line": 141,
+  "old": "Lembre-os da próxima aula e fidelize-os ao seu estúdio.",
+  "new": "Lembra-lhes a próxima aula e liga-os ao seu estúdio.",
+  "why": "IT: het product herinnert hen (\"Ricorda loro ... e le lega\"). PT maakt er een opdracht aan de eigenaar van; onderwerp verschoven.",
+  "severity": "laag"
+ },
+ {
+  "page": "home",
+  "line": 129,
+  "old": "São frequentemente obrigatórios nas aulas",
+  "new": "São frequentemente obrigatórias nas aulas",
+  "why": "Onderwerp is \"meias\" (v.).",
+  "severity": "laag"
+ },
+ {
+  "page": "home",
+  "line": 75,
+  "old": "o preço é-lhe por si decidido",
+  "new": "o preço é decidido por si",
+  "why": "Onnatuurlijke constructie.",
+  "severity": "laag"
+ },
+ {
+  "page": "home",
+  "line": 60,
+  "old": "alguém lhe pergunta: «Desculpa, onde compraste esta mala?»",
+  "new": "alguém pergunta: «Desculpe, onde comprou este saco?»",
+  "why": "IT \"qualcuno chiede\" (aan de leerling); \"lhe\" verwijst nu naar de studio-eigenaar. \"mala\" = handtas; tote bag elders \"saco\". Formeel register consequent houden.",
+  "severity": "laag"
+ },
+ {
+  "page": "home",
+  "line": 263,
+  "old": "sem necessidade de armazém",
+  "new": "sem stock",
+  "why": "Linktekst wijkt af van de artikeltitel (\"Como aumentar a faturação do seu estúdio sem stock\"); één term voor één intentie.",
+  "severity": "laag"
+ },
+ {
+  "page": "b_calze",
+  "line": 10,
+  "old": "Ao oferecer-lhes meias personalizadas",
+  "new": "Com as suas meias personalizadas",
+  "why": "IT \"Con le tue calze personalizzate\". \"oferecer\" kan als weggeven gelezen worden; het artikel gaat over verkopen.",
+  "severity": "laag"
+ },
+ {
+  "page": "b_calze",
+  "line": 12,
+  "old": "um corte a meio da perna",
+  "new": "um corte até meio da barriga da perna",
+  "why": "\"meio da perna\" = kniehoogte; IT \"metà polpaccio\" = halve kuit. Elders consequent \"meio da barriga da perna\".",
+  "severity": "laag"
+ },
+ {
+  "page": "b_calze",
+  "line": 18,
+  "old": "O corte chega a meio da perna",
+  "new": "O corte chega a meio da barriga da perna",
+  "why": "Zie r.12.",
+  "severity": "laag"
+ },
+ {
+  "page": "fisio",
+  "line": 17,
+  "old": "e é para eles que esta página existe",
+  "new": "e é para elas que esta página existe",
+  "why": "Verwijst naar \"clínicas\" (v.).",
+  "severity": "laag"
+ },
+ {
+  "page": "fisio",
+  "line": 39,
+  "old": "sola antiderrapante em PVC ou silicone em toda a sola",
+  "new": "aderência em PVC ou silicone em toda a sola",
+  "why": "Dubbel \"sola\"; IT \"grip ... su tutta la suola\".",
+  "severity": "laag"
+ },
+ {
+  "page": "fisio",
+  "line": 72,
+  "old": "o stock é reposto à medida que é utilizado",
+  "new": "os pacientes voltam a comprá-las com o uso",
+  "why": "IT \"si ricompra con l'uso\" (de patiënt koopt opnieuw). PT spreekt over voorraad aanvullen door de kliniek; betekenis verschoven.",
+  "severity": "laag"
+ },
+ {
+  "page": "chisiamo",
+  "line": 34,
+  "old": "A nossa equipa, sediada em Espanha, trabalha",
+  "new": "Trabalhamos a partir de Espanha",
+  "why": "IT \"Lavoriamo dalla Spagna\". \"equipa\" is een kleine nieuwe claim (de site stelt de oprichter centraal).",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 51,
+  "old": "em toda a Europa e noutros continentes",
+  "new": "em toda a Europa e não só",
+  "why": "IT \"e non solo\"; \"noutros continentes\" suggereert actieve klanten buiten Europa. Elders consequent \"e não só\".",
+  "severity": "laag"
+ },
+ {
+  "page": "tote",
+  "line": 24,
+  "old": "Porquê oferecer uma tote bag com o seu logótipo?",
+  "new": "Porque é que deve propor uma tote bag com o seu logótipo?",
+  "why": "IT \"proporre\". \"oferecer\" kan als weggeven gelezen worden.",
+  "severity": "laag"
+ },
+ {
+  "page": "b_vendere",
+  "line": 40,
+  "old": "Encomendas de 50 pares de meias",
+  "new": "Encomendas a partir de 50 pares de meias",
+  "why": "IT \"Ordini da 50\" = vanaf 50; \"a partir de\" weggevallen.",
+  "severity": "laag"
+ },
+ {
+  "page": "blog",
+  "line": 29,
+  "old": "Blog do Mediterrano Pilates",
+  "new": "Blog da Mediterrano Pilates",
+  "why": "Elders consequent vrouwelijk (\"a Mediterrano Pilates\").",
+  "severity": "laag"
+ },
+ {
+  "page": "mockup",
+  "line": 5,
+  "old": "A Mediterrano Pilates é a marca do Ecomtierra Group SL (Espanha) que oferece produtos personalizados aos estúdios de pilates e yoga.",
+  "new": "A Mediterrano Pilates é o parceiro dos estúdios de pilates e yoga para os seus produtos personalizados, uma marca da Ecomtierra Group SL (Espanha).",
+  "why": "Afwijkend van de vaste entiteitszin (IT en overige PT-pagina's) en \"do Ecomtierra\" i.p.v. \"da\" (bedrijf = a sociedade). Vaste formulering is beter voor AEO-consistentie.",
+  "severity": "laag"
+ },
+ {
+  "page": "prezzi",
+  "line": 5,
+  "old": "uma marca do Ecomtierra Group SL",
+  "new": "uma marca da Ecomtierra Group SL",
+  "why": "Consistentie: elders \"da Ecomtierra Group SL\" (a sociedade).",
+  "severity": "laag"
+ },
+ {
+  "page": "tote",
+  "line": 4,
+  "old": "uma marca do Ecomtierra Group SL",
+  "new": "uma marca da Ecomtierra Group SL",
+  "why": "Consistentie: elders \"da Ecomtierra Group SL\" (a sociedade).",
+  "severity": "laag"
+ },
+ {
+  "page": "tumbler",
+  "line": 4,
+  "old": "uma marca do Ecomtierra Group SL",
+  "new": "uma marca da Ecomtierra Group SL",
+  "why": "Consistentie: elders \"da Ecomtierra Group SL\" (a sociedade).",
+  "severity": "laag"
+ },
+ {
+  "page": "come",
+  "line": 5,
+  "old": "uma marca do Ecomtierra Group SL",
+  "new": "uma marca da Ecomtierra Group SL",
+  "why": "Consistentie: elders \"da Ecomtierra Group SL\" (a sociedade).",
+  "severity": "laag"
+ }
+]
