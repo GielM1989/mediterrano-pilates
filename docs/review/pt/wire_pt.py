@@ -11,6 +11,15 @@ sys.path.insert(0, HERE)
 from build_pt import URL_MAP, BASE, TODAY
 from pages_pt import PAGES
 NOINDEX = {"/pt/produtos-personalizados-clinicas-fisioterapia/", "/pt/legal.html"}
+LANG7_CSS = ('<style data-mp-lang7>/* 7 talen in de taalknop: compacter op smalle schermen, zodat de WhatsApp-knop in beeld blijft */'
+             '@media (max-width:420px){html body .lang-switch{gap:0;padding:2px}html body .lang-switch a{padding:5px 4px;letter-spacing:0}}'
+             '@media (max-width:359px){html body .lang-switch a{padding:5px 2px;font-size:.68rem}}</style>')
+n_css = 0
+for f in sorted(glob.glob(os.path.join(ROOT, "site/**/*.html"), recursive=True)):
+    s = open(f, encoding="utf-8").read()
+    if 'class="lang-switch"' in s and "data-mp-lang7" not in s:
+        s = s.replace("</head>", LANG7_CSS + "\n</head>", 1); open(f, "w", encoding="utf-8").write(s); n_css += 1
+print("taalknop-CSS:", n_css)
 n_href = n_nav = 0
 for f in sorted(glob.glob(os.path.join(ROOT, "site/**/*.html"), recursive=True)):
     if "/site/pt/" in f: continue
