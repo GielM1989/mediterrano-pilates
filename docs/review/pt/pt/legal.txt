@@ -1,7 +1,7 @@
-Notas legais, política de privacidade e condições de venda · Mediterrano
+Aviso legal, privacidade e condições · Mediterrano Pilates
 ← Voltar ao site
 Informações legais
-Para nós, a transparência é tão importante quanto a qualidade dos nossos produtos. Aqui, poderá saber quem somos, como tratamos os seus dados e quais as condições em que trabalhamos.
+Para nós, a transparência é tão importante como a qualidade dos nossos produtos. Aqui, poderá saber quem somos, como tratamos os seus dados e quais as condições em que trabalhamos.
 @@OVR legal:5@@
 Este site,
 mediterranopilates.com
@@ -17,7 +17,7 @@ E-mail:
 Telefone:
 @@OVR legal:18@@
 Alojamento
-O site está alojado pela Netlify, Inc., 101 2nd Street, São Francisco, CA 94105, Estados Unidos (netlify.com).
+O site está alojado na Netlify, Inc., 101 2nd Street, São Francisco, CA 94105, Estados Unidos (netlify.com).
 Propriedade intelectual
 Todos os conteúdos deste site (textos, imagens, nome comercial, logótipos) pertencem à Ecomtierra Group SL ou são utilizados com a autorização dos respetivos titulares. Não podem ser reproduzidos sem consentimento prévio por escrito.
 Nos termos do Regulamento Geral sobre a Proteção de Dados (RGPD, UE 2016/679) e da lei espanhola LOPDGDD
@@ -32,7 +32,7 @@ As bases jurídicas são as medidas pré-contratuais adotadas a seu pedido (art.
 Durante quanto tempo conservamos os seus dados?
 Durante o tempo necessário para processar o seu pedido. Caso se inicie uma colaboração, os dados serão conservados durante a vigência da relação comercial e, posteriormente, durante os prazos de conservação contabilística e fiscal previstos na legislação espanhola.
 Que prestadores de serviços intervêm no tratamento?
-O nosso site e o respetivo formulário são alojados pela Netlify, Inc. (alojamento e receção de formulários, Estados Unidos). Se aceitar os cookies, utilizamos também o pixel da Meta (Meta Platforms Ireland Ltd.) para medir os resultados dos nossos anúncios no Facebook e no Instagram, e o Google Analytics 4 (Google Ireland Ltd.) para compreender, de forma agregada, como o site é utilizado. A Meta e a Google podem tratar dados como o seu endereço IP, identificadores do seu navegador e as páginas que visita.
+O nosso site e o respetivo formulário são alojados na Netlify, Inc. (alojamento e receção de formulários, Estados Unidos). Se aceitar os cookies, utilizamos também o pixel da Meta (Meta Platforms Ireland Ltd.) para medir os resultados dos nossos anúncios no Facebook e no Instagram, e o Google Analytics 4 (Google Ireland Ltd.) para compreender, de forma agregada, como o site é utilizado. A Meta e a Google podem tratar dados como o seu endereço IP, identificadores do seu navegador e as páginas que visita.
 Transferências para fora da União Europeia
 Alguns destes fornecedores estão sediados nos Estados Unidos. As transferências baseiam-se na decisão de adequação da Comissão Europeia relativa ao quadro UE-EUA para a proteção de dados (Data Privacy Framework, 10 de julho de 2023) para os destinatários certificados ou, na sua ausência, nas cláusulas contratuais-tipo da Comissão Europeia. Para mais informações, consulte as políticas de privacidade da Netlify, da Meta e da Google.
 Os seus direitos
@@ -54,7 +54,7 @@ Estatísticas: canal da sua primeira visita (por exemplo, Google ou um anúncio)
 Memória local do seu navegador (chave mp_first_touch)
 Medição dos nossos anúncios
 pixel da Meta (Meta Platforms Ireland Ltd.; cookie _fbp, 90 dias)
-Na sua primeira visita, um banner permite-lhe escolher «Aceitar tudo» ou «Recusar tudo», com a mesma visibilidade, ou selecionar as finalidades individualmente com «Personalizar». Fechar o banner com o X equivale a recusar. Enquanto não fizer a sua escolha, nenhuma ferramenta de medição é carregada. O site funciona da mesma forma em todos os casos.
+Na sua primeira visita, um banner permite-lhe escolher «Aceitar tudo» ou «Rejeitar tudo», com a mesma visibilidade, ou selecionar as finalidades individualmente com «Personalizar». Fechar o banner com o X equivale a recusar. Enquanto não fizer a sua escolha, nenhuma ferramenta de medição é carregada. O site funciona da mesma forma em todos os casos.
 Guardamos a sua escolha durante 6 meses no seu navegador; depois, voltamos a perguntar-lhe. Pode alterá-la a qualquer momento através do link «Gestão de cookies» na parte inferior das páginas do site, apagando os dados deste site do seu navegador ou escrevendo-nos para hola@mediterranopilates.com.
 Válidas para todos os orçamentos e todas as entregas a clientes profissionais
 1. Âmbito de aplicação
@@ -64,7 +64,7 @@ Os mockups e os orçamentos são gratuitos e sem compromisso. A encomenda só se
 3. Personalização e aprovação
 Todos os produtos são fabricados especificamente para o seu estúdio, com o seu logótipo e as suas cores. Ao aprovar o mockup, aceita o esboço gráfico, as cores e as especificações. Podem existir ligeiras diferenças de cor entre o ecrã e o produto acabado. Dentro de uma tolerância razoável, estas não constituem um defeito; a referência ao código Pantone permite reduzi-las ao mínimo.
 4. Preços, IVA e direitos aduaneiros
-Os preços são indicados em euros, IVA não incluído. Para os profissionais estabelecidos na União Europeia com um número de identificação fiscal comunitário válido, a fatura é emitida sem IVA: a venda não está sujeita a imposto em Espanha e o IVA é liquidado pelo comprador no seu próprio país através do mecanismo de autoliquidação (reverse charge). Sem um número de IVA ativo no VIES, a fatura indica o IVA aplicável de acordo com a regulamentação europeia: normalmente o IVA espanhol (21%) ou, nos casos previstos, o IVA do país de destino. A taxa aplicada é sempre indicada no orçamento.
+Os preços são indicados em euros, IVA não incluído. Para os profissionais estabelecidos na União Europeia com um número de identificação fiscal comunitário válido, a fatura é emitida sem IVA: a transmissão intracomunitária está isenta de IVA em Espanha e o IVA é autoliquidado pelo comprador no seu próprio país (reverse charge). Sem um número de IVA ativo no VIES, a fatura indica o IVA aplicável de acordo com a regulamentação europeia: normalmente o IVA espanhol (21%) ou, nos casos previstos, o IVA do país de destino. A taxa aplicada é sempre indicada no orçamento.
 No caso da Suíça, a fatura é emitida sem IVA. No entanto, na importação, o IVA suíço, os eventuais direitos aduaneiros e as despesas de desalfandegamento são sempre suportados pelo destinatário.
 5. Ausência de direito de livre resolução para produtos personalizados
 Não é possível devolver nem substituir produtos personalizados.
@@ -72,9 +72,9 @@ Dado que cada produto é fabricado de acordo com as especificações e o logóti
 6. Qualidade e defeitos
 A ausência do direito de livre resolução não exclui a garantia. Durante a produção, receberá fotografias nítidas de cada fase, para que possa ver com os seus próprios olhos como a sua encomenda é fabricada antes de ser enviada. Recebeu um produto com um defeito de fabrico ou a entrega não corresponde ao mockup aprovado? Comunique-nos o facto no prazo de 14 dias após a entrega, com fotografias, para hola@mediterranopilates.com. Nestes casos, refazemos os produtos em questão sem custos adicionais.
 7. Entrega
-O prazo de entrega estimativo é de cerca de 4 semanas após a aprovação do orçamento e o pagamento. O envio é gratuito em toda a Europa. Os prazos são indicativos; os atrasos alheios à nossa vontade (alfândega, transporte) não dão direito nem ao cancelamento nem a uma indemnização, mas informá-lo-emos atempadamente. Para envios para fora da União Europeia, por exemplo, para a Suíça, o Reino Unido ou o Brasil, o IVA de importação, os direitos aduaneiros e as despesas de desalfandegamento são sempre a cargo do cliente.
+O prazo de entrega estimado é de cerca de 4 semanas após a aprovação do orçamento e o pagamento. O envio é gratuito em toda a Europa. Os prazos são indicativos; os atrasos alheios à nossa vontade (alfândega, transporte) não dão direito nem ao cancelamento nem a uma indemnização, mas informá-lo-emos atempadamente. Para envios para fora da União Europeia, por exemplo, para a Suíça, o Reino Unido ou o Brasil, o IVA de importação, os direitos aduaneiros e as despesas de desalfandegamento são sempre a cargo do cliente.
 8. Pagamento
-Todas as encomendas devem ser pagas antecipadamente e na totalidade. Após a aprovação do design definitivo, enviaremos a fatura com um link de pagamento seguro. Também é possível efetuar o pagamento por transferência bancária. A produção terá início assim que recebermos o pagamento. Os preços apresentados não incluem IVA, sendo este indicado no orçamento e na fatura. Qualquer atraso no pagamento implica, por direito e sem necessidade de notificação de incumprimento, a aplicação de juros de mora à taxa prevista na Lei espanhola n.º 3/2004, bem como o pagamento de um montante fixo de 40 € a título de custos de cobrança, nos termos da Diretiva 2011/7/UE.
+Todas as encomendas devem ser pagas antecipadamente e na totalidade. Após a aprovação do design definitivo, enviaremos a fatura com um link de pagamento seguro. Também é possível efetuar o pagamento por transferência bancária. A produção terá início assim que recebermos o pagamento. Os preços apresentados não incluem IVA, sendo este indicado no orçamento e na fatura. Qualquer atraso no pagamento implica, por direito e sem necessidade de interpelação, a aplicação de juros de mora à taxa prevista na Lei espanhola n.º 3/2004, bem como o pagamento de um montante fixo de 40 € a título de custos de cobrança, nos termos da Diretiva 2011/7/UE.
 9. Responsabilidade
 A nossa responsabilidade está limitada ao valor faturado da encomenda em causa. Nos limites permitidos por lei, não nos responsabilizamos por quaisquer danos indiretos, como a perda de receitas ou de lucros.
 10. Propriedade intelectual
@@ -82,7 +82,7 @@ O cliente garante que detém os direitos de utilização do logótipo e dos elem
 11. Lei aplicável e foro competente
 Todos os contratos estão sujeitos à lei espanhola, sem prejuízo das disposições imperativas em vigor no país do cliente. Qualquer litígio que não possa ser resolvido de forma amigável será da competência dos tribunais espanhóis.
 12. Conteúdos informativos do site
-As informações publicadas neste site (incluindo o blogue, as páginas de produtos e as páginas por setor) têm caráter geral e informativo. Não constituem aconselhamento jurídico, fiscal, médico ou profissional de qualquer tipo e não substituem o parecer da sua Ordem profissional, da sua federação ou do seu consultor. Quando citamos uma legislação, fazemo-lo de acordo com a nossa interpretação à data da publicação; esta pode alterar-se e ser diferente no seu país. Antes de tomar qualquer decisão com base nestes conteúdos, verifique as informações junto de um profissional qualificado. A Ecomtierra Group SL declina qualquer responsabilidade por decisões tomadas exclusivamente com base nas informações deste site.
+As informações publicadas neste site (incluindo o blog, as páginas de produtos e as páginas por setor) têm caráter geral e informativo. Não constituem aconselhamento jurídico, fiscal, médico ou profissional de qualquer tipo e não substituem o parecer da sua Ordem profissional, da sua federação ou do seu consultor. Quando citamos legislação, fazemo-lo de acordo com a nossa interpretação à data da publicação; esta pode alterar-se e ser diferente no seu país. Antes de tomar qualquer decisão com base nestes conteúdos, verifique as informações junto de um profissional qualificado. A Ecomtierra Group SL declina qualquer responsabilidade por decisões tomadas exclusivamente com base nas informações deste site.
 13. Línguas
 @@OVR legal:87@@
 Última atualização: novembro de 2026. Tem alguma dúvida sobre estas condições? Escreva-nos para hola@mediterranopilates.com.

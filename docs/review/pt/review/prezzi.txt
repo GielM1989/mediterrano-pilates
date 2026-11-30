@@ -2,10 +2,10 @@
 2	dos produtos personalizados
 3	Preços e margens, com total transparência,
 4	antes de encomendar qualquer coisa.
-5	A Mediterrano Pilates é o parceiro dos estúdios de pilates e yoga para os seus produtos personalizados, uma marca do Ecomtierra Group SL (Espanha). Aqui encontra o preço de compra, o preço de venda recomendado e a margem dos três produtos, sem ter de solicitar primeiro um orçamento.
-6	Uma precisão antes dos números: o preço de compra de cerca de 6,95 €, IVA não incluído, refere-se a uma meia antiderrapante técnica, com aderência em PVC ou silicone na sola e logótipo tecido ou bordado, o mesmo tipo de meia que os seus alunos já compram para as suas aulas. É com esta que deve ser comparada.
+5	A Mediterrano Pilates é o parceiro dos estúdios de pilates e yoga para os seus produtos personalizados, uma marca da Ecomtierra Group SL (Espanha). Aqui encontra o preço de compra, o preço de venda recomendado e a margem dos três produtos, sem ter de solicitar primeiro um orçamento.
+6	Um esclarecimento antes dos números: o preço de compra de cerca de 6,95 €, IVA não incluído, refere-se a uma meia antiderrapante técnica, com aderência em PVC ou silicone na sola e logótipo tecido ou bordado, o mesmo tipo de meia que os seus alunos já compram para as suas aulas. É com esta que deve ser comparada.
 7	Preço de compra, preço de venda e margem por produto
-8	Preços de compra por grosso indicativos, IVA não incluído. O preço de venda é um preço recomendado, IVA incluído; a margem é calculada deduzido o IVA (23%). Receberá o orçamento exato para a sua quantidade assim que tiver escolhido o design.
+8	Preços de compra por grosso indicativos, IVA não incluído. O preço de venda é um preço recomendado, IVA incluído; a margem é calculada depois de deduzido o IVA (23%). Receberá o orçamento exato para a sua quantidade assim que tiver escolhido o design.
 9	Compra (IVA não incluído)
 10	Venda recomendada (IVA incluído)
 11	Margem (deduzido o IVA)
@@ -26,12 +26,12 @@
 26	Quanto custa uma tote bag personalizada e qual é a respetiva margem de lucro?
 27	A tote bag de algodão custa cerca de 7,45 € IVA não incluído e é vendida por cerca de 14,95–19,95 € IVA incluído; deduzido o IVA, fica com uma margem de cerca de 4,70–8,77 € por unidade (cerca de 39–54%).
 28	Os preços incluem IVA?
-29	Os preços de compra são preços grossistas, IVA não incluído. Os preços de venda recomendados são aqueles que os seus alunos pagam, IVA incluído. As margens apresentadas nesta página são calculadas com base na taxa de IVA portuguesa de 23%; dependendo do seu país e da sua situação, a taxa aplicável pode ser diferente.
+29	Os preços de compra são preços grossistas, IVA não incluído. Os preços de venda recomendados são aqueles que os seus alunos pagam, IVA incluído. As margens apresentadas nesta página são calculadas com base na taxa normal de IVA de 23% em vigor em Portugal continental (22% na Madeira e 16% nos Açores); dependendo do seu país e da sua situação, a taxa aplicável pode ser diferente.
 30	É necessário efetuar algum pagamento antes de ver o design?
-31	Não. Solicite o seu mockup gratuito, veja o seu logótipo no produto em 24 horas e só faça a encomenda depois de aprovar o design e o preço definitivo.
+31	Não. Solicite o seu mockup gratuito, veja o seu logótipo no produto em 24 horas e só faça a encomenda depois de aprovar o design e o preço definitivos.
 32	Quanto custa uma primeira encomenda de 50 pares?
 33	A título de exemplo, 50 pares de meias antiderrapantes com o seu logótipo correspondem a 347,50 € IVA não incluído, com envio gratuito incluído. Vendidas a 14,95–17,95 € o par, IVA incluído, deixam uma margem de cerca de 5,20–7,64 € por par, deduzido o IVA (23%). Receberá o orçamento exato para a sua quantidade assim que tiver escolhido o design.
 34	Como funciona o IVA para um estúdio em Portugal?
-35	A Mediterrano Pilates fatura a partir de Espanha. Se o seu estúdio tem um número de IVA válido no VIES, a fatura é emitida sem IVA, como transmissão intracomunitária de bens, e o IVA é autoliquidado por si em Portugal (inversão do sujeito passivo, reverse charge). Sem um número de IVA válido no VIES, por exemplo no caso de uma associação ou de um profissional isento ao abrigo do artigo 53.º do Código do IVA, a fatura inclui IVA: normalmente o espanhol, ou o português quando as regras europeias das vendas à distância o preveem. Indicamos o tratamento exato no orçamento; nos casos particulares, confirme com o seu contabilista certificado. Para envios para fora da União Europeia, por exemplo para a Suíça, o Reino Unido ou o Brasil, a fatura é emitida sem IVA: os impostos de importação, eventuais direitos aduaneiros e as despesas de desalfandegamento ficam sempre a cargo do destinatário.
+35	A Mediterrano Pilates fatura a partir de Espanha. Se o seu estúdio tiver um número de IVA válido no VIES, a fatura é emitida sem IVA, como transmissão intracomunitária de bens, e o IVA é autoliquidado por si em Portugal (aquisição intracomunitária de bens, reverse charge). Sem um número de IVA válido no VIES, por exemplo no caso de uma associação, de um profissional isento ao abrigo do artigo 53.º do Código do IVA ou de uma clínica que só presta serviços isentos ao abrigo do artigo 9.º, a fatura inclui IVA: normalmente o espanhol, ou o português quando as regras europeias das vendas à distância o preveem. Indicamos o tratamento exato no orçamento; nos casos particulares, confirme com o seu contabilista certificado. Para envios para fora da União Europeia, por exemplo para a Suíça, o Reino Unido ou o Brasil, a fatura é emitida sem IVA: os impostos de importação, eventuais direitos aduaneiros e as despesas de desalfandegamento ficam sempre a cargo do destinatário.
 36	Preço de compra, preço de venda recomendado e margem após dedução do IVA de meias antiderrapantes, copos térmicos e tote bags com o seu logótipo.
 37	Preços e margens · Mediterrano Pilates

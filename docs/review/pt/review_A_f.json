@@ -1,0 +1,1346 @@
+[
+ {
+  "page": "home",
+  "line": 1,
+  "old": "Meias de Pilates",
+  "new": "Meias de pilates",
+  "why": "Kleine letter, consistent met rest van de site"
+ },
+ {
+  "page": "home",
+  "line": 17,
+  "old": "Eis o que ganha com isso ↓",
+  "new": "Veja quanto lhe rende ↓",
+  "why": "Vertaald klinkend; bron: \"quanto ti rende\""
+ },
+ {
+  "page": "home",
+  "line": 20,
+  "old": "refaço-lhe o produto gratuitamente",
+  "new": "volto a fazê-lo sem qualquer custo",
+  "why": "\"refaço-lhe o produto\" is stroef"
+ },
+ {
+  "page": "home",
+  "line": 21,
+  "old": "o seu contacto permanente",
+  "new": "o seu contacto direto",
+  "why": "\"contacto permanente\" is calque van \"referente fisso\""
+ },
+ {
+  "page": "home",
+  "line": 32,
+  "old": "Só então a encomenda fica completa",
+  "new": "Só então se produz a encomenda completa",
+  "why": "Betekenis verkeerd: het gaat om productie van de volledige order"
+ },
+ {
+  "page": "home",
+  "line": 35,
+  "old": "Refazemos gratuitamente. 100% grátis.",
+  "new": "Refazemo-lo gratuitamente. Sem qualquer custo.",
+  "why": "Dubbel \"gratuitamente/grátis\"; mist lijdend voorwerp"
+ },
+ {
+  "page": "home",
+  "line": 36,
+  "old": "na sua confirmação oficial da encomenda",
+  "new": "na confirmação oficial da sua encomenda",
+  "why": "Natuurlijker woordvolgorde"
+ },
+ {
+  "page": "home",
+  "line": 40,
+  "old": "Cada instrutora.",
+  "new": "Cada instrutor.",
+  "why": "Genderneutraal (elders \"instrutores\")"
+ },
+ {
+  "page": "home",
+  "line": 46,
+  "old": "O conceito «premium» não fica à porta.",
+  "new": "O «premium» não fica à porta.",
+  "why": "\"O conceito\" is vertaald opvulsel"
+ },
+ {
+  "page": "home",
+  "line": 50,
+  "old": "No entanto, os seus alunos levam na mesma a sua marca para casa, que merece, portanto, o mesmo cuidado que o resto do seu estúdio.",
+  "new": "No entanto, é a sua marca que os seus alunos levam para casa, e ela merece o mesmo cuidado que o resto do estúdio.",
+  "why": "Bijzin \"que merece\" hangt verkeerd (verwijst naar \"casa\"); stroef"
+ },
+ {
+  "page": "home",
+  "line": 51,
+  "old": "das pessoas lembra-se da marca de um produto que usou.",
+  "new": "das pessoas lembram-se da marca de um produto que usaram.",
+  "why": "Congruentie na \"85% das pessoas\" (meervoud, zoals elders op de site)"
+ },
+ {
+  "page": "home",
+  "line": 60,
+  "old": "estende-se até ao portão da escola, ao ginásio e ao supermercado, ou seja, a todos aqueles locais a que não tem acesso",
+  "new": "chega ao portão da escola, ao ginásio e ao supermercado: a todos os sítios onde o seu estúdio não chega",
+  "why": "Vertaald klinkend (\"estende-se até\", \"ou seja\")"
+ },
+ {
+  "page": "home",
+  "line": 60,
+  "old": "«Desculpa, onde compraste esta mala?»",
+  "new": "«Desculpe, onde comprou esse saco?»",
+  "why": "Onder onbekenden is \"Desculpe\" natuurlijker; tote bag = \"saco\", niet \"mala\"; \"esse\" (tas van de ander)"
+ },
+ {
+  "page": "home",
+  "line": 63,
+  "old": "Uma aluno vê",
+  "new": "Um aluno vê",
+  "why": "Geslachtsfout (\"Uma aluno\"); genderneutraal mannelijk"
+ },
+ {
+  "page": "home",
+  "line": 63,
+  "old": "E o que ela vê é o seu logótipo.",
+  "new": "E o que vê é o seu logótipo.",
+  "why": "Vrouwelijk voornaamwoord weg na genderneutrale keuze"
+ },
+ {
+  "page": "home",
+  "line": 63,
+  "old": "de que ela precisava",
+  "new": "de que precisava",
+  "why": "Idem, genderneutraal"
+ },
+ {
+  "page": "home",
+  "line": 63,
+  "old": "em que ela não aparece",
+  "new": "em que não aparece",
+  "why": "Idem, genderneutraal"
+ },
+ {
+  "page": "home",
+  "line": 75,
+  "old": "sem IVA · o preço é-lhe por si decidido",
+  "new": "deduzido o IVA · o preço é decidido por si",
+  "why": "Onnatuurlijke constructie \"é-lhe por si decidido\"; margevorm uniform"
+ },
+ {
+  "page": "home",
+  "line": 76,
+  "old": "de margem por par, sem IVA (52%)",
+  "new": "de margem por par, deduzido o IVA (52%)",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "home",
+  "line": 79,
+  "old": "por cada par de meias, sem IVA,",
+  "new": "por cada par de meias, deduzido o IVA,",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "home",
+  "line": 90,
+  "old": "por par, sem IVA,",
+  "new": "por par, deduzido o IVA,",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "home",
+  "line": 94,
+  "old": "não significa nada",
+  "new": "não lhe diz nada",
+  "why": "Natuurlijker idioom"
+ },
+ {
+  "page": "home",
+  "line": 103,
+  "old": "tratamos de tudo nós",
+  "new": "tratamos nós de tudo",
+  "why": "Woordvolgorde PT-PT"
+ },
+ {
+  "page": "home",
+  "line": 110,
+  "old": "Do que nos encarregamos nós",
+  "new": "O que fazemos nós",
+  "why": "Ongrammaticaal/vertaald (\"Do que nos encarregamos\")"
+ },
+ {
+  "page": "home",
+  "line": 117,
+  "old": "A norma europeia, aplicada",
+  "new": "O regulamento europeu, aplicado",
+  "why": "REACH is een regulamento, geen norma"
+ },
+ {
+  "page": "home",
+  "line": 125,
+  "old": "como o seu pedido é confecionado",
+  "new": "como a sua encomenda é produzida",
+  "why": "Vaste term \"encomenda\"; \"confecionado\" past niet"
+ },
+ {
+  "page": "home",
+  "line": 125,
+  "old": "Com a nossa empresa, um erro grave",
+  "new": "Connosco, um erro grave",
+  "why": "Vertaald klinkend"
+ },
+ {
+  "page": "home",
+  "line": 125,
+  "old": "Todas as suas perguntas serão respondidas pelo próprio fundador.",
+  "new": "É o próprio fundador que responde a todas as suas perguntas.",
+  "why": "Passief klinkt vertaald"
+ },
+ {
+  "page": "home",
+  "line": 129,
+  "old": "São frequentemente obrigatórios",
+  "new": "São frequentemente obrigatórias",
+  "why": "Congruentie met \"meias\" (vrouwelijk)"
+ },
+ {
+  "page": "home",
+  "line": 133,
+  "old": "A mala para ir às aulas",
+  "new": "O saco para ir às aulas",
+  "why": "Tote bag = \"saco\"; \"mala\" is handtas/koffer"
+ },
+ {
+  "page": "home",
+  "line": 134,
+  "old": "Toalha para Reformer Calma",
+  "new": "Toalha para reformer Calma",
+  "why": "Vaste term met kleine letter (zoals elders)"
+ },
+ {
+  "page": "home",
+  "line": 135,
+  "old": "Concebido para o Reformer",
+  "new": "Concebida para o reformer",
+  "why": "Congruentie met \"toalha\" (vrouwelijk); kleine letter"
+ },
+ {
+  "page": "home",
+  "line": 135,
+  "old": "tecido de camurça macio",
+  "new": "tecido macio tipo camurça",
+  "why": "Geen echte camurça; consistent met toalha-pagina"
+ },
+ {
+  "page": "home",
+  "line": 135,
+  "old": "parte traseira antiderrapante",
+  "new": "verso antiderrapante",
+  "why": "\"parte traseira\" klinkt als auto; toalha-pagina zegt \"verso\""
+ },
+ {
+  "page": "home",
+  "line": 135,
+  "old": "A partir de 50 unidades, a partir de 11,95 €",
+  "new": "Encomenda mínima de 50 unidades, a partir de 11,95 €",
+  "why": "Dubbel \"a partir de\"; vaste term"
+ },
+ {
+  "page": "home",
+  "line": 137,
+  "old": "O que ganha ao",
+  "new": "O que ganha com a",
+  "why": "\"ao\" + merknaam is ongrammaticaal (bron: \"Cosa ottieni con\"); controleer volgend element"
+ },
+ {
+  "page": "home",
+  "line": 153,
+  "old": "Certificado segundo a norma REACH",
+  "new": "Verificado de acordo com o REACH",
+  "why": "REACH is geen certificaat/norm; bron zegt \"Verificato\"; claim niet overdrijven"
+ },
+ {
+  "page": "home",
+  "line": 154,
+  "old": "A norma europeia aplica-se também à sola antiderrapante.",
+  "new": "O regulamento europeu, aplicado também à sola antiderrapante.",
+  "why": "REACH = regulamento"
+ },
+ {
+  "page": "home",
+  "line": 155,
+  "old": "sempre incluída",
+  "new": "sempre incluído",
+  "why": "Congruentie met \"envio\" (mannelijk)"
+ },
+ {
+  "page": "home",
+  "line": 161,
+  "old": "o mundo do Pilates",
+  "new": "o mundo do pilates",
+  "why": "Kleine letter, consistent"
+ },
+ {
+  "page": "home",
+  "line": 162,
+  "old": "ninguém se tinha parado a pensar",
+  "new": "ninguém tinha parado para pensar",
+  "why": "Hispanisme (\"pararse\"); PT: parar para pensar"
+ },
+ {
+  "page": "home",
+  "line": 163,
+  "old": "Enquanto se concentra na sua comunidade",
+  "new": "Enquanto se dedica à sua comunidade",
+  "why": "Herhaling van \"concentrar\" in opeenvolgende zinnen"
+ },
+ {
+  "page": "home",
+  "line": 170,
+  "old": "a sua primeira aluno regressou",
+  "new": "o seu primeiro aluno voltou",
+  "why": "Geslachtsfout (\"primeira aluno\")"
+ },
+ {
+  "page": "home",
+  "line": 177,
+  "old": "entre 39 % e 54 %, líquida de IVA,",
+  "new": "entre 39% e 54%, deduzido o IVA,",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm); spatiëring % uniform"
+ },
+ {
+  "page": "home",
+  "line": 182,
+  "old": "a normativa europeia sobre substâncias químicas",
+  "new": "a regulamentação europeia relativa às substâncias químicas",
+  "why": "\"normativa\" klinkt Spaans; uniform met andere pagina's"
+ },
+ {
+  "page": "home",
+  "line": 186,
+  "old": "Em até 24 horas",
+  "new": "No prazo de 24 horas",
+  "why": "\"em até\" is Braziliaans"
+ },
+ {
+  "page": "home",
+  "line": 201,
+  "old": "Toalha para Reformer",
+  "new": "Toalha para reformer",
+  "why": "Vaste term met kleine letter"
+ },
+ {
+  "page": "home",
+  "line": 212,
+  "old": "Verde salva",
+  "new": "Verde-salva",
+  "why": "Samengestelde kleurnaam met koppelteken"
+ },
+ {
+  "page": "home",
+  "line": 226,
+  "old": "Aproximadamente quantas peças?",
+  "new": "Quantas peças, aproximadamente?",
+  "why": "Natuurlijker woordvolgorde"
+ },
+ {
+  "page": "home",
+  "line": 240,
+  "old": "nós recuperamo-lo diretamente do seu perfil",
+  "new": "nós vamos buscá-lo diretamente ao seu perfil",
+  "why": "\"recuperar\" is vertaald klinkend"
+ },
+ {
+  "page": "home",
+  "line": 257,
+  "old": "temos tudo o que precisamos",
+  "new": "temos tudo aquilo de que precisamos",
+  "why": "Regentie \"precisar de\""
+ },
+ {
+  "page": "home",
+  "line": 263,
+  "old": "Aumentar o volume de negócios do seu estúdio sem necessidade de armazém",
+  "new": "Aumentar a faturação do seu estúdio sem stock",
+  "why": "Linktekst gelijk aan artikeltitel; \"armazém\" klopt niet"
+ },
+ {
+  "page": "home",
+  "line": 269,
+  "old": "Uma aluno paga",
+  "new": "Uma aluna paga",
+  "why": "Geslachtsfout; alt beschrijft één vrouw op de foto (enkelvoud, geen algemeen meervoud)"
+ },
+ {
+  "page": "home",
+  "line": 286,
+  "old": "Meias antiderrapantes, copos térmicos e tote bags personalizados com o seu logótipo. Margem de até 54%, mockup gratuito em 24 horas e envio gratuito para a Europa.",
+  "new": "Meias antiderrapantes, copos térmicos e tote bags com o seu logótipo. Até 54% de margem, mockup gratuito em 24 horas e envio gratuito na Europa.",
+  "why": "Meta description 163 tekens > 155"
+ },
+ {
+  "page": "home",
+  "line": 287,
+  "old": "Mediterrano Pilates · Meias de pilates e produtos com o seu logótipo",
+  "new": "Mediterrano Pilates · Meias de pilates com o seu logótipo",
+  "why": "Meta title 70 tekens > 60"
+ },
+ {
+  "page": "home",
+  "line": 290,
+  "old": "por par, líquida de IVA,",
+  "new": "por par, deduzido o IVA,",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "_common",
+  "line": 65,
+  "old": "Mais um vínculo",
+  "new": "Mais uma ligação",
+  "why": "\"vínculo\" klinkt formeel/vertaald"
+ },
+ {
+  "page": "_common",
+  "line": 76,
+  "old": "de margem, sem IVA)",
+  "new": "de margem, deduzido o IVA)",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "_common",
+  "line": 96,
+  "old": "sem o IVA, fica com",
+  "new": "deduzido o IVA, fica com",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "_common",
+  "line": 166,
+  "old": "Resposta breve",
+  "new": "Resposta curta",
+  "why": "Uniform met \"A resposta curta:\" in de artikelen"
+ },
+ {
+  "page": "b_aprire",
+  "line": 4,
+  "old": "e qual o retorno financeiro que isso lhe traz",
+  "new": "e quanto lhe rende",
+  "why": "Omslachtig/vertaald; blogoverzicht zegt \"quanto lhe rende\""
+ },
+ {
+  "page": "b_aprire",
+  "line": 16,
+  "old": "Sob orçamento",
+  "new": "Mediante orçamento",
+  "why": "Vaste formulering elders; \"sob orçamento\" is geen PT-PT"
+ },
+ {
+  "page": "b_aprire",
+  "line": 22,
+  "old": "é o produto que vende mais rapidamente",
+  "new": "é o produto que se vende mais depressa",
+  "why": "Reflexief nodig"
+ },
+ {
+  "page": "b_aprire",
+  "line": 32,
+  "old": "deduzido o IVA (23%) fica com",
+  "new": "deduzido o IVA (23%), fica com",
+  "why": "Komma na bijzin ontbreekt"
+ },
+ {
+  "page": "b_aprire",
+  "line": 47,
+  "old": "Com a nossa empresa, um erro grave",
+  "new": "Connosco, um erro grave",
+  "why": "Vertaald klinkend"
+ },
+ {
+  "page": "b_aprire",
+  "line": 48,
+  "old": "O que encomendar ao abrir um estúdio de pilates, quanto e quando? Um plano com a encomenda mínima, prazos e margem, além de um mockup gratuito com o seu logótipo.",
+  "new": "O que encomendar ao abrir um estúdio de pilates, quanto e quando: encomenda mínima, prazos, margem e mockup gratuito com o seu logótipo.",
+  "why": "Meta description 162 tekens > 155"
+ },
+ {
+  "page": "b_aprire",
+  "line": 49,
+  "old": "Abrir um estúdio de pilates: o seu logótipo desde o primeiro dia · Mediterrano Pilates",
+  "new": "Abrir um estúdio de pilates · Mediterrano Pilates",
+  "why": "Meta title 89 tekens > 60"
+ },
+ {
+  "page": "b_calze",
+  "line": 6,
+  "old": "o de qualquer marca ou o do seu estúdio",
+  "new": "o de uma marca qualquer ou o do seu estúdio",
+  "why": "\"uma marca qualquer\" = willekeurig merk (bedoelde betekenis)"
+ },
+ {
+  "page": "b_calze",
+  "line": 10,
+  "old": "Ao oferecer-lhes meias personalizadas",
+  "new": "Ao disponibilizar-lhes meias personalizadas",
+  "why": "\"oferecer\" suggereert gratis weggeven; het gaat om verkoop"
+ },
+ {
+  "page": "b_calze",
+  "line": 12,
+  "old": "um corte a meio da perna",
+  "new": "um corte a meio da barriga da perna",
+  "why": "Vaste beschrijving; \"meio da perna\" is dubbelzinnig"
+ },
+ {
+  "page": "b_calze",
+  "line": 12,
+  "old": "normativa europeia REACH",
+  "new": "regulamento europeu REACH",
+  "why": "REACH = regulamento; \"normativa\" klinkt Spaans"
+ },
+ {
+  "page": "b_calze",
+  "line": 18,
+  "old": "O corte chega a meio da perna",
+  "new": "O corte chega a meio da barriga da perna",
+  "why": "Vaste beschrijving"
+ },
+ {
+  "page": "b_calze",
+  "line": 18,
+  "old": "normativa europeia REACH",
+  "new": "regulamento europeu REACH",
+  "why": "REACH = regulamento"
+ },
+ {
+  "page": "b_calze",
+  "line": 24,
+  "old": "bordado em malha",
+  "new": "bordado na malha",
+  "why": "Lidwoord nodig"
+ },
+ {
+  "page": "b_calze",
+  "line": 28,
+  "old": "Meias de pilates personalizadas: o guia para o seu estúdio · Mediterrano Pilates",
+  "new": "Meias de pilates personalizadas · Mediterrano Pilates",
+  "why": "Meta title 82 tekens > 60"
+ },
+ {
+  "page": "b_fatturato",
+  "line": 16,
+  "old": "Aprova a pré-visualização",
+  "new": "Aprove a pré-visualização",
+  "why": "Gebiedende wijs, zoals de andere stappen (\"Solicite\")"
+ },
+ {
+  "page": "b_fatturato",
+  "line": 31,
+  "old": "Aumentar a faturação do seu estúdio sem stock · Mediterrano Pilates",
+  "new": "Aumentar a faturação sem stock · Mediterrano Pilates",
+  "why": "Meta title 71 tekens > 60"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 14,
+  "old": "garantem, assim, à marca a presença mais constante",
+  "new": "garantem, assim, à sua marca uma presença mais constante",
+  "why": "Stroef/vertaald"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 24,
+  "old": "a marca do seu estúdio?",
+  "new": "a marca do meu estúdio?",
+  "why": "FAQ-vraag in ik-vorm, zoals de andere vragen"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 30,
+  "old": "Fidelizar os seus alunos com produtos que exibem o seu logótipo · Mediterrano Pilates",
+  "new": "Fidelizar alunos com o seu logótipo · Mediterrano Pilates",
+  "why": "Meta title 87 tekens > 60"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 9,
+  "old": "Existem três técnicas mais comuns:",
+  "new": "As três técnicas mais comuns são",
+  "why": "Ongrammaticaal (\"existem três técnicas mais comuns\")"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 10,
+  "old": "a olho nu",
+  "new": "a olho",
+  "why": "\"a olho nu\" = met het blote oog; bedoeld is \"op het oog/geschat\""
+ },
+ {
+  "page": "b_fornitore",
+  "line": 18,
+  "old": "merecem uma pergunta: pergunte se se trata de mercadoria já produzida e não de uma encomenda feita à sua medida",
+  "new": "merecem atenção: confirme se não se trata de mercadoria já produzida, em vez de uma encomenda feita à medida",
+  "why": "Herhaling pergunta/pergunte; logica omgedraaid"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 20,
+  "old": "Na nossa empresa, nas meias,",
+  "new": "Connosco, nas meias,",
+  "why": "Vertaald klinkend"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 33,
+  "old": "Escolher um fornecedor de meias antiderrapantes personalizadas · Mediterrano Pilates",
+  "new": "Fornecedor de meias antiderrapantes · Mediterrano Pilates",
+  "why": "Meta title 85 tekens > 60"
+ },
+ {
+  "page": "b_kit",
+  "line": 34,
+  "old": "Sem o IVA (23%), fica",
+  "new": "Deduzido o IVA (23%), fica",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "b_kit",
+  "line": 45,
+  "old": "mas não o ajudou a inscrever-se",
+  "new": "mas não o levou a inscrever-se",
+  "why": "Natuurlijker"
+ },
+ {
+  "page": "b_kit",
+  "line": 66,
+  "old": "Kit de boas-vindas para os novos alunos: o que incluir, quanto custa e como conseguir mais inscrições · Mediterrano Pilates",
+  "new": "Kit de boas-vindas para novos alunos · Mediterrano Pilates",
+  "why": "Meta title 126 tekens > 60"
+ },
+ {
+  "page": "b_prezzo",
+  "line": 3,
+  "old": "já descontado o IVA",
+  "new": "deduzido o IVA",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "b_prezzo",
+  "line": 5,
+  "old": "Líquido de IVA (23%) e do custo, ficam-lhe",
+  "new": "Deduzidos o IVA (23%) e o custo, ficam-lhe",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "b_prezzo",
+  "line": 8,
+  "old": "em até 24 horas",
+  "new": "no prazo de 24 horas",
+  "why": "\"em até\" is Braziliaans"
+ },
+ {
+  "page": "b_prezzo",
+  "line": 36,
+  "old": "já descontado o IVA",
+  "new": "deduzido o IVA",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "b_prezzo",
+  "line": 40,
+  "old": "proporciona-lhe, líquido de IVA, uma margem",
+  "new": "proporciona-lhe, deduzido o IVA, uma margem",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "b_prezzo",
+  "line": 46,
+  "old": "Quanto custam as meias antiderrapantes personalizadas com o seu logótipo · Mediterrano Pilates",
+  "new": "Quanto custam as meias com logótipo · Mediterrano Pilates",
+  "why": "Meta title 96 tekens > 60"
+ },
+ {
+  "page": "b_tote",
+  "line": 26,
+  "old": "Tote bag personalizada com o logótipo do seu estúdio de pilates · Mediterrano Pilates",
+  "new": "Tote bag com o logótipo do seu estúdio · Mediterrano Pilates",
+  "why": "Meta title 88 tekens > 60"
+ },
+ {
+  "page": "b_vendere",
+  "line": 5,
+  "old": "uma tote bag por 7,45 € cada",
+  "new": "uma tote bag a 7,45 € cada (IVA não incluído)",
+  "why": "Inkoopprijs zonder IVA-vermelding"
+ },
+ {
+  "page": "b_vendere",
+  "line": 13,
+  "old": "Líquido de IVA, tem",
+  "new": "Deduzido o IVA, tem",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "b_vendere",
+  "line": 17,
+  "old": "O que lhe resta líquido de IVA",
+  "new": "O que lhe resta, deduzido o IVA",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "b_vendere",
+  "line": 22,
+  "old": "sob orçamento",
+  "new": "mediante orçamento",
+  "why": "Vaste formulering; \"sob orçamento\" is geen PT-PT"
+ },
+ {
+  "page": "b_vendere",
+  "line": 31,
+  "old": "Quem se esquece das meias, costuma",
+  "new": "Quem se esquece das meias costuma",
+  "why": "Geen komma tussen onderwerp en werkwoord"
+ },
+ {
+  "page": "b_vendere",
+  "line": 33,
+  "old": "Quem as vê, pergunta",
+  "new": "Quem as vê pergunta",
+  "why": "Geen komma tussen onderwerp en werkwoord"
+ },
+ {
+  "page": "b_vendere",
+  "line": 38,
+  "old": "Aumentar o volume de negócios sem stock",
+  "new": "Aumentar a faturação do seu estúdio sem stock",
+  "why": "Linktekst gelijk aan artikeltitel"
+ },
+ {
+  "page": "b_vendere",
+  "line": 40,
+  "old": "Não. Encomendas de 50 pares",
+  "new": "Não. Pode encomendar a partir de 50 pares",
+  "why": "Onvolledige zin"
+ },
+ {
+  "page": "b_vendere",
+  "line": 42,
+  "old": "por par, sem IVA.",
+  "new": "por par, deduzido o IVA.",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "b_vendere",
+  "line": 48,
+  "old": "O que vender na receção de um estúdio de Pilates · Mediterrano Pilates",
+  "new": "O que vender na receção do estúdio · Mediterrano Pilates",
+  "why": "Meta title 74 tekens > 60; ook hoofdletter \"Pilates\" inconsistent"
+ },
+ {
+  "page": "barre",
+  "line": 9,
+  "old": "já descontado o IVA",
+  "new": "deduzido o IVA",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "barre",
+  "line": 18,
+  "old": "Preços de compra com IVA não incluído e preços de venda indicativos com IVA incluído",
+  "new": "Preços de compra IVA não incluído e preços de venda indicativos IVA incluído",
+  "why": "Vaste formule zonder \"com\" (zoals fisio/yoga)"
+ },
+ {
+  "page": "barre",
+  "line": 20,
+  "old": "sola antiderrapante em PVC ou silicone em toda a sola",
+  "new": "aderência em PVC ou silicone em toda a sola",
+  "why": "Herhaling \"sola\""
+ },
+ {
+  "page": "barre",
+  "line": 25,
+  "old": "sem contar com o IVA,",
+  "new": "deduzido o IVA,",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "barre",
+  "line": 43,
+  "old": "com o seu logótipo, a partir de 50 pares.",
+  "new": "com o seu logótipo, desde 50 pares.",
+  "why": "Meta description 156 tekens > 155"
+ },
+ {
+  "page": "barre",
+  "line": 44,
+  "old": "Produtos personalizados para estúdios de barre · Mediterrano Pilates",
+  "new": "Produtos para estúdios de barre · Mediterrano Pilates",
+  "why": "Meta title 70 tekens > 60"
+ },
+ {
+  "page": "blog",
+  "line": 5,
+  "old": "estúdio de Pilates",
+  "new": "estúdio de pilates",
+  "why": "Kleine letter, consistent"
+ },
+ {
+  "page": "blog",
+  "line": 6,
+  "old": "estúdio de Pilates",
+  "new": "estúdio de pilates",
+  "why": "Kleine letter, consistent"
+ },
+ {
+  "page": "blog",
+  "line": 15,
+  "old": "e, sem o IVA, ficam-lhe",
+  "new": "e, deduzido o IVA, ficam-lhe",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "blog",
+  "line": 18,
+  "old": "Como aumentar o volume de negócios do seu estúdio sem ter de manter stock",
+  "new": "Como aumentar a faturação do seu estúdio sem stock",
+  "why": "Gelijk aan artikeltitel"
+ },
+ {
+  "page": "blog",
+  "line": 23,
+  "old": "qual é o verdadeiro pedido mínimo",
+  "new": "qual é a verdadeira encomenda mínima",
+  "why": "Vaste term \"encomenda mínima\""
+ },
+ {
+  "page": "blog",
+  "line": 29,
+  "old": "Blog do Mediterrano Pilates",
+  "new": "Blog da Mediterrano Pilates",
+  "why": "Merk overal vrouwelijk (\"a Mediterrano Pilates\")"
+ },
+ {
+  "page": "chisiamo",
+  "line": 11,
+  "old": "Concentra-se na sua comunidade, e eu garanto",
+  "new": "Enquanto se dedica à sua comunidade, eu garanto",
+  "why": "Onduidelijk onderwerp; vertaald klinkend"
+ },
+ {
+  "page": "chisiamo",
+  "line": 19,
+  "old": "toalhas para Reformer",
+  "new": "toalhas para reformer",
+  "why": "Vaste term met kleine letter"
+ },
+ {
+  "page": "chisiamo",
+  "line": 30,
+  "old": "Cada vez mais estúdios de pilates, yoga e barre, em toda a Europa e não só, vendem produtos com a sua própria marca graças à Mediterrano Pilates.",
+  "new": "Os estúdios de pilates, yoga e barre de toda a Europa e não só podem vender produtos com a sua própria marca graças à Mediterrano Pilates.",
+  "why": "Claim suggereert bestaande klanten/tractie (projectregel: nog geen klanten); inhoudelijk laten bevestigen"
+ },
+ {
+  "page": "chisiamo",
+  "line": 38,
+  "old": "toalha para Reformer Calma",
+  "new": "toalha para reformer Calma",
+  "why": "Vaste term met kleine letter"
+ },
+ {
+  "page": "come",
+  "line": 5,
+  "old": "uma marca do Ecomtierra Group SL",
+  "new": "uma marca da Ecomtierra Group SL",
+  "why": "Bedrijf vrouwelijk (a sociedade), zoals op andere pagina's"
+ },
+ {
+  "page": "come",
+  "line": 22,
+  "old": "como a sua encomenda é realizada",
+  "new": "como a sua encomenda é produzida",
+  "why": "Natuurlijker"
+ },
+ {
+  "page": "come",
+  "line": 24,
+  "old": "Diretamente com o fundador, Giel Mallens,",
+  "new": "É o próprio fundador, Giel Mallens,",
+  "why": "Antwoord sluit niet aan op \"Quem é...?\""
+ },
+ {
+  "page": "faq",
+  "line": 3,
+  "old": "que todos os estúdios se fazem",
+  "new": "que todos os estúdios fazem",
+  "why": "Calque van \"se hacen/si fanno\""
+ },
+ {
+  "page": "faq",
+  "line": 15,
+  "old": "a normativa europeia sobre substâncias químicas",
+  "new": "a regulamentação europeia relativa às substâncias químicas",
+  "why": "\"normativa\" klinkt Spaans; uniform"
+ },
+ {
+  "page": "faq",
+  "line": 27,
+  "old": "É algo mais, e por trás disso existem três tipos de margem.",
+  "new": "É mais do que isso: por trás existem três tipos de margem.",
+  "why": "Vertaald klinkend"
+ },
+ {
+  "page": "faq",
+  "line": 32,
+  "old": "Cada vez mais estúdios de pilates, yoga e barre, em toda a Europa e não só, vendem produtos com a sua própria marca graças à Mediterrano Pilates.",
+  "new": "Os estúdios de pilates, yoga e barre de toda a Europa e não só podem vender produtos com a sua própria marca graças à Mediterrano Pilates.",
+  "why": "Claim suggereert bestaande klanten (projectregel: nog geen klanten); inhoudelijk laten bevestigen"
+ },
+ {
+  "page": "faq",
+  "line": 37,
+  "old": "com envio gratuito em Portugal e em toda a Europa incluído",
+  "new": "com envio gratuito para Portugal e toda a Europa",
+  "why": "\"gratuito ... incluído\" dubbel en stroef"
+ },
+ {
+  "page": "fisio",
+  "line": 8,
+  "old": "para oferecer aos seus pacientes na receção",
+  "new": "para vender aos seus pacientes na receção",
+  "why": "\"oferecer\" = gratis geven; botst met \"Vender, não oferecer\" op dezelfde pagina"
+ },
+ {
+  "page": "fisio",
+  "line": 9,
+  "old": "propriocepção",
+  "new": "proprioceção",
+  "why": "Spelling PT-PT (AO90, zoals receção/perceção)"
+ },
+ {
+  "page": "fisio",
+  "line": 11,
+  "old": "para oferecer aos seus pacientes na receção",
+  "new": "para vender aos seus pacientes na receção",
+  "why": "Idem: niet gratis weggeven (deontologie)"
+ },
+ {
+  "page": "fisio",
+  "line": 12,
+  "old": "propriocepção",
+  "new": "proprioceção",
+  "why": "Spelling PT-PT (AO90)"
+ },
+ {
+  "page": "fisio",
+  "line": 13,
+  "old": "de margem por par, sem IVA",
+  "new": "de margem por par, deduzido o IVA",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "fisio",
+  "line": 17,
+  "old": "e é para eles que esta página existe",
+  "new": "e é para elas que esta página existe",
+  "why": "Verwijst naar \"clínicas\" (vrouwelijk)"
+ },
+ {
+  "page": "fisio",
+  "line": 18,
+  "old": "propriocepção",
+  "new": "proprioceção",
+  "why": "Spelling PT-PT (AO90)"
+ },
+ {
+  "page": "fisio",
+  "line": 21,
+  "old": "que realizarem um percurso com várias sessões",
+  "new": "que fizerem um programa de várias sessões",
+  "why": "\"percurso\" is calque van IT \"percorso\""
+ },
+ {
+  "page": "fisio",
+  "line": 22,
+  "old": "Propriocepção",
+  "new": "Proprioceção",
+  "why": "Spelling PT-PT (AO90)"
+ },
+ {
+  "page": "fisio",
+  "line": 39,
+  "old": "sola antiderrapante em PVC ou silicone em toda a sola",
+  "new": "aderência em PVC ou silicone em toda a sola",
+  "why": "Herhaling \"sola\""
+ },
+ {
+  "page": "fisio",
+  "line": 44,
+  "old": "a um preço de grosso de cerca de",
+  "new": "a preço grossista de cerca de",
+  "why": "Vaste term \"preço grossista\""
+ },
+ {
+  "page": "fisio",
+  "line": 44,
+  "old": "(sem contar com o IVA)",
+  "new": "(deduzido o IVA)",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "fisio",
+  "line": 50,
+  "old": "que pode precisar esta leitura",
+  "new": "que pode clarificar esta leitura",
+  "why": "\"precisar\" in deze betekenis is italianisme"
+ },
+ {
+  "page": "fisio",
+  "line": 65,
+  "old": "com o ato médico",
+  "new": "com o ato clínico",
+  "why": "Fysiotherapeut is geen arts; \"ato médico\" onjuist"
+ },
+ {
+  "page": "fisio",
+  "line": 68,
+  "old": "sem ligação ao ato médico",
+  "new": "sem ligação ao ato clínico",
+  "why": "Idem"
+ },
+ {
+  "page": "fisio",
+  "line": 72,
+  "old": "estúdio de Pilates",
+  "new": "estúdio de pilates",
+  "why": "Kleine letter, consistent"
+ },
+ {
+  "page": "fisio",
+  "line": 74,
+  "old": "A encomenda é de 50 pares",
+  "new": "A encomenda mínima é de 50 pares",
+  "why": "Vaste term; betekenis (minimum)"
+ },
+ {
+  "page": "fisio",
+  "line": 82,
+  "old": "incluindo para clínicas de fisioterapia",
+  "new": "também para clínicas de fisioterapia",
+  "why": "Natuurlijker"
+ },
+ {
+  "page": "fisio",
+  "line": 85,
+  "old": "propriocepção",
+  "new": "proprioceção",
+  "why": "Spelling PT-PT (AO90)"
+ },
+ {
+  "page": "fisio",
+  "line": 94,
+  "old": "Produtos personalizados para clínicas de fisioterapia · Mediterrano Pilates",
+  "new": "Produtos para clínicas de fisioterapia · Mediterrano Pilates",
+  "why": "Meta title 77 tekens > 60"
+ },
+ {
+  "page": "legal",
+  "line": 1,
+  "old": "Notas legais, política de privacidade e condições de venda · Mediterrano",
+  "new": "Notas legais e condições de venda · Mediterrano Pilates",
+  "why": "Meta title 76 tekens > 60; volledige merknaam"
+ },
+ {
+  "page": "legal",
+  "line": 20,
+  "old": "está alojado pela Netlify",
+  "new": "está alojado na Netlify",
+  "why": "Natuurlijker voorzetsel"
+ },
+ {
+  "page": "legal",
+  "line": 57,
+  "old": "«Recusar tudo»",
+  "new": "«Rejeitar tudo»",
+  "why": "Moet gelijk zijn aan de knoptekst in de cookiebanner (_common 4)"
+ },
+ {
+  "page": "legal",
+  "line": 75,
+  "old": "O prazo de entrega estimativo",
+  "new": "O prazo de entrega estimado",
+  "why": "\"estimativo\" is geen gangbaar bijvoeglijk naamwoord hier"
+ },
+ {
+  "page": "mockup",
+  "line": 5,
+  "old": "a marca do Ecomtierra Group SL",
+  "new": "a marca da Ecomtierra Group SL",
+  "why": "Bedrijf vrouwelijk, consistent"
+ },
+ {
+  "page": "mockup",
+  "line": 7,
+  "old": "Encomendas apenas após aprovar o design e o preço definitivo.",
+  "new": "Só encomenda depois de aprovar o design e o preço definitivos.",
+  "why": "Congruentie (twee zelfst. nw.); natuurlijker"
+ },
+ {
+  "page": "mockup",
+  "line": 9,
+  "old": "não é um ticket automático",
+  "new": "e não uma resposta automática",
+  "why": "Anglicisme \"ticket\"; zinsbouw"
+ },
+ {
+  "page": "mockup",
+  "line": 12,
+  "old": "Dentro de 24 horas, receberá",
+  "new": "No prazo de 24 horas, receberá",
+  "why": "\"Dentro de\" = na afloop van; bedoeld is binnen 24 uur"
+ },
+ {
+  "page": "mockup",
+  "line": 18,
+  "old": "e recebe o respetivo orçamento",
+  "new": "e, em seguida, receberá o respetivo orçamento",
+  "why": "Onderwerp lijkt nu \"o mockup\""
+ },
+ {
+  "page": "mockup",
+  "line": 22,
+  "old": "acompanha pessoalmente cada encomenda, sendo o contacto direto",
+  "new": "acompanha pessoalmente cada encomenda e é o seu contacto direto",
+  "why": "Gerundium klinkt vertaald"
+ },
+ {
+  "page": "mockup",
+  "line": 23,
+  "old": "Mockup gratuito em 24 horas: uma pré-visualização com o logótipo do seu estúdio no produto, sem compromisso. Depois, a decisão é sua. Envio gratuito na Europa.",
+  "new": "Mockup gratuito em 24 horas: o logótipo do seu estúdio no produto, sem compromisso. Depois, a decisão é sua. Envio gratuito na Europa.",
+  "why": "Meta description 159 tekens > 155"
+ },
+ {
+  "page": "prezzi",
+  "line": 5,
+  "old": "uma marca do Ecomtierra Group SL",
+  "new": "uma marca da Ecomtierra Group SL",
+  "why": "Bedrijf vrouwelijk, consistent"
+ },
+ {
+  "page": "prezzi",
+  "line": 6,
+  "old": "Uma precisão antes dos números",
+  "new": "Um esclarecimento antes dos números",
+  "why": "Italianisme (\"precisazione\")"
+ },
+ {
+  "page": "prezzi",
+  "line": 31,
+  "old": "o design e o preço definitivo.",
+  "new": "o design e o preço definitivos.",
+  "why": "Congruentie (twee zelfst. nw.)"
+ },
+ {
+  "page": "socks",
+  "line": 4,
+  "old": "em vez de qualquer outra marca",
+  "new": "em vez do de outra marca",
+  "why": "Logica: naam van uw merk i.p.v. dat van een ander merk"
+ },
+ {
+  "page": "socks",
+  "line": 8,
+  "old": "já descontado o IVA",
+  "new": "deduzido o IVA",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "socks",
+  "line": 11,
+  "old": "são procuradas em muitos estúdios",
+  "new": "são exigidas em muitos estúdios",
+  "why": "Vertaalfout: bron \"richieste\" = vereist, niet \"gezocht\""
+ },
+ {
+  "page": "socks",
+  "line": 11,
+  "old": "já as compram, em algum lugar",
+  "new": "já as compram, algures",
+  "why": "\"em algum lugar\" is Braziliaans"
+ },
+ {
+  "page": "socks",
+  "line": 19,
+  "old": "deduzindo o IVA (23%)",
+  "new": "deduzido o IVA (23%)",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "telo",
+  "line": 4,
+  "old": "e vende-a na receção",
+  "new": "e o estúdio vende-a na receção",
+  "why": "Onderwerpwissel onduidelijk (lijkt \"os alunos\")"
+ },
+ {
+  "page": "telo",
+  "line": 6,
+  "old": "em tecido de camurça macio",
+  "new": "em tecido macio tipo camurça",
+  "why": "Geen echte camurça; consistent met regel 19"
+ },
+ {
+  "page": "telo",
+  "line": 9,
+  "old": "em até 24 horas",
+  "new": "no prazo de 24 horas",
+  "why": "\"em até\" is Braziliaans"
+ },
+ {
+  "page": "telo",
+  "line": 30,
+  "old": "Lucro por unidade, líquido de IVA",
+  "new": "Margem por unidade, deduzido o IVA",
+  "why": "Uniforme term \"margem\" en margevorm"
+ },
+ {
+  "page": "telo",
+  "line": 37,
+  "old": "A decisão sobre o valor a ser pago pelos seus alunos é sua.",
+  "new": "É a si que cabe decidir quanto pagam os seus alunos.",
+  "why": "\"a ser pago\" is Braziliaanse constructie"
+ },
+ {
+  "page": "telo",
+  "line": 51,
+  "old": "uma aba que recai sobre o apoio para a cabeça",
+  "new": "uma aba que cai sobre o apoio de cabeça",
+  "why": "\"recai\" verkeerd werkwoord; term consistent met regel 21"
+ },
+ {
+  "page": "telo",
+  "line": 59,
+  "old": "em tecido camurça",
+  "new": "em tecido tipo camurça",
+  "why": "Geen echte camurça; consistent"
+ },
+ {
+  "page": "telo",
+  "line": 60,
+  "old": "Toalha antiderrapante para reformer com o logótipo do seu estúdio · Mediterrano Pilates",
+  "new": "Toalha para reformer com logótipo · Mediterrano Pilates",
+  "why": "Meta title 90 tekens > 60"
+ },
+ {
+  "page": "tote",
+  "line": 4,
+  "old": "uma marca do Ecomtierra Group SL",
+  "new": "uma marca da Ecomtierra Group SL",
+  "why": "Bedrijf vrouwelijk, consistent"
+ },
+ {
+  "page": "tote",
+  "line": 22,
+  "old": "Onde pode comprar",
+  "new": "Onde posso comprar",
+  "why": "FAQ-vraag in ik-vorm, zoals de andere"
+ },
+ {
+  "page": "tote",
+  "line": 24,
+  "old": "Porquê oferecer uma tote bag",
+  "new": "Porquê vender uma tote bag",
+  "why": "Antwoord gaat over verkoop; \"oferecer\" = gratis geven"
+ },
+ {
+  "page": "tote",
+  "line": 31,
+  "old": "Preços com IVA não incluído.",
+  "new": "Preços IVA não incluído.",
+  "why": "Vaste formule zonder \"com\""
+ },
+ {
+  "page": "tumbler",
+  "line": 4,
+  "old": "uma marca do Ecomtierra Group SL",
+  "new": "uma marca da Ecomtierra Group SL",
+  "why": "Bedrijf vrouwelijk, consistent"
+ },
+ {
+  "page": "tumbler",
+  "line": 4,
+  "old": "cada mesinha de bar",
+  "new": "cada mesa de café",
+  "why": "Natuurlijker in PT-PT"
+ },
+ {
+  "page": "tumbler",
+  "line": 25,
+  "old": "discreta ou bem visível",
+  "new": "discreto ou bem visível",
+  "why": "Verwijst naar logótipo (mannelijk), zoals elders"
+ },
+ {
+  "page": "tumbler",
+  "line": 31,
+  "old": "Preços com IVA não incluído.",
+  "new": "Preços IVA não incluído.",
+  "why": "Vaste formule zonder \"com\""
+ },
+ {
+  "page": "socks",
+  "line": 37,
+  "old": "Preços com IVA não incluído.",
+  "new": "Preços IVA não incluído.",
+  "why": "Vaste formule zonder \"com\""
+ },
+ {
+  "page": "yoga",
+  "line": 15,
+  "old": "de margem por par (≈43–52%)",
+  "new": "de margem por par, deduzido o IVA (≈43–52%)",
+  "why": "Margevermelding zonder IVA-aanduiding; uniform"
+ },
+ {
+  "page": "yoga",
+  "line": 46,
+  "old": "sem contar com o IVA,",
+  "new": "deduzido o IVA,",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "yoga",
+  "line": 62,
+  "old": "sem o IVA, fica com",
+  "new": "deduzido o IVA, fica com",
+  "why": "Margevorm uniform: 'deduzido o IVA' (gekozen standaardvorm)"
+ },
+ {
+  "page": "yoga",
+  "line": 62,
+  "old": "A tote bag custa cerca de 7,45 € e é vendida por cerca de 14,95–19,95 €",
+  "new": "A tote bag custa cerca de 7,45 €, IVA não incluído, e é vendida por cerca de 14,95–19,95 €, IVA incluído",
+  "why": "IVA-aanduiding ontbreekt"
+ },
+ {
+  "page": "yoga",
+  "line": 62,
+  "old": "o copo térmico custa cerca de 11 € e é vendido por cerca de 24 €.",
+  "new": "o copo térmico custa cerca de 11 €, IVA não incluído, e é vendido por cerca de 24 €, IVA incluído.",
+  "why": "IVA-aanduiding ontbreekt"
+ },
+ {
+  "page": "yoga",
+  "line": 72,
+  "old": "Produtos personalizados para estúdios de yoga: meias antiderrapantes, tote bags e copos térmicos com o seu logótipo. A partir de 50 pares, mockup gratuito em 24 horas.",
+  "new": "Meias antiderrapantes, tote bags e copos térmicos com o logótipo do seu estúdio de yoga. A partir de 50 pares, mockup gratuito em 24 horas.",
+  "why": "Meta description 167 tekens > 155"
+ },
+ {
+  "page": "yoga",
+  "line": 73,
+  "old": "Produtos personalizados para estúdios de yoga · Mediterrano Pilates",
+  "new": "Produtos para estúdios de yoga · Mediterrano Pilates",
+  "why": "Meta title 69 tekens > 60"
+ }
+]
