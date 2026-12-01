@@ -46,6 +46,7 @@ TERMS = [
     (r"\bà aluna\b", "ao aluno"), (r"\buma aluna\b", "um aluno"), (r"\balunas\b", "alunos"), (r"\baluna\b", "aluno"),
     (r"\bAs suas alunas\b", "Os seus alunos"), (r"\bAs alunas\b", "Os alunos"),
     (r"3\.667 €", "3667 €"),
+    (r"≈8,50 € \(42%\)", "≈8,33 € (41%)"),
     (r"\bioga\b", "yoga"), (r"\bIoga\b", "Yoga"), (r"\bMediterraneo Pilates\b", "Mediterrano Pilates"),
     (r"\blogotipo", "logótipo"), (r"\bLogotipo", "Logótipo"), (r"\bpanturrilha\b", "barriga da perna"),
 ]
