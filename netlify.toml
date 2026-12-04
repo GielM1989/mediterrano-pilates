@@ -10,6 +10,14 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
 
+# Brandloom: persoonlijke link naar de ontwerpen van een studio, mediterranopilates.com/d/<token>.
+# Stuurt door naar haar klantpagina in Brandloom; de querystring gaat mee.
+[[redirects]]
+  from = "/d/*"
+  to = "https://brandloom.cogenta.nl/p/o/:splat"
+  status = 302
+  force = true
+
 # Internationale bio-link: mediterranopilates.com/free-design
 # Stuurt naar het mockupformulier onderaan de homepage in de taal van de browser (standaard Spaans), met UTM-tracking.
 
