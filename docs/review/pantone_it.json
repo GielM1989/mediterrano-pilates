@@ -1,0 +1,188 @@
+[
+ {
+  "file": "it/blog/aprire-uno-studio-di-pilates/index.html",
+  "old": "Il colore sarà esattamente quello del mio brand?",
+  "new": "Il colore sarà quello del mio brand?",
+  "occurrences": 2
+ },
+ {
+  "file": "it/blog/aprire-uno-studio-di-pilates/index.html",
+  "old": "Se hai un codice Pantone, lavoriamo esattamente in base a quel codice.",
+  "new": "Se hai un codice Pantone, lavoriamo con quel codice e riproduciamo il colore il più vicino possibile.",
+  "occurrences": 2
+ },
+ {
+  "file": "it/blog/aumentare-fatturato-studio-pilates-senza-magazzino/index.html",
+  "old": "Tutti e tre si personalizzano con il logo del tuo studio e il colore riprodotto esattamente in base al tuo codice Pantone.",
+  "new": "Tutti e tre si personalizzano con il logo del tuo studio e il colore riprodotto in base al tuo codice Pantone: esattamente sulle calze, il più vicino possibile sugli altri prodotti.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/blog/fidelizzare-allieve-pilates-prodotti-con-logo/index.html",
+  "old": "Sì. Il colore del tuo brand è riprodotto esattamente in base al suo codice Pantone, il riferimento dei professionisti della stampa, perché la coerenza del brand sia reale e non approssimativa.",
+  "new": "Sì. Il colore del tuo brand è riprodotto il più vicino possibile al suo codice Pantone, il riferimento dei professionisti della stampa, perché il tuo brand sia riconoscibile ovunque.",
+  "occurrences": 2
+ },
+ {
+  "file": "it/blog/fidelizzare-allieve-pilates-prodotti-con-logo/index.html",
+  "old": "Il colore del tuo brand è riprodotto esattamente in base al tuo codice Pantone su tutti i prodotti, e il logo è intessuto o ricamato sulle calze e applicato nel tuo stile sugli altri prodotti, perché la coerenza del brand sia reale e non approssimativa.",
+  "new": "Il colore del tuo brand è riprodotto esattamente in base al tuo codice Pantone sulle calze e il più vicino possibile sugli altri prodotti, e il logo è intessuto o ricamato sulle calze e applicato nel tuo stile sugli altri prodotti, perché il tuo brand sia riconoscibile ovunque.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/blog/tote-bag-personalizzata-logo-studio-pilates/index.html",
+  "old": "Il logo, in un colore riprodotto esattamente in base al codice Pantone, può stare",
+  "new": "Il logo, in un colore riprodotto il più vicino possibile al codice Pantone, può stare",
+  "occurrences": 2
+ },
+ {
+  "file": "it/blog/tote-bag-personalizzata-logo-studio-pilates/index.html",
+  "old": "come si addice meglio al tuo brand, in un colore riprodotto esattamente in base al codice Pantone.",
+  "new": "come si addice meglio al tuo brand, in un colore riprodotto il più vicino possibile al codice Pantone.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/come-funziona/index.html",
+  "old": "Perfezioniamo il colore (riprodotto esattamente in base al codice Pantone),",
+  "new": "Perfezioniamo il colore (il più vicino possibile al codice Pantone),",
+  "occurrences": 1
+ },
+ {
+  "file": "it/come-funziona/index.html",
+  "old": "Sempre nel tuo stile, con il colore del tuo brand riprodotto esattamente in base al suo codice Pantone, il riferimento dei professionisti della stampa.",
+  "new": "Sempre nel tuo stile, con il colore del tuo brand riprodotto in base al suo codice Pantone, il riferimento dei professionisti della stampa: esattamente sulle calze, il più vicino possibile sugli altri prodotti.",
+  "occurrences": 2
+ },
+ {
+  "file": "it/come-funziona/index.html",
+  "old": "✳ Colore del tuo brand riprodotto esattamente in base al suo codice Pantone, il riferimento dei professionisti della stampa.",
+  "new": "✳ Colore del tuo brand riprodotto in base al suo codice Pantone, il riferimento dei professionisti della stampa: esattamente sulle calze, il più vicino possibile sugli altri prodotti.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/faq/index.html",
+  "old": "perché il colore del prodotto sia identico a quello del tuo logo.",
+  "new": "perché il colore del prodotto sia il più vicino possibile a quello del tuo logo.",
+  "occurrences": 2
+ },
+ {
+  "file": "it/index.html",
+  "old": "con il logo del tuo studio, con il colore riprodotto esattamente in base al codice Pantone del tuo brand.",
+  "new": "con il logo del tuo studio, con il colore riprodotto il più vicino possibile al codice Pantone del tuo brand.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/index.html",
+  "old": "Per questo riproduciamo il tuo colore esattamente in base al codice Pantone, su richiesta",
+  "new": "Per questo riproduciamo il tuo colore il più vicino possibile al codice Pantone, su richiesta",
+  "occurrences": 2
+ },
+ {
+  "file": "it/index.html",
+  "old": "<li>Il colore del tuo brand, esattamente in base al codice Pantone</li>",
+  "new": "<li>Il colore del tuo brand, il più vicino possibile al codice Pantone</li>",
+  "occurrences": 1
+ },
+ {
+  "file": "it/index.html",
+  "old": "Qualsiasi colore del tuo brand, <b>identico al tuo logo</b>.",
+  "new": "Qualsiasi colore del tuo brand, <b>il più vicino possibile al tuo codice Pantone</b>.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/index.html",
+  "old": "<h3>Il tuo colore, esattamente in base al codice Pantone</h3>",
+  "new": "<h3>Il tuo colore, il più vicino possibile al codice Pantone</h3>",
+  "occurrences": 1
+ },
+ {
+  "file": "it/index.html",
+  "old": "<p>Identico al tuo logo, su ogni prodotto.</p>",
+  "new": "<p>Il tuo brand, riconoscibile su ogni prodotto.</p>",
+  "occurrences": 1
+ },
+ {
+  "file": "it/prodotti-personalizzati-studi-barre/index.html",
+  "old": "Logo intessuto o ricamato, colore riprodotto esattamente in base al codice Pantone, ordine minimo di 50 paia di calze,",
+  "new": "Logo intessuto o ricamato, colore riprodotto il più vicino possibile al codice Pantone, ordine minimo di 50 paia di calze,",
+  "occurrences": 1
+ },
+ {
+  "file": "it/prodotti-personalizzati-studi-barre/index.html",
+  "old": "Sì. Riproduciamo il colore del tuo brand esattamente in base al suo codice Pantone, il riferimento dei professionisti della stampa. Il tuo logo",
+  "new": "Sì. Riproduciamo il colore del tuo brand in base al suo codice Pantone, il riferimento dei professionisti della stampa: esattamente sulle calze, il più vicino possibile sugli altri prodotti. Il tuo logo",
+  "occurrences": 2
+ },
+ {
+  "file": "it/prodotti-personalizzati-studi-fisioterapia/index.html",
+  "old": "Logo intessuto o ricamato sulle calze, colore riprodotto esattamente in base al codice Pantone, ordine minimo",
+  "new": "Logo intessuto o ricamato sulle calze, colore riprodotto il più vicino possibile al codice Pantone, ordine minimo",
+  "occurrences": 1
+ },
+ {
+  "file": "it/prodotti-personalizzati-studi-yoga/index.html",
+  "old": "Logo intessuto o ricamato sulle calze, colore riprodotto esattamente in base al codice Pantone, ordine minimo",
+  "new": "Logo intessuto o ricamato sulle calze, colore riprodotto il più vicino possibile al codice Pantone, ordine minimo",
+  "occurrences": 1
+ },
+ {
+  "file": "it/tote-bag-personalizzata/index.html",
+  "old": "Il tuo logo, nel tuo stile; colore riprodotto esattamente in base al codice Pantone.",
+  "new": "Il tuo logo, nel tuo stile; colore riprodotto il più vicino possibile al codice Pantone.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/tote-bag-personalizzata/index.html",
+  "old": "Sì. Il colore del tuo brand è riprodotto esattamente in base al suo codice Pantone, il riferimento dei professionisti della stampa.",
+  "new": "Sì. Il colore del tuo brand è riprodotto il più vicino possibile al suo codice Pantone, il riferimento dei professionisti della stampa.",
+  "occurrences": 2
+ },
+ {
+  "file": "it/tote-bag-personalizzata/index.html",
+  "old": "e il colore è riprodotto esattamente in base al tuo codice Pantone.",
+  "new": "e il colore è riprodotto il più vicino possibile al tuo codice Pantone.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/tote-bag-personalizzata/index.html",
+  "old": "✳ Con il tuo logo, nel tuo stile, e il colore riprodotto esattamente in base al codice Pantone.",
+  "new": "✳ Con il tuo logo, nel tuo stile, e il colore riprodotto il più vicino possibile al codice Pantone.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/tote-bag-personalizzata/index.html",
+  "old": "logo applicato nel tuo stile e il colore del tuo brand riprodotto esattamente in base al codice Pantone.",
+  "new": "logo applicato nel tuo stile e il colore del tuo brand riprodotto il più vicino possibile al codice Pantone.",
+  "occurrences": 2
+ },
+ {
+  "file": "it/tumbler-termico-personalizzato/index.html",
+  "old": "Il tuo logo, nel tuo stile; colore riprodotto esattamente in base al codice Pantone.",
+  "new": "Il tuo logo, nel tuo stile; colore riprodotto il più vicino possibile al codice Pantone.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/tumbler-termico-personalizzato/index.html",
+  "old": "Sì. Il colore del tuo brand è riprodotto esattamente in base al suo codice Pantone, il riferimento dei professionisti della stampa.",
+  "new": "Sì. Il colore del tuo brand è riprodotto il più vicino possibile al suo codice Pantone, il riferimento dei professionisti della stampa.",
+  "occurrences": 2
+ },
+ {
+  "file": "it/tumbler-termico-personalizzato/index.html",
+  "old": "e il colore è riprodotto esattamente in base al tuo codice Pantone.",
+  "new": "e il colore è riprodotto il più vicino possibile al tuo codice Pantone.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/tumbler-termico-personalizzato/index.html",
+  "old": "✳ Con il tuo logo, nel tuo stile, e il colore riprodotto esattamente in base al codice Pantone.",
+  "new": "✳ Con il tuo logo, nel tuo stile, e il colore riprodotto il più vicino possibile al codice Pantone.",
+  "occurrences": 1
+ },
+ {
+  "file": "it/tumbler-termico-personalizzato/index.html",
+  "old": "con il colore del tuo brand riprodotto esattamente in base al codice Pantone. Vedi il risultato",
+  "new": "con il colore del tuo brand riprodotto il più vicino possibile al codice Pantone. Vedi il risultato",
+  "occurrences": 2
+ }
+]
