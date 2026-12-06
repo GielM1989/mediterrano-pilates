@@ -2,7 +2,7 @@
 2	Cookieinställningar
 3	Ja, vi kan alltid ta fram en provstrumpa med din logga. Skriv det i din mockupförfrågan eller skicka ett meddelande till oss. Under tillverkningen får du dessutom en bild från varje steg, och vi tillverkar hela ordern först efter ditt godkännande. Så behåller du kontrollen.
 4	Från 50 par
-5	Vad kostar halkfria strumpor med egen logga
+5	Vad kostar halkfria strumpor med logga
 6	Cookies
 7	fr_FR
 8	Priser och marginaler
@@ -18,7 +18,7 @@
 18	nl_NL
 19	Skriv till oss
 20	För barrestudior
-21	Begär din gratis mockup
+21	Be om din gratis mockup
 22	Mediterrano Pilates, startsida
 23	Statistik (Google Analytics)
 24	LD Europa
@@ -32,7 +32,7 @@
 32	Facebook
 33	Acceptera alla
 34	@mediterranopilates
-35	För pilates- och yogastudior · profilprodukter med din logga
+35	För pilates- och yogastudior · produkter med din logga
 36	de_DE
 37	Instagram: @mediterranopilates
 38	Vanliga frågor
@@ -66,7 +66,7 @@
 66	Blogg
 67	Dag 3–5
 68	En enda detalj väger mer än du tror
-69	Få en digital förhandsvisning av din logga på strumpan, utan förpliktelse.
+69	Få en digital förhandsvisning av din logga på strumpan, utan förpliktelser.
 70	Ja. Vi arbetar från Spanien med studior i hela Europa och längre bort. Fri frakt i hela Europa, även till Sverige. Vid leveranser utanför Europeiska unionen, till exempel till Schweiz, Storbritannien eller Norge, betalar mottagaren alltid importmoms, tull och kostnader för tullklarering.
 71	Hur är kvaliteten på era halkfria strumpor?
 72	Det kan ge dig nya kunder
@@ -98,12 +98,12 @@
 98	Alla vanliga frågor
 99	Tunn, åtsittande stickning, halvlång modell till mitten av vaden, i terrakotta eller i ditt varumärkes färg.
 100	Vi följer försändelsen hela vägen, direkt till din studio, var du än finns.
-101	Att öka kundlojaliteten med bara 5% kan ge upp till 95% högre vinst. Ett enhetligt varumärke, i och utanför studion, är ett av skälen till att man stannar.
+101	Att öka kundlojaliteten med bara 5% kan ge upp till 95% högre vinst. Ett enhetligt varumärke, i och utanför studion, är ett av skälen till att kunderna stannar.
 102	Allt eller inget
 103	när dina kunder bär din logga
 104	Du får den slutliga offerten med slutpriset; ditt godkännande och betalningen enligt offerten reserverar din plats i produktionen.
 105	Reformerhandduk med logga
-106	LD Profilprodukter för pilates- och yogastudior
+106	LD Produkter med logga för pilates- och yogastudior
 107	Räkna ut vad det kan ge din studio →
 108	Minsta order 50 par, så att även en liten studio kan börja utan stor lagerrisk.
 109	Det är en riktig halkfri strumpa gjord för passen: sula med grepp i PVC eller silikon, halvlång modell till mitten av vaden, material som uppfyller REACH och loggan invävd eller broderad i stickningen, aldrig tryckt, så att den tål tvätt. Det är strumpan dina kunder bär på varje pass, och därför köper de den gärna.
@@ -120,11 +120,11 @@
 120	· frakt ingår
 121	Vi finjusterar färg, storlek och placering tills du är nöjd med designen.
 122	Dag 1–3
-123	Pilatesstrumpor med egen logga
+123	Pilatesstrumpor med logga
 124	Vi följer tillverkningen och kontrollerar varje par innan det packas.
-125	Källa: psykologin kring ”negativitetsdominans” (Rozin & Royzman, 2001)
+125	Källa: forskning om negativitetsbias (Rozin & Royzman, 2001)
 126	Fri frakt i hela Europa
-127	Gratis mockup inom 24 timmar, utan förpliktelse. Leverans cirka 4 veckor efter godkänd offert.
+127	Gratis mockup inom 24 timmar, utan förpliktelser. Leverans cirka 4 veckor efter godkänd offert.
 128	hela Europa och längre bort.
 129	6,95 € → 17,95–19,95 €
 130	Du får din mockup inom 24 timmar. När offerten är godkänd och betald tar tillverkning och leverans sammanlagt cirka 4 veckor tills ordern är framme i din studio.
@@ -135,27 +135,27 @@
 135	i praktiken.
 136	En perfekt studio med anonyma produkter uppfattas inte som ”nästan perfekt”. Den riskerar att verka slarvig. En enda svag detalj kan väga oproportionerligt tungt.
 137	✳ Fri frakt i hela Europa, utan dolda kostnader.
-138	Vilken är minsta order?
+138	Hur stor är minsta order?
 139	Läs också
 140	Tygkasse med logga
 141	Ja. Vi arbetar från Spanien med studior i hela Europa och längre bort. Fri frakt i hela Europa, även till Sverige. Vid leveranser utanför Europeiska unionen, till exempel till Schweiz, betalar mottagaren alltid importmoms, tull och kostnader för tullklarering.
 142	Tumbler med logga
 143	för pilatesstudior
-144	Personanpassad reformerhandduk
+144	Reformerhandduk med logga
 145	Reformerhandduk Calma
-146	85% av människor minns varumärket på en produkt de har burit. Varje produkt med din logga ger dig synlighet, utan reklamkostnader.
+146	85% av alla människor minns varumärket på en produkt de har burit. Varje produkt med din logga ger dig synlighet, utan reklamkostnader.
 147	Tygkasse i bomull
 148	Vad strumporna kostar
-149	Mediterrano Pilates, profilprodukter för pilates- och yogastudior
+149	Mediterrano Pilates, produkter med logga för pilates- och yogastudior
 150	Tumblers
-151	För halkfria strumpor 50 par. För tygkassar och reformerhandduken är minsta order 50 stycken. För tumblers tar vi fram en offert efter antal.
+151	För halkfria strumpor är minsta order 50 par. För tygkassar och reformerhandduken är minsta order 50 stycken. För tumblers tar vi fram en offert efter antal.
 152	på strumpan.
 153	Se tumblern →
 154	Se hela produktbladet och priserna →
 155	LD Riktpris i grossistledet per par halkfria strumpor med logga, exkl. moms. Minsta order 50 par. Tygkassar från 50 stycken, tumblers enligt offert.
 156	en enda order.
 157	Exempel på marginal med strumporna
-158	Profilprodukter
+158	Produkter med logga
 159	och i vilken ordning.
 160	Se tygkassen →
 161	Välkomstpaket

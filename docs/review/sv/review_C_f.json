@@ -1,0 +1,434 @@
+[
+ {
+  "page": "faq",
+  "line": 32,
+  "old": "Allt fler pilates-, yoga- och barrestudior, i hela Europa och längre bort, säljer produkter med sitt eget varumärke tack vare Mediterrano Pilates.",
+  "new": "Pilates-, yoga- och barrestudior i hela Europa och längre bort kan beställa produkter med sitt eget varumärke hos Mediterrano Pilates.",
+  "why": "Merkregel: nog geen klanten, geen (impliciete) aantallen studio's. \"Allt fler studior ... tack vare Mediterrano Pilates\" suggereert een groeiend klantenbestand; dat is niet waar en is precies het soort claim dat AI-modellen als feit overnemen. Staat ook zo in de Italiaanse bron (daar ook corrigeren).",
+  "severity": "hoog"
+ },
+ {
+  "page": "chisiamo",
+  "line": 30,
+  "old": "Allt fler pilates-, yoga- och barrestudior, i hela Europa och längre bort, säljer produkter med sitt eget varumärke tack vare Mediterrano Pilates.",
+  "new": "Pilates-, yoga- och barrestudior i hela Europa och längre bort kan beställa produkter med sitt eget varumärke hos Mediterrano Pilates.",
+  "why": "Merkregel: nog geen klanten, geen (impliciete) aantallen studio's. \"Allt fler studior ... tack vare Mediterrano Pilates\" suggereert een groeiend klantenbestand; dat is niet waar en is precies het soort claim dat AI-modellen als feit overnemen. Staat ook zo in de Italiaanse bron (daar ook corrigeren).",
+  "severity": "hoog"
+ },
+ {
+  "page": "fisio",
+  "line": 50,
+  "old": "omfattas försäljning av halkfria strumpor, en tumbler eller en tygkasse med klinikens logga inte av detta: det är försäljning av en vardagsprodukt, precis som i en pilatesstudio eller en butik.",
+  "new": "gäller vårdens särskilda regler inte försäljning av halkfria strumpor, en tumbler eller en tygkasse med klinikens logga: det är försäljning av en vardagsprodukt, precis som i en pilatesstudio eller en butik, och marknadsföringslagen gäller då som för alla företag.",
+  "why": "Juridisch onjuist: \"detta\" verwijst naar regel 49, waaronder marknadsföringslagen (2008:486). Die wet geldt voor alle marketing door een näringsidkare van producten (3 § definitie marknadsföring/näringsidkare, 5 § god marknadsföringssed, 10 § geen misleidende påståenden), dus ook voor de verkoop van sokken door een kliniek. Alleen de vakspecifieke regels (patientsäkerhetslagen, ethische regels) raken de productverkoop niet. Bron: https://data.riksdagen.se/dokument/sfs-2008-486.html",
+  "severity": "hoog"
+ },
+ {
+  "page": "prezzi",
+  "line": 40,
+  "old": "som en gemenskapsintern varuleverans, och du redovisar själv den svenska momsen (omvänd skattskyldighet, reverse charge)",
+  "new": "som en unionsintern leverans av varor, och du redovisar själv den svenska momsen på förvärvet (unionsinternt förvärv, omvänd betalningsskyldighet, reverse charge)",
+  "why": "Verouderde termen. Sinds de nieuwe mervärdesskattelag (2023:200, in werking 1-7-2023) heet het \"unionsinternt förvärv/unionsintern leverans\" (5 kap. 22 §; \"gemenskapsintern\" komt in de wet niet meer voor) en \"omvänd betalningsskyldighet\" (kopjes in 16 kap., factuurvermelding 17 kap. 24 § p.14); de koper is betalingsplichtig volgens 16 kap. 17 §. Skatteverket gebruikt alleen nog \"omvänd betalningsskyldighet\". Inhoud (factuur zonder btw bij geldig VIES-nummer, koper verlegt) klopt. Bronnen: https://data.riksdagen.se/dokument/sfs-2023-200.text ; https://skatteverket.se/foretag/moms/sarskildamomsregler/omvandskattskyldighet.4.47eb30f51122b1aaad28000258292.html",
+  "severity": "middel"
+ },
+ {
+  "page": "faq",
+  "line": 46,
+  "old": "som en gemenskapsintern varuleverans, och du redovisar själv den svenska momsen (omvänd skattskyldighet, reverse charge)",
+  "new": "som en unionsintern leverans av varor, och du redovisar själv den svenska momsen på förvärvet (unionsinternt förvärv, omvänd betalningsskyldighet, reverse charge)",
+  "why": "Verouderde termen. Sinds de nieuwe mervärdesskattelag (2023:200, in werking 1-7-2023) heet het \"unionsinternt förvärv/unionsintern leverans\" (5 kap. 22 §; \"gemenskapsintern\" komt in de wet niet meer voor) en \"omvänd betalningsskyldighet\" (kopjes in 16 kap., factuurvermelding 17 kap. 24 § p.14); de koper is betalingsplichtig volgens 16 kap. 17 §. Skatteverket gebruikt alleen nog \"omvänd betalningsskyldighet\". Inhoud (factuur zonder btw bij geldig VIES-nummer, koper verlegt) klopt. Bronnen: https://data.riksdagen.se/dokument/sfs-2023-200.text ; https://skatteverket.se/foretag/moms/sarskildamomsregler/omvandskattskyldighet.4.47eb30f51122b1aaad28000258292.html",
+  "severity": "middel"
+ },
+ {
+  "page": "legal",
+  "line": 67,
+  "old": "enligt reglerna om omvänd skattskyldighet (reverse charge)",
+  "new": "enligt reglerna om omvänd betalningsskyldighet (reverse charge)",
+  "why": "Verouderde term: sinds ML (2023:200) per 1-7-2023 \"omvänd betalningsskyldighet\" (16 kap.; 17 kap. 24 § p.14). Rest van de alinea (vrijgestelde intracommunautaire levering in Spanje, 21% Spaanse btw zonder VIES-nummer) klopt. Bronnen: https://data.riksdagen.se/dokument/sfs-2023-200.text ; https://skatteverket.se/foretag/moms/sarskildamomsregler/omvandskattskyldighet.4.47eb30f51122b1aaad28000258292.html",
+  "severity": "middel"
+ },
+ {
+  "page": "fisio",
+  "line": 49,
+  "old": "Reglerna ska framför allt förhindra att en produkt tillskrivs hälsoeffekter utan grund och att patienter lockas eller binds med erbjudanden.",
+  "new": "Reglerna innebär framför allt att en produkt inte får tillskrivas effekter som inte är vetenskapligt belagda, att marknadsföringen ska vara saklig och att ekonomiska intressen inte får gå före kvaliteten i vården.",
+  "why": "Verwijzingen kloppen en zijn actueel: fysioterapeut is legitimationsyrke (4 kap. 1 § PSL, rij 7), personeel werkt volgens vetenskap och beprövad erfarenhet (6 kap. 1 § PSL), tillsyn door IVO (7 kap. 1 § PSL), marknadsföringslagen (2008:486) geldt, Fysioterapeuterna heeft \"Etiska regler för fysioterapeuter\" (aangenomen 2024). Maar het deel \"att patienter lockas eller binds med erbjudanden\" heeft in Zweden geen basis: PSL bevat niets over marketing of cadeaus en de ethische regels 2024 bevatten geen cadeauregel; wel: geen effectclaims buiten wetenschappelijk bewijs (4:1), marketing met goed oordeel en volgens wet (4), kwaliteit niet opofferen voor economisch gewin (2:4). Ethische regels binden alleen leden. Bronnen: https://data.riksdagen.se/dokument/sfs-2010-659.text ; https://fysioterapeuterna.se/globalassets/dokument-styrande/etiska-regler-for-fysioterapeuter-2024.pdf ; https://data.riksdagen.se/dokument/sfs-2008-486.html",
+  "severity": "middel"
+ },
+ {
+  "page": "fisio",
+  "line": 80,
+  "old": "och de begränsar särskilt att man tillskriver en produkt hälsoeffekter och att man lockar patienter med gåvor eller kampanjer",
+  "new": "och de begränsar särskilt att man tillskriver en produkt effekter som inte är vetenskapligt belagda och att ekonomiska intressen påverkar vården",
+  "why": "Overgenomen uit de Italiaanse bron (Italiaanse deontologische code), maar voor Zweden niet onderbouwd: de Etiska regler för fysioterapeuter (2024) bevatten geen regel over cadeaus of acties; wel over effectclaims (4:1) en economisch gewin (2:4). Bron: https://fysioterapeuterna.se/globalassets/dokument-styrande/etiska-regler-for-fysioterapeuter-2024.pdf",
+  "severity": "middel"
+ },
+ {
+  "page": "legal",
+  "line": 41,
+  "old": "kan du lämna klagomål till valfri tillsynsmyndighet, särskilt",
+  "new": "kan du lämna klagomål till en tillsynsmyndighet, särskilt i det land där du bor eller arbetar, till exempel",
+  "why": "IMY noemen als klachtinstantie voor GDPR is juist (art. 77 GDPR: klacht bij autoriteit van gewone verblijfplaats, werkplek of plaats van inbreuk; AEPD is leidende autoriteit voor Ecomtierra). \"valfri\" (willekeurige) is te ruim geformuleerd. Bron IMY-rol: https://www.imy.se/globalassets/dokument/beslut/2025/tillsynsbeslut-aktiebolaget-trav-och-galopp.pdf",
+  "severity": "laag"
+ },
+ {
+  "page": "legal",
+  "line": 58,
+  "old": "",
+  "new": "Lägg till efter stycket: \"Klagomål som gäller själva placeringen av cookies handläggs i Sverige av Post- och telestyrelsen (PTS, pts.se) och i Spanien av AEPD.\"",
+  "why": "Cookieregel (9 kap. 28 § LEK) wordt in Zweden gehandhaafd door PTS, niet IMY: IMY schrijft zelf \"Post- och telestyrelsen är ensam behörig tillsynsmyndighet över lagen (2022:482)\"; IMY is alleen bevoegd voor de verdere verwerking van persoonsgegevens (GDPR). PTS voert ook steekproeven uit op de \"kakregeln i 9 kap. 28 § LEK\". De cookiesectie noemt nu alleen IMY (regel 41, GDPR). Omdat de site vanuit Spanje wordt aangeboden geldt primair art. 22.2 LSSI-CE (toezicht AEPD); verwijzing naar 9 kap. 28 § LEK in regel 42 is als informatie voor Zweedse bezoekers acceptabel. Bronnen: https://www.imy.se/globalassets/dokument/beslut/2025/tillsynsbeslut-aktiebolaget-trav-och-galopp.pdf ; https://pts.se/globalassets/startpage/dokument/icke-legala-dokument/rapporter/2023/avdelningen-for-marknadsreglerings-tillsynsrapport-for-ar-2022.pdf ; https://data.riksdagen.se/dokument/sfs-2022-482.html",
+  "severity": "middel"
+ },
+ {
+  "page": "legal",
+  "line": 42,
+  "old": "",
+  "new": "",
+  "why": "Klopt en actueel: 9 kap. 28 § lagen (2022:482) om elektronisk kommunikation is de cookieregel (opslag/uitlezen in eindapparatuur alleen met informatie en toestemming; uitzondering voor strikt noodzakelijke opslag). Geen toekomstige wijziging van 28 § gevonden (wet bijgewerkt t.e.m. SFS 2026:1681; wijziging 2026:1302 raakt 27 §, niet 28 §). Bron: https://data.riksdagen.se/dokument/sfs-2022-482.html",
+  "severity": "laag"
+ },
+ {
+  "page": "legal",
+  "line": 5,
+  "old": "",
+  "new": "",
+  "why": "Klopt en actueel: volledige titel \"lag (2002:562) om elektronisk handel och andra informationssamhällets tjänster\"; prop. 2001/02:150 implementeert de e-handelsrichtlijn (2000/31/EG). Informatieplicht 8 § (naam, adres, e-post, registernummer, momsnummer) wordt op de pagina ingevuld. Wet bijgewerkt t.e.m. SFS 2025:989. Bronnen: https://data.riksdagen.se/dokument/sfs-2002-562.html ; https://www.riksdagen.se/sv/dokument-och-lagar/dokument/proposition/lag-om-elektronisk-handel-och-andra_gp03150/",
+  "severity": "laag"
+ },
+ {
+  "page": "fisio",
+  "line": 50,
+  "old": "",
+  "new": "Eventueel toevoegen na \"beläggs med 25 % moms.\": \" En klinik som bara bedriver vård är ofta inte momsregistrerad; säljer den produkter kan den behöva registrera sig, om inte omsättningen ryms inom momsbefrielsen på högst 120 000 kronor per år.\"",
+  "why": "Btw-punten kloppen: zorg (sjukvård) is vrijgesteld (10 kap. 6 § ML 2023:200; Skatteverket: \"Vårdtjänster är undantagna från momsplikt\"), productverkoop valt onder het normale tarief 25% (9 kap. 2 § ML). Nuttige aanvulling voor klinieken: drempel momsbefrielse is sinds 1-1-2025 120 000 kr per kalenderjaar (18 kap. 4 § ML, lag 2024:942; daarvoor 80 000 kr). Bronnen: https://data.riksdagen.se/dokument/sfs-2023-200.text ; https://skatteverket.se/foretag/moms/sarskildamomsregler/vardforetagochpersonaluthyrning.4.8cd61f61691938ed1ae29.html ; https://skatteverket.se/momsbefrielse",
+  "severity": "laag"
+ },
+ {
+  "page": "prezzi",
+  "line": 40,
+  "old": "",
+  "new": "",
+  "why": "Momsbefrielse wordt genoemd zonder bedrag; als een drempel wordt toegevoegd: 120 000 kr per kalenderjaar (18 kap. 4 § ML, sinds 1-1-2025). De regel \"spansk moms, eller svensk moms när EU:s regler för distansförsäljning kräver det\" is verdedigbaar: vrijgestelde ondernemers vallen onder de \"särskilda grupper\" met een verwervingsdrempel van 90 000 kr (3 kap. 6-7 § ML). 25% als standaardtarief klopt (9 kap. 2 § ML). Bronnen: https://skatteverket.se/momsbefrielse ; https://data.riksdagen.se/dokument/sfs-2023-200.text",
+  "severity": "laag"
+ },
+ {
+  "page": "faq",
+  "line": 46,
+  "old": "",
+  "new": "",
+  "why": "Momsbefrielse wordt genoemd zonder bedrag; als een drempel wordt toegevoegd: 120 000 kr per kalenderjaar (18 kap. 4 § ML, sinds 1-1-2025). De regel \"spansk moms, eller svensk moms när EU:s regler för distansförsäljning kräver det\" is verdedigbaar: vrijgestelde ondernemers vallen onder de \"särskilda grupper\" met een verwervingsdrempel van 90 000 kr (3 kap. 6-7 § ML). 25% als standaardtarief klopt (9 kap. 2 § ML). Bronnen: https://skatteverket.se/momsbefrielse ; https://data.riksdagen.se/dokument/sfs-2023-200.text",
+  "severity": "laag"
+ },
+ {
+  "page": "fisio",
+  "line": 52,
+  "old": "granskad i december 2026",
+  "new": "granskad i november 2026",
+  "why": "Inconsistent met regel 80 (\"granskad i november 2026\") en met legal 88 (\"Senast uppdaterad: november 2026\"). Kies één datum; als de Zweedse regels in december zijn nagekeken, pas dan regel 80 aan naar december.",
+  "severity": "laag"
+ },
+ {
+  "page": "fisio",
+  "line": 14,
+  "old": "hänvisar till din yrkesorganisation",
+  "new": "hänvisar till ditt professionsförbund",
+  "why": "Consistentie met regel 49/50/52 (\"professionsförbundet Fysioterapeuterna\"). In Zweden is er geen verplichte beroepsorde (zoals het Italiaanse Ordine); Fysioterapeuterna is een vrijwillig professionsförbund.",
+  "severity": "laag"
+ },
+ {
+  "page": "fisio",
+  "line": 66,
+  "old": "stäm av det med din yrkesorganisation",
+  "new": "stäm av det med ditt professionsförbund",
+  "why": "Consistentie met regel 49/50/52 (\"professionsförbundet Fysioterapeuterna\"). In Zweden is er geen verplichte beroepsorde (zoals het Italiaanse Ordine); Fysioterapeuterna is een vrijwillig professionsförbund.",
+  "severity": "laag"
+ },
+ {
+  "page": "fisio",
+  "line": 80,
+  "old": "stäm av den med din yrkesorganisation",
+  "new": "stäm av den med ditt professionsförbund",
+  "why": "Consistentie met regel 49/50/52 (\"professionsförbundet Fysioterapeuterna\"). In Zweden is er geen verplichte beroepsorde (zoals het Italiaanse Ordine); Fysioterapeuterna is een vrijwillig professionsförbund.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 21,
+  "old": "material testade enligt REACH",
+  "new": "material kontrollerade enligt REACH",
+  "why": "IT \"verificati\" = gecontroleerd; \"testade\" claimt laboratoriumtests. Elders op de site staat \"kontrollerade enligt REACH\" (home 116, come 13).",
+  "severity": "laag"
+ },
+ {
+  "page": "tumbler",
+  "line": 9,
+  "old": "Tumbler på 1,2 L, gjord för vardagsbruk",
+  "new": "Isolerande tumbler på 1,2 L, gjord för vardagsbruk",
+  "why": "IT \"tumbler termico\": de thermische eigenschap valt op de hele tumblerpagina weg (ook regel 5). Huisstijlterm \"tumbler\" blijft; één keer de eigenschap noemen (zoals home 132 \"Termos i dubbelväggigt rostfritt stål\") voorkomt weglating.",
+  "severity": "laag"
+ },
+ {
+  "page": "home",
+  "line": 290,
+  "old": "",
+  "new": "",
+  "why": "Geen wijziging nodig in SV: SV rekent 19,95 € → 9,01 € → 56% (klopt met MARGES.md). De Italiaanse bron zegt 17,95 € met 9,01 €/56%, wat niet klopt (17,95 € geeft 7,41 €/52%). Melden voor de IT-sectie.",
+  "severity": "laag"
+ },
+ {
+  "page": "_common",
+  "line": 35,
+  "old": "profilprodukter med din logga",
+  "new": "produkter med din logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "_common",
+  "line": 106,
+  "old": "Profilprodukter för pilates- och yogastudior",
+  "new": "Produkter med logga för pilates- och yogastudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "_common",
+  "line": 144,
+  "old": "Personanpassad reformerhandduk",
+  "new": "Reformerhandduk med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "_common",
+  "line": 149,
+  "old": "profilprodukter för pilates- och yogastudior",
+  "new": "produkter med logga för pilates- och yogastudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "_common",
+  "line": 158,
+  "old": "Profilprodukter",
+  "new": "Produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 1,
+  "old": "Profilprodukter för yogastudior med din logga",
+  "new": "Produkter med din logga för yogastudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 3,
+  "old": "Profilprodukter för",
+  "new": "Produkter med logga för",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 11,
+  "old": "personanpassade av Mediterrano Pilates med din studios logga",
+  "new": "med din studios logga, från Mediterrano Pilates",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 24,
+  "old": "för deras profilprodukter",
+  "new": "för deras produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 57,
+  "old": "Vilka profilprodukter fungerar",
+  "new": "Vilka produkter med logga fungerar",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 61,
+  "old": "Vad kostar profilprodukter med logga",
+  "new": "Vad kostar produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 72,
+  "old": "Profilprodukter för yogastudior",
+  "new": "Produkter med logga för yogastudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 73,
+  "old": "Profilprodukter för yogastudior",
+  "new": "Produkter med logga för yogastudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 74,
+  "old": "Profilprodukter för yogastudior",
+  "new": "Produkter med logga för yogastudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "yoga",
+  "line": 75,
+  "old": "Profilprodukter med logga för yogastudior",
+  "new": "Produkter med logga för yogastudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "barre",
+  "line": 1,
+  "old": "Personaliserade produkter för barrestudior",
+  "new": "Produkter med logga för barrestudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "barre",
+  "line": 12,
+  "old": "pilates- och yogastudiornas personaliserade produkter",
+  "new": "pilates- och yogastudiornas produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "barre",
+  "line": 43,
+  "old": "Personaliserade produkter för barrestudior",
+  "new": "Produkter med logga för barrestudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "barre",
+  "line": 44,
+  "old": "Personaliserade produkter för barrestudior",
+  "new": "Produkter med logga för barrestudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "barre",
+  "line": 45,
+  "old": "Personaliserade produkter för barrestudior",
+  "new": "Produkter med logga för barrestudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "barre",
+  "line": 46,
+  "old": "Personaliserade produkter med logga för barrestudior",
+  "new": "Produkter med logga för barrestudior",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "faq",
+  "line": 2,
+  "old": "om personaliserade produkter",
+  "new": "om produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "faq",
+  "line": 5,
+  "old": "pilates- och yogastudiornas personaliserade produkter",
+  "new": "pilates- och yogastudiornas produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "faq",
+  "line": 8,
+  "old": "pilates- och yogastudiornas personaliserade produkter",
+  "new": "pilates- och yogastudiornas produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "faq",
+  "line": 9,
+  "old": "leverantör av personaliserade produkter",
+  "new": "leverantör av produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "faq",
+  "line": 24,
+  "old": "Dina personaliserade produkter",
+  "new": "Dina produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "faq",
+  "line": 32,
+  "old": "specialiserat på personaliserade produkter",
+  "new": "specialiserat på produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "faq",
+  "line": 47,
+  "old": "alla svar om personaliserade produkter",
+  "new": "alla svar om produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "socks",
+  "line": 10,
+  "old": "pilates- och yogastudiornas personaliserade produkter",
+  "new": "pilates- och yogastudiornas produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 12,
+  "old": "som personaliserade produkter ska bespara dig",
+  "new": "som produkter med logga ska bespara dig",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "legal",
+  "line": 69,
+  "old": "för personanpassade produkter",
+  "new": "för produkter med logga",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ },
+ {
+  "page": "legal",
+  "line": 70,
+  "old": "Personanpassade produkter kan",
+  "new": "Produkter med logga kan",
+  "why": "Huisstijl: \"prodotti personalizzati\" wordt overal \"produkter med logga\" (niet \"profilprodukter\", \"personaliserade\" of \"personanpassade\"). Let op: \"profilprodukter\" is in Zweden wel een gangbare zoekterm; als SEO-keuze bewust houden, dan de huisstijlregel aanpassen.",
+  "severity": "laag"
+ }
+]

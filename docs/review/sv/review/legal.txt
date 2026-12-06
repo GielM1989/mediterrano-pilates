@@ -1,4 +1,4 @@
-1	Juridisk information, integritet och försäljningsvillkor · Mediterrano
+1	Juridisk information och villkor · Mediterrano Pilates
 2	← Tillbaka till webbplatsen
 3	Juridisk information
 4	För oss är öppenhet lika viktig som kvaliteten på våra produkter. Här kan du läsa vilka vi är, hur vi behandlar dina personuppgifter och på vilka villkor vi arbetar.
@@ -32,13 +32,13 @@
 32	Hur länge sparar vi dina uppgifter?
 33	Så länge som behövs för att hantera din förfrågan. Om ett samarbete inleds sparar vi dem under affärsförbindelsen och därefter under de lagstadgade lagringstiderna för bokföring och skatt i Spanien.
 34	Vilka leverantörer medverkar i behandlingen?
-35	Vår webbplats och formuläret hostas av Netlify, Inc. (hosting och mottagning av formulär, USA). Om du godkänner cookies använder vi dessutom Meta-pixeln (Meta Platforms Ireland Ltd.) för att mäta resultatet av våra annonser på Facebook och Instagram, och Google Analytics 4 (Google Ireland Ltd.) för att i sammanställd form förstå hur webbplatsen används. Meta och Google kan behandla uppgifter som din IP-adress, identifierare för din webbläsare och vilka sidor du besöker.
+35	Vår webbplats och formuläret hostas av Netlify, Inc. (webbhotell och mottagning av formulär, USA). Om du godkänner cookies använder vi dessutom Meta-pixeln (Meta Platforms Ireland Ltd.) för att mäta resultatet av våra annonser på Facebook och Instagram, och Google Analytics 4 (Google Ireland Ltd.) för att i sammanställd form förstå hur webbplatsen används. Meta och Google kan behandla uppgifter som din IP-adress, identifierare för din webbläsare och vilka sidor du besöker.
 36	Överföringar utanför Europeiska unionen
 37	Vissa av dessa leverantörer har säte i USA. Överföringarna grundar sig på Europeiska kommissionens beslut om adekvat skyddsnivå för ramverket för dataskydd mellan EU och USA (Data Privacy Framework, 10 juli 2023) för certifierade mottagare eller, i annat fall, på Europeiska kommissionens standardavtalsklausuler. Mer information finns i integritetspolicyerna från Netlify, Meta och Google.
 38	Dina rättigheter
 39	Du har rätt till tillgång, rättelse, radering, begränsning av behandling, invändning och dataportabilitet, samt rätt att när som helst återkalla ditt samtycke. Skriv till oss på hola@mediterranopilates.com: vi svarar inom en månad.
 40	Klagomål till en tillsynsmyndighet
-41	Om du anser att dina rättigheter inte respekteras kan du lämna klagomål till valfri tillsynsmyndighet, särskilt Agencia Española de Protección de Datos (AEPD, aepd.es), som är behörig för Ecomtierra Group SL, eller till myndigheten i ditt land: i Sverige Integritetsskyddsmyndigheten (IMY, imy.se).
+41	Om du anser att dina rättigheter inte respekteras kan du lämna klagomål till en tillsynsmyndighet, särskilt i det land där du bor eller arbetar, till exempel Agencia Española de Protección de Datos (AEPD, aepd.es), som är behörig för Ecomtierra Group SL, eller till myndigheten i ditt land: i Sverige Integritetsskyddsmyndigheten (IMY, imy.se).
 42	Enligt 9 kap. 28 § lagen (2022:482) om elektronisk kommunikation och dataskyddsförordningen (GDPR)
 43	Denna webbplats använder cookies och verktyg som är strikt nödvändiga för att den ska fungera, och de kräver inget samtycke. Cookies för statistik och marknadsföring placeras endast med ditt samtycke.
 44	Ändamål
@@ -60,19 +60,19 @@
 60	1. Tillämpningsområde
 61	Dessa villkor gäller för alla erbjudanden, mockups, offerter och avtal mellan Ecomtierra Group SL (Mediterrano Pilates) och företagskunder, till exempel pilates- och yogastudior. Våra produkter och priser riktar sig till företag och är inte avsedda för konsumenter. Om inget annat anges är alla priser exkl. moms.
 62	2. Mockups och offerter
-63	Mockups och offerter är kostnadsfria och utan förpliktelse. Ordern blir bindande först när du skriftligen (via e-post) har godkänt det slutliga utkastet och ordern har bekräftats.
-64	3. Personanpassning och godkännande
+63	Mockups och offerter är kostnadsfria och utan förpliktelser. Ordern blir bindande först när du skriftligen (via e-post) har godkänt det slutliga utkastet och ordern har bekräftats.
+64	3. Specialtillverkning och godkännande
 65	Alla produkter tillverkas särskilt för din studio, med din logga och dina färger. Genom att godkänna mockupen godkänner du utkastet, färgerna och specifikationerna. Små färgskillnader mellan skärmen och den färdiga produkten kan förekomma. Inom rimliga toleranser utgör de inget fel; hänvisningen till Pantone-koden gör att de kan hållas så små som möjligt.
 66	4. Priser, moms och tull
-67	Priserna anges i euro, exkl. moms. För näringsidkare som är etablerade i Europeiska unionen och har ett giltigt momsregistreringsnummer inom EU faktureras utan moms: leveransen är undantagen från moms i Spanien och köparen redovisar momsen i sitt eget land enligt reglerna om omvänd skattskyldighet (reverse charge). Utan ett aktivt momsregistreringsnummer i VIES anges den moms som gäller enligt EU:s regler på fakturan: normalt spansk moms (21%) eller, i de fall som föreskrivs, destinationslandets moms. Den tillämpade momssatsen anges alltid i offerten.
+67	Priserna anges i euro, exkl. moms. För näringsidkare som är etablerade i Europeiska unionen och har ett giltigt momsregistreringsnummer inom EU faktureras utan moms: leveransen är undantagen från moms i Spanien och köparen redovisar momsen i sitt eget land enligt reglerna om omvänd betalningsskyldighet (reverse charge). Utan ett aktivt momsregistreringsnummer i VIES anges den moms som gäller enligt EU:s regler på fakturan: normalt spansk moms (21%) eller, i de fall som föreskrivs, destinationslandets moms. Den tillämpade momssatsen anges alltid i offerten.
 68	För Schweiz faktureras utan moms. Vid import betalar mottagaren alltid schweizisk moms, eventuell tull och kostnader för tullklarering.
-69	5. Ingen ångerrätt för personanpassade produkter
-70	Personanpassade produkter kan varken returneras eller bytas.
+69	5. Ingen ångerrätt för produkter med logga
+70	Produkter med logga kan varken returneras eller bytas.
 71	Eftersom varje produkt tillverkas enligt dina specifikationer och med din logga kan den inte säljas vidare till någon annan. Dessutom sker vår försäljning mellan näringsidkare, och konsumenters ångerrätt gäller därför inte.
 72	6. Kvalitet och fel
 73	Att ångerrätt saknas påverkar inte din rätt att reklamera. Under tillverkningen får du tydliga bilder från varje steg, så att du med egna ögon ser hur din order tillverkas innan den skickas. Har du fått en produkt med ett tillverkningsfel, eller stämmer leveransen inte med den godkända mockupen? Meddela oss inom 14 dagar från leveransen, med bilder, på hola@mediterranopilates.com. I sådana fall tillverkar vi de berörda produkterna på nytt utan kostnad.
 74	7. Leverans
-75	Den beräknade leveranstiden är cirka 4 veckor efter godkänd offert och betalning. Fri frakt inom hela Europa. Tiderna är ungefärliga; förseningar som ligger utanför vår kontroll (tull, transport) ger inte rätt till hävning eller skadestånd, men vi informerar dig i god tid. Vid leveranser utanför Europeiska unionen, till exempel till Schweiz, Storbritannien eller Norge, betalar kunden alltid importmoms, tull och kostnader för tullklarering.
+75	Den beräknade leveranstiden är cirka 4 veckor efter godkänd offert och betalning. Fri frakt i hela Europa. Tiderna är ungefärliga; förseningar som ligger utanför vår kontroll (tull, transport) ger inte rätt till hävning eller skadestånd, men vi informerar dig i god tid. Vid leveranser utanför Europeiska unionen, till exempel till Schweiz, Storbritannien eller Norge, betalar kunden alltid importmoms, tull och kostnader för tullklarering.
 76	8. Betalning
 77	Alla ordrar betalas i sin helhet i förskott. När den slutliga designen är godkänd får du fakturan med en säker betalningslänk; det går också att betala via banköverföring. Tillverkningen börjar så snart vi har tagit emot betalningen. Priserna anges exkl. moms; tillämplig moms anges i offerten och på fakturan. Vid försenad betalning utgår automatiskt, utan att påminnelse krävs, dröjsmålsränta enligt den räntesats som föreskrivs i den spanska lagen (ley) 3/2004 samt ett schablonbelopp på 40 € som ersättning för indrivningskostnader, i enlighet med direktiv 2011/7/EU.
 78	9. Ansvar
@@ -87,5 +87,5 @@
 87	Dessa villkor finns på svenska, spanska, engelska, tyska, nederländska, franska, italienska och portugisiska. Vid avvikelser gäller den spanska versionen.
 88	Senast uppdaterad: november 2026. Har du en fråga om dessa villkor? Skriv till oss på hola@mediterranopilates.com.
 89	Mediterrano Pilates · Ecomtierra Group SL · CIF B24923328 · Calle Luis Santangel 20, piso 4, puerta 13, 46005 Valencia, Spanien · hola@mediterranopilates.com · +31657408010 ·
-90	Juridisk information, integritetspolicy, cookies och allmänna försäljningsvillkor för Mediterrano Pilates, ett varumärke som tillhör Ecomtierra Group SL (Spanien).
+90	Juridisk information, integritetspolicy, cookies och försäljningsvillkor för Mediterrano Pilates, ett varumärke som tillhör Ecomtierra Group SL (Spanien).
 91	Juridisk information, integritetspolicy, cookies och allmänna försäljningsvillkor för Mediterrano Pilates.

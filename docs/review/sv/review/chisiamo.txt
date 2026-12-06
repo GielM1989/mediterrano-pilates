@@ -1,8 +1,8 @@
 1	Om oss · Mediterrano Pilates
-2	· produkter med egen logga för pilates- och yogastudior
-3	Vilka är Mediterrano Pilates: din studios partner
-4	för produkter med egen logga.
-5	Mediterrano Pilates är pilates- och yogastudiornas partner för produkter med egen logga. Vi förser halkfria strumpor, tumblers och tygkassar med din studios logga, så att du kan sälja dem till dina kunder. Ett varumärke som tillhör Ecomtierra Group SL (Spanien).
+2	· produkter med logga för pilates- och yogastudior
+3	Det här är Mediterrano Pilates: din studios partner
+4	för produkter med logga.
+5	Mediterrano Pilates är pilates- och yogastudiornas partner för produkter med logga. Vi förser halkfria strumpor, tumblers och tygkassar med din studios logga, så att du kan sälja dem till dina kunder. Ett varumärke som tillhör Ecomtierra Group SL (Spanien).
 6	Om oss
 7	Jag tränar inte pilates själv,
 8	men jag tycker att det är en mycket vacker träningsform.
@@ -16,8 +16,8 @@
 16	Företagsfakta.
 17	Namn
 18	Verksamhet
-19	Produkter med egen logga (B2B) för pilates-, yoga- och barrestudior och fysioterapikliniker: halkfria strumpor, tumblers, tygkassar och reformerhanddukar med studions logga
-20	Varumärke tillhörande
+19	Produkter med logga (B2B) för pilates-, yoga- och barrestudior och fysioterapikliniker: halkfria strumpor, tumblers, tygkassar och reformerhanddukar med studions logga
+20	Varumärkesägare
 21	Ecomtierra Group SL (Spanien)
 22	Marknad
 23	Från Spanien, studior i hela Europa, inklusive Sverige; fri frakt i hela Europa och leverans möjlig till resten av världen
@@ -27,24 +27,24 @@
 27	Sociala medier
 28	Frågor om Mediterrano Pilates
 29	Vem står bakom Mediterrano Pilates?
-30	Mediterrano Pilates är ett varumärke som tillhör Ecomtierra Group SL (Spanien) och är specialiserat på produkter med egen logga för pilates- och yogastudior. Grundaren, Giel Mallens, hanterar personligen varje förfrågan. Allt fler pilates-, yoga- och barrestudior, i hela Europa och längre bort, säljer produkter med sitt eget varumärke tack vare Mediterrano Pilates.
+30	Mediterrano Pilates är ett varumärke som tillhör Ecomtierra Group SL (Spanien) och är specialiserat på produkter med logga för pilates- och yogastudior. Grundaren, Giel Mallens, hanterar personligen varje förfrågan. Pilates-, yoga- och barrestudior i hela Europa och längre bort kan beställa produkter med sitt eget varumärke hos Mediterrano Pilates.
 31	Är Mediterrano Pilates en butik för privatpersoner?
-32	Nej. Vi arbetar enbart med pilates- och yogastudior, som köper till grossistpris och säljer produkterna vidare till sina kunder, med sin egen logga.
+32	Nej. Vi arbetar enbart med pilates-, yoga- och barrestudior och fysioterapikliniker, som köper till grossistpris och säljer produkterna vidare till sina kunder, med sin egen logga.
 33	Var är Mediterrano Pilates verksamt?
 34	Vi arbetar från Spanien med studior i hela Europa och längre bort. Frakten är fri i hela Europa, inklusive Sverige. Leverans till resten av världen är möjlig på begäran.
 35	Hur kontaktar jag Mediterrano Pilates?
-36	Via e-post till hola@mediterranopilates.com, på WhatsApp, Instagram eller Facebook, eller genom att begära din kostnadsfria mockup direkt på webbplatsen: varje förfrågan går personligen till grundaren.
+36	Via e-post till hola@mediterranopilates.com, på WhatsApp, Instagram eller Facebook, eller genom att begära din gratis mockup direkt på webbplatsen: varje förfrågan går personligen till grundaren.
 37	Vilka produkter förser Mediterrano Pilates med logga?
-38	Fyra produkter med din studios logga: halkfria strumpor (invävd eller broderad logga, aldrig tryckt), tumblers på 1,2 L, tygkassar i bomull och reformerhandduken Calma. Varje projekt börjar med en kostnadsfri mockup inom 24 timmar, utan förpliktelser.
+38	Fyra produkter med din studios logga: halkfria strumpor (invävd eller broderad logga, aldrig tryckt), tumblers på 1,2 L, tygkassar i bomull och reformerhandduken Calma. Varje projekt börjar med en gratis mockup inom 24 timmar, utan förpliktelser.
 39	Levererar Mediterrano Pilates utanför Europa?
 40	Ja, på begäran. Frakten är fri i hela Europa; för resten av världen anges kostnad och leveranstid i offerten, som du får när du har valt design.
 41	Giel Mallens, grundare av Mediterrano Pilates
-42	Vilka är Mediterrano Pilates: produkter med egen logga för pilates- och yogastudior. Ett varumärke som tillhör Ecomtierra Group SL, fri frakt i Europa.
+42	Det här är Mediterrano Pilates: produkter med logga för pilates- och yogastudior. Ett varumärke som tillhör Ecomtierra Group SL, fri frakt i Europa.
 43	LD Giel Mallens
 44	LD Ecomtierra Group SL
 45	LD Luxemburg
 46	LD Spanien
 47	LD Worldwide
-48	LD produkter med egen logga för pilatesstudior
-49	LD halkfria strumpor med egen logga
-50	LD produkter med egen logga för yogastudior
+48	LD produkter med logga för pilatesstudior
+49	LD halkfria strumpor med logga
+50	LD produkter med logga för yogastudior

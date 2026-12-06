@@ -1,5 +1,5 @@
-1	Öppna en pilatesstudio: din logga från första dagen
-2	Öppna en pilatesstudio:
+1	Starta en pilatesstudio: din logga från första dagen
+2	Starta en pilatesstudio:
 3	vilka produkter med din logga behöver du från första dagen?
 4	Du ska snart öppna en pilatesstudio, eller så har du just bytt logga. Den här guiden visar vad du ska beställa först, hur mycket, när och vad det ger dig.
 5	26 november 2026
@@ -16,25 +16,25 @@
 16	Enligt offert
 17	Den ligger på reformerns vagn på varje pass, med din logga
 18	50 stycken per färg
-19	Till ett välkomstpaket eller som extra i receptionen
+19	Till ett välkomstpaket eller som extraförsäljning i receptionen
 20	50 stycken (från 7,45 € per styck)
-21	Vill du börja i liten skala, välj strumpor och reformerhandduk. Är du fortfarande osäker, börja med bara strumporna: det är den produkt du säljer snabbast, eftersom alla behöver den.
+21	Vill du börja i liten skala räcker det med strumpor och reformerhandduk. Är du osäker kan du börja med bara strumporna: det är den produkt du säljer snabbast, eftersom alla behöver den.
 22	Planen: räkna baklänges från öppningsdagen
 23	4–5 veckor före öppningen:
-24	begär din kostnadsfria mockup. Du får den inom 24 timmar.
+24	begär din gratis mockup. Du får den inom 24 timmar.
 25	Samma vecka:
 26	välj design och godkänn offerten.
 27	Cirka 4 veckor senare:
-28	ordern kommer till din studio. Frakten är fri i hela Europa.
-29	Med 5 veckor har du en veckas marginal. Det kostar ingenting; en öppning utan strumpor gör det.
+28	ordern levereras till din studio. Frakten är fri i hela Europa.
+29	Med 5 veckor har du en veckas buffert. Det kostar ingenting; en öppning utan strumpor gör det.
 30	Vad det kostar och vad du tjänar (exempel)
-31	Exempel med 50 par strumpor med invävd logga: 347,50 € exkl. moms. Säljer du dem till det rekommenderade priset 17,95–19,95 € blir det kvar cirka 7,41–9,01 € per par efter moms (25%), alltså 52–56%. På 50 par blir det cirka 371–451 €.
+31	Exempel med 50 par strumpor med invävd logga: 347,50 € exkl. moms. Säljer du dem till det rekommenderade priset 17,95–19,95 € har du kvar cirka 7,41–9,01 € per par efter moms (25%), alltså en marginal på 52–56%. På 50 par blir det cirka 371–451 €.
 32	Det här behöver du förbereda
-33	Din logga som PNG eller SVG, gärna med transparent bakgrund (har du inte loggan till hands? Då går det bra med din Instagram)
+33	Din logga som PNG eller SVG, gärna med transparent bakgrund (har du inte filen till hands räcker det med din Instagram)
 34	Din önskade färg
 35	Färger på strumpor, tumbler och handduk som passar din studio
 36	Välkomstpaket för nya kunder
-37	Är min studio inte för liten eller för ny för produkter med logga?
+37	Är min studio för liten eller för ny för produkter med logga?
 38	Nej. Du börjar från 50 par, utan stora lagerrisker. Med den kostnadsfria mockupen ser du resultatet innan du bestämmer dig.
 39	Hur långt före öppningen behöver jag beställa?
 40	Begär mockupen 4–5 veckor innan. Tillverkning och leverans tar cirka 4 veckor från godkännande och betalning.
@@ -42,7 +42,7 @@
 42	Ja. Du kan begära en mockup med den version du har nu. Du beställer först när du är nöjd med designen.
 43	Blir färgen exakt densamma som mitt varumärkes?
 44	Ja. Berätta bara vilken färg du vill ha. Har du en Pantone-kod arbetar vi exakt utifrån den.
-45	Och om strumporna inte blir som de ska?
-46	Du får tydliga bilder från varje steg i tillverkningen. Då ser du med egna ögon hur dina strumpor tillverkas, redan innan de skickas. Hos oss är ett allvarligt fel ett undantag. Om det ändå händer gör vi om dem utan kostnad.
-47	Vad ska du beställa när du öppnar en pilatesstudio, hur mycket och när? En plan med minsta order, tidsplan och marginal, plus en kostnadsfri mockup med din logga.
-48	Öppna en pilatesstudio: din logga från första dagen · Mediterrano Pilates
+45	Vad händer om strumporna inte blir som de ska?
+46	Du får tydliga bilder från varje steg i tillverkningen. Då ser du med egna ögon hur dina strumpor tillverkas, redan innan de skickas. Allvarliga fel är ovanliga hos oss. Om det ändå händer gör vi om dem utan kostnad.
+47	Vad ska du beställa när du öppnar en pilatesstudio, hur mycket och när? Minsta order, tidsplan, marginal och en gratis mockup med din logga.
+48	Starta en pilatesstudio: din logga från första dagen

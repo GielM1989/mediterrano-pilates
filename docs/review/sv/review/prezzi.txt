@@ -1,8 +1,8 @@
-1	Priser och marginaler: strumpor, tumblers och tygkassar med logga
-2	för produkterna med egen logga
+1	Priser och marginaler för produkter med logga
+2	för produkterna med logga
 3	Priser och marginaler, helt öppet redovisade,
 4	innan du beställer något.
-5	Mediterrano Pilates är pilates- och yogastudiornas partner för produkter med egen logga, ett varumärke som tillhör Ecomtierra Group SL (Spanien). Här ser du inköpspris, rekommenderat försäljningspris och marginal för de fyra produkterna, utan att först behöva begära en offert.
+5	Mediterrano Pilates är pilates- och yogastudiornas partner för produkter med logga, ett varumärke som tillhör Ecomtierra Group SL (Spanien). Här ser du inköpspris, rekommenderat försäljningspris och marginal för de fyra produkterna, utan att först behöva begära en offert.
 6	Ett förtydligande före siffrorna: inköpspriset på cirka 6,95 € exkl. moms gäller en teknisk halkfri strumpa med grepp av PVC eller silikon under sulan och invävd eller broderad logga, samma typ av strumpa som dina kunder redan köper till sina pass. Det är den du ska jämföra med.
 7	Inköpspris, försäljningspris och marginal per produkt
 8	Ungefärliga inköpspriser i grossistledet, exkl. moms. Försäljningspriset är ett rekommenderat pris inkl. moms; marginalen är beräknad efter moms (25%). Den exakta offerten för ditt antal får du när du har valt design.
@@ -19,24 +19,24 @@
 19	≈8,01 € (40%)
 20	Inköpspriset är grossistpriset exkl. moms. Försäljningspriset är ett rekommenderat pris inkl. moms, och slutpriset till dina kunder bestämmer du själv. Marginalen är det som blir kvar efter moms (25%).
 21	Vill du se hela beräkningen med moms och ett exempel på 50 par? Läs
-22	vad halkfria strumpor med egen logga kostar
+22	vad halkfria strumpor med logga kostar
 23	Marginalen vid försäljning ser du i tabellen ovan, men den är inte det viktigaste. Det viktigaste är detta:
 24	Vanliga frågor om priser och marginaler.
-25	Vad kostar halkfria strumpor med egen logga och vilken marginal ger de?
+25	Vad kostar halkfria strumpor med logga och vilken marginal ger de?
 26	Strumporna kostar cirka 6,95 € per par exkl. moms, till grossistpris. Rekommenderat försäljningspris i Sverige är 17,95–19,95 € inkl. moms; efter moms (25%) blir marginalen cirka 7,41–9,01 € per par (cirka 52–56%).
-27	Vad kostar en tumbler med egen logga och vilken marginal ger den?
+27	Vad kostar en tumbler med logga och vilken marginal ger den?
 28	Tumblern på 1,2 L kostar cirka 11 € exkl. moms och säljs för runt 24 € inkl. moms; efter moms blir marginalen cirka 8,20 € per styck (cirka 43%).
-29	Vad kostar en tygkasse med egen logga och vilken marginal ger den?
+29	Vad kostar en tygkasse med logga och vilken marginal ger den?
 30	Tygkassen i bomull kostar cirka 7,45 € exkl. moms och säljs för runt 14,95–19,95 € inkl. moms; efter moms blir marginalen cirka 4,51–8,51 € per styck (cirka 38–53%).
-31	Vad kostar en reformerhandduk med egen logga och vilken marginal ger den?
+31	Vad kostar en reformerhandduk med logga och vilken marginal ger den?
 32	Reformerhandduken Calma kostar 11,95 € per styck exkl. moms från 50 stycken (10,95 € från 100 och 10,45 € från 200). Den säljs för cirka 24,95 € inkl. moms; efter moms blir marginalen cirka 8,01 € per styck vid en order på 50 (cirka 40%).
 33	Är priserna inklusive moms?
 34	Inköpspriserna är grossistpriser exkl. moms. De rekommenderade försäljningspriserna är det dina kunder betalar, inkl. moms. Marginalerna på den här sidan är beräknade med svensk moms på 25%; beroende på ditt land och din situation kan en annan momssats gälla.
 35	Måste jag betala något innan jag ser designen?
-36	Nej. Begär din kostnadsfria mockup, se din logga på produkten inom 24 timmar och beställ först när du har godkänt designen och slutpriset.
+36	Nej. Begär din gratis mockup, se din logga på produkten inom 24 timmar och beställ först när du har godkänt designen och slutpriset.
 37	Vad kostar en första order på 50 par?
 38	Som exempel kostar 50 par halkfria strumpor med din logga 347,50 € exkl. moms, fri frakt ingår. Säljer du dem för 17,95–19,95 € per par inkl. moms blir marginalen cirka 7,41–9,01 € per par efter moms (25%). Du får en exakt offert för ditt antal när du har valt design.
 39	Hur fungerar momsen för en studio i Sverige?
-40	Mediterrano Pilates fakturerar från Spanien. Om din studio har ett giltigt momsregistreringsnummer i VIES utfärdas fakturan utan moms, som en gemenskapsintern varuleverans, och du redovisar själv den svenska momsen (omvänd skattskyldighet, reverse charge). Utan ett giltigt momsregistreringsnummer i VIES, till exempel om din verksamhet är momsbefriad, innehåller fakturan moms: normalt spansk moms, eller svensk moms när EU:s regler för distansförsäljning kräver det. Vi anger den exakta hanteringen i offerten; i särskilda fall kan du stämma av med din redovisningskonsult. Vid leveranser utanför EU, till exempel till Norge, Schweiz eller Storbritannien, utfärdas fakturan utan moms: importmoms, eventuella tullavgifter och förtullningskostnader betalas alltid av mottagaren.
+40	Mediterrano Pilates fakturerar från Spanien. Om din studio har ett giltigt momsregistreringsnummer i VIES utfärdas fakturan utan moms, som en unionsintern leverans av varor, och du redovisar själv den svenska momsen på förvärvet (unionsinternt förvärv, omvänd betalningsskyldighet, reverse charge). Utan ett giltigt momsregistreringsnummer i VIES, till exempel om din verksamhet är momsbefriad, innehåller fakturan moms: normalt spansk moms, eller svensk moms när EU:s regler för distansförsäljning kräver det. Vi anger den exakta hanteringen i offerten; i särskilda fall kan du stämma av med din redovisningskonsult. Vid leveranser utanför EU, till exempel till Norge, Schweiz eller Storbritannien, utfärdas fakturan utan moms: importmoms, eventuella tullavgifter och förtullningskostnader betalas alltid av mottagaren.
 41	Inköpspris, rekommenderat försäljningspris och marginal efter moms för halkfria strumpor, tumblers och tygkassar med din logga.
 42	Priser och marginaler · Mediterrano Pilates
