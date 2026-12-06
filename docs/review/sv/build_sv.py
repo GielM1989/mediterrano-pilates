@@ -155,11 +155,11 @@ for a, b in [
      "<p>Vi använder nödvändiga cookies och, bara om du samtycker, cookies för statistik (Google Analytics) och marknadsföring (Meta Pixel). Stänger du rutan med X fortsätter du bara med de nödvändiga cookies. Du kan ändra dig när som helst via ”Cookieinställningar” längst ned på sidan. <a href=\"/sv/legal.html#cookies\">Cookiepolicy</a> · <a href=\"/sv/legal.html#integritet\">Integritetspolicy</a>.</p>"),
     ("> Necessari (sempre attivi)", "> Nödvändiga (alltid aktiva)"),
     ("> Statistica (Google Analytics)", "> Statistik (Google Analytics)"),
-    ('>Rifiuta tutto<', '>Avvisa alla<'), ('>Personalizza<', '>Anpassa<'), ('>Accetta tutto<', '>Godkänn alla<'),
+    ('>Rifiuta tutto<', '>Avvisa alla<'), ('>Personalizza<', '>Anpassa<'), ('>Accetta tutto<', '>Acceptera alla<'),
     ("custom.textContent='Personalizza'", "custom.textContent='Anpassa'"),
     ("custom.textContent='Salva le scelte'", "custom.textContent='Spara val'"),
     ("/* Banner cookie secondo le linee guida del Garante Privacy (10 giugno 2021): nulla si carica prima di una scelta,\n     « Rifiuta tutto » e la X hanno lo stesso peso di « Accetta tutto », « Personalizza » permette di scegliere\n     le singole finalità, la scelta resta valida 6 mesi e si può modificare con « Gestione dei cookie » in fondo alla pagina. */",
-     "/* Cookieruta (9 kap. 28 § lagen (2022:482) om elektronisk kommunikation och GDPR): inget laddas före ett val,\n     « Avvisa alla » och X väger lika tungt som « Godkänn alla », « Anpassa » låter dig välja\n     varje ändamål, valet gäller i 6 månader och kan ändras via « Cookieinställningar » längst ned på sidan. */"),
+     "/* Cookieruta (9 kap. 28 § lagen (2022:482) om elektronisk kommunikation och GDPR): inget laddas före ett val,\n     « Avvisa alla » och X väger lika tungt som « Acceptera alla », « Anpassa » låter dig välja\n     varje ändamål, valet gäller i 6 månader och kan ändras via « Cookieinställningar » längst ned på sidan. */"),
     ("/* revoca: elimina i cookie di Google Analytics e Meta e ricarica la pagina, così nessuno strumento resta attivo */",
      "/* återkallelse: raderar cookies från Google Analytics och Meta och laddar om sidan, så att inget verktyg är aktivt */"),
 ]:
@@ -168,7 +168,7 @@ for a, b in [
 
 COMMENTS = [
     ("/* Modalità « basic »: gtag.js si carica solo dopo « Accetta tutto » (linee guida del Garante Privacy), vedi lo script dei cookie in fondo alla pagina. */",
-     "/* Läge « basic »: gtag.js laddas först efter « Godkänn alla », se cookieskriptet längst ned på sidan. */"),
+     "/* Läge « basic »: gtag.js laddas först efter « Acceptera alla », se cookieskriptet längst ned på sidan. */"),
     ("/* non si carica nulla */", "/* inget laddas */"),
     ("/* /it/: pulsanti del banner cookie di uguale dimensione e visibilità (Garante Privacy) */", "/* /sv/: knapparna i cookierutan lika stora och lika synliga */"),
     ("/* /it/: X di chiusura e scelta per finalità (Garante Privacy) */", "/* /sv/: X för att stänga och val per ändamål */"),

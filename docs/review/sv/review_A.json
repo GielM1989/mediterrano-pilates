@@ -1,0 +1,1668 @@
+[
+ {
+  "page": "home",
+  "line": 11,
+  "old": "har strumpor. Få har dina.",
+  "new": "bär strumpor. Få bär dina.",
+  "why": "'bär' (dragen) is natuurlijker dan 'har' en sluit aan bij de rest van de pagina."
+ },
+ {
+  "page": "home",
+  "line": 12,
+  "old": "Så att din studio följer med dem hem.",
+  "new": "Så följer din studio med dem hem.",
+  "why": "Losse 'så att'-bijzin als zin klinkt vertaald."
+ },
+ {
+  "page": "home",
+  "line": 38,
+  "old": "senast 15 december",
+  "new": "senast den 15 december",
+  "why": "Zweeds schrijft 'den 15 december'; zo staat het ook in b_kit."
+ },
+ {
+  "page": "home",
+  "line": 39,
+  "old": "senast 15 december",
+  "new": "senast den 15 december",
+  "why": "Idem, consistent met b_kit."
+ },
+ {
+  "page": "home",
+  "line": 94,
+  "old": "Så blir överraskningarna så få som möjligt.",
+  "new": "Så undviker du överraskningar.",
+  "why": "Dubbel 'så ... som möjligt' in dezelfde alinea; stroef."
+ },
+ {
+  "page": "home",
+  "line": 99,
+  "old": "Vilken färg ditt varumärke än har,",
+  "new": "Varje färg i ditt varumärke,",
+  "why": "Constructie met 'än' + 'identisk' erna loopt niet; vertaald."
+ },
+ {
+  "page": "home",
+  "line": 127,
+  "old": "Fyra egna produkter",
+  "new": "Fyra produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "home",
+  "line": 128,
+  "old": "Att börja med",
+  "new": "Börja här",
+  "why": "Label klinkt als 'om te beginnen'; barre/fisio gebruiken 'Börja här'."
+ },
+ {
+  "page": "home",
+  "line": 129,
+  "old": "särskilt i reformern",
+  "new": "särskilt på reformern",
+  "why": "Men traint 'på' een reformer."
+ },
+ {
+  "page": "home",
+  "line": 129,
+  "old": "grip i PVC",
+  "new": "grepp i PVC",
+  "why": "Inconsistent: elders 'grepp i PVC'; 'grip' is Engels."
+ },
+ {
+  "page": "home",
+  "line": 132,
+  "old": "Termos i",
+  "new": "Termosmugg i",
+  "why": "'Termos' = thermosfles; een tumbler is een (thermos)beker."
+ },
+ {
+  "page": "home",
+  "line": 135,
+  "old": "en vikt flik för nackstödet",
+  "new": "en flik för huvudstödet",
+  "why": "Inconsistent met reformerhandduk-pagina ('huvudstödet'); 'vikt flik' stroef."
+ },
+ {
+  "page": "home",
+  "line": 135,
+  "old": "Från 50 stycken, från 11,95 €",
+  "new": "Minsta order 50 stycken, från 11,95 €",
+  "why": "Dubbel 'från'; vaste term 'minsta order'."
+ },
+ {
+  "page": "home",
+  "line": 143,
+  "old": "Upp till 56% på det",
+  "new": "Upp till 56% marginal på det",
+  "why": "Zonder 'marginal' onduidelijk waar 56% op slaat."
+ },
+ {
+  "page": "home",
+  "line": 155,
+  "old": "alltid inkluderad",
+  "new": "alltid utan extra kostnad",
+  "why": "'inkluderad' is letterlijk 'inclusa'; onnatuurlijk."
+ },
+ {
+  "page": "home",
+  "line": 227,
+  "old": "Ungefärligt, utan förpliktelser.",
+  "new": "Ett ungefärligt antal räcker.",
+  "why": "Los bijvoeglijk naamwoord als zin klinkt vertaald."
+ },
+ {
+  "page": "home",
+  "line": 265,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "home",
+  "line": 270,
+  "old": "Träning i reformer",
+  "new": "Träning på reformer",
+  "why": "Voorzetsel: 'på reformer'."
+ },
+ {
+  "page": "home",
+  "line": 293,
+  "old": "Egna produkter med",
+  "new": "Produkter med",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "home",
+  "line": 298,
+  "old": "Egna produkter med",
+  "new": "Produkter med",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "home",
+  "line": 299,
+  "old": "egna produkter med",
+  "new": "produkter med",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "_common",
+  "line": 5,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "_common",
+  "line": 21,
+  "old": "Begär din gratis mockup",
+  "new": "Be om din gratis mockup",
+  "why": "Consistent met home-CTA 'Be om din gratis mockup'; warmer."
+ },
+ {
+  "page": "_common",
+  "line": 35,
+  "old": "profilprodukter med din logga",
+  "new": "produkter med din logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "_common",
+  "line": 69,
+  "old": "utan förpliktelse",
+  "new": "utan förpliktelser",
+  "why": "Elders overal 'utan förpliktelser' (meervoud, gangbare uitdrukking)."
+ },
+ {
+  "page": "_common",
+  "line": 106,
+  "old": "Profilprodukter för",
+  "new": "Produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "_common",
+  "line": 123,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "_common",
+  "line": 127,
+  "old": "utan förpliktelse",
+  "new": "utan förpliktelser",
+  "why": "Elders overal 'utan förpliktelser' (meervoud, gangbare uitdrukking)."
+ },
+ {
+  "page": "_common",
+  "line": 144,
+  "old": "Personanpassad reformerhandduk",
+  "new": "Reformerhandduk med logga",
+  "why": "'Personanpassad' klinkt vreemd; consistent met r.105."
+ },
+ {
+  "page": "_common",
+  "line": 146,
+  "old": "85% av människor",
+  "new": "85% av alla människor",
+  "why": "'av människor' onnatuurlijk; elders 'av alla människor'."
+ },
+ {
+  "page": "_common",
+  "line": 149,
+  "old": "profilprodukter för",
+  "new": "produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "_common",
+  "line": 151,
+  "old": "För halkfria strumpor 50 par.",
+  "new": "För halkfria strumpor är minsta order 50 par.",
+  "why": "Zin zonder werkwoord; vaste term 'minsta order'."
+ },
+ {
+  "page": "_common",
+  "line": 158,
+  "old": "Profilprodukter",
+  "new": "Produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "b_aprire",
+  "line": 1,
+  "old": "Öppna en pilatesstudio:",
+  "new": "Starta en pilatesstudio:",
+  "why": "Consistent met _common/nav 'Starta en pilatesstudio'."
+ },
+ {
+  "page": "b_aprire",
+  "line": 2,
+  "old": "Öppna en pilatesstudio:",
+  "new": "Starta en pilatesstudio:",
+  "why": "Idem."
+ },
+ {
+  "page": "b_aprire",
+  "line": 24,
+  "old": "din kostnadsfria mockup",
+  "new": "din gratis mockup",
+  "why": "Inconsistent met CTA 'Be om din gratis mockup'."
+ },
+ {
+  "page": "b_aprire",
+  "line": 29,
+  "old": "en veckas marginal",
+  "new": "en veckas buffert",
+  "why": "'marginal' betekent op deze site winstmarge; verwarrend."
+ },
+ {
+  "page": "b_aprire",
+  "line": 47,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "b_aprire",
+  "line": 48,
+  "old": "Öppna en pilatesstudio: din logga från första dagen · Mediterrano Pilates",
+  "new": "Starta en pilatesstudio: din logga från första dagen",
+  "why": "Meta title 73 tekens (>60) + consistente term."
+ },
+ {
+  "page": "b_calze",
+  "line": 1,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_calze",
+  "line": 2,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_calze",
+  "line": 6,
+  "old": "ett godtyckligt varumärkes",
+  "new": "ett annat märkes",
+  "why": "'godtyckligt' klinkt letterlijk vertaald (qualsiasi)."
+ },
+ {
+  "page": "b_calze",
+  "line": 12,
+  "old": "för ett fullständigt pass",
+  "new": "för ett helt pass",
+  "why": "'fullständigt pass' onnatuurlijk."
+ },
+ {
+  "page": "b_calze",
+  "line": 14,
+  "old": "eller broderas, aldrig tryckt:",
+  "new": "eller broderas och trycks aldrig:",
+  "why": "Mengt werkwoord en deelwoord; grammaticaal scheef."
+ },
+ {
+  "page": "b_calze",
+  "line": 21,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_calze",
+  "line": 28,
+  "old": "Pilatesstrumpor med egen logga: en guide för din studio · Mediterrano Pilates",
+  "new": "Pilatesstrumpor med logga: en guide för din studio",
+  "why": "Meta title 78 tekens (>60) + vaste term."
+ },
+ {
+  "page": "b_fatturato",
+  "line": 7,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "b_fatturato",
+  "line": 9,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_fatturato",
+  "line": 12,
+  "old": "85% av människor",
+  "new": "85% av alla människor",
+  "why": "'av människor' onnatuurlijk; elders 'av alla människor'."
+ },
+ {
+  "page": "b_fatturato",
+  "line": 15,
+  "old": "din kostnadsfria mockup",
+  "new": "din gratis mockup",
+  "why": "Inconsistent met CTA 'Be om din gratis mockup'."
+ },
+ {
+  "page": "b_fatturato",
+  "line": 21,
+  "old": "din kostnadsfria mockup",
+  "new": "din gratis mockup",
+  "why": "Inconsistent met CTA 'Be om din gratis mockup'."
+ },
+ {
+  "page": "b_fatturato",
+  "line": 30,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 9,
+  "old": "jaga nya medlemmar",
+  "new": "jaga nya kunder",
+  "why": "Vaste term 'kunder'."
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 10,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 17,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 23,
+  "old": "85% av människor",
+  "new": "85% av alla människor",
+  "why": "'av människor' onnatuurlijk; elders 'av alla människor'."
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 26,
+  "old": "referensen för tryckbranschens yrkesfolk",
+  "new": "den referens som tryckbranschen använder",
+  "why": "Letterlijk vertaald ('professionisti della stampa'); _common gebruikt 'den referens som tryckbranschen använder'."
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 29,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 30,
+  "old": "Bygg lojalitet hos dina kunder med produkter som bär din logga · Mediterrano Pilates",
+  "new": "Lojala kunder med produkter som bär din logga",
+  "why": "Meta title 84 tekens (>60)."
+ },
+ {
+  "page": "b_fornitore",
+  "line": 3,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_fornitore",
+  "line": 6,
+  "old": "Om personaliseringen spricker",
+  "new": "Om loggan spricker",
+  "why": "'personaliseringen' klinkt vertaald; het gaat om de logo."
+ },
+ {
+  "page": "b_fornitore",
+  "line": 7,
+  "old": "Fem precisa frågor",
+  "new": "Fem konkreta frågor",
+  "why": "'precisa frågor' onnatuurlijk."
+ },
+ {
+  "page": "b_fornitore",
+  "line": 12,
+  "old": "per modell, att bekräfta med leverantören, och inte flera hundra",
+  "new": "per modell (stäm av med leverantören), inte flera hundra",
+  "why": "'att bekräfta med' is letterlijk 'da confermare'."
+ },
+ {
+  "page": "b_fornitore",
+  "line": 12,
+  "old": "som personaliserade produkter ska",
+  "new": "som produkter med logga ska",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "b_fornitore",
+  "line": 18,
+  "old": "för en personaliserad produkt",
+  "new": "för en produkt med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "b_fornitore",
+  "line": 23,
+  "old": "per modell, att bekräfta med leverantören, och inte flera hundra",
+  "new": "per modell (stäm av med leverantören), inte flera hundra",
+  "why": "Idem als r.12."
+ },
+ {
+  "page": "b_fornitore",
+  "line": 31,
+  "old": "för personaliserade order",
+  "new": "för order med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "b_fornitore",
+  "line": 33,
+  "old": "Välja leverantör av halkfria strumpor med logga · Mediterrano Pilates",
+  "new": "Välja leverantör av halkfria strumpor med logga",
+  "why": "Meta title 69 tekens (>60)."
+ },
+ {
+  "page": "b_kit",
+  "line": 5,
+  "old": "som en reklam som går på egna ben",
+  "new": "som reklam på två ben",
+  "why": "Idioom: 'reklam på två ben'."
+ },
+ {
+  "page": "b_kit",
+  "line": 9,
+  "old": "85% av människor",
+  "new": "85% av alla människor",
+  "why": "'av människor' onnatuurlijk; elders 'av alla människor'."
+ },
+ {
+  "page": "b_kit",
+  "line": 45,
+  "old": "men det hjälpte inte till",
+  "new": "men det hjälper inte till",
+  "why": "Tijd: algemene uitspraak, presens."
+ },
+ {
+  "page": "b_kit",
+  "line": 66,
+  "old": "Välkomstpaket för nya kunder: vad det ska innehålla, vad det kostar och hur det ger fler anmälningar · Mediterrano Pilates",
+  "new": "Välkomstpaket för nya kunder: innehåll och kostnad",
+  "why": "Meta title 116 tekens (>60)."
+ },
+ {
+  "page": "b_prezzo",
+  "line": 32,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "b_prezzo",
+  "line": 46,
+  "old": "Vad kostar halkfria strumpor med din logga · Mediterrano Pilates",
+  "new": "Pris på halkfria strumpor med logga · Mediterrano Pilates",
+  "why": "Meta title 64 tekens (>60)."
+ },
+ {
+  "page": "b_tote",
+  "line": 4,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_tote",
+  "line": 5,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_tote",
+  "line": 6,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_tote",
+  "line": 7,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_tote",
+  "line": 12,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "b_tote",
+  "line": 15,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_tote",
+  "line": 20,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "b_tote",
+  "line": 21,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "b_tote",
+  "line": 25,
+  "old": "din kostnadsfria mockup",
+  "new": "din gratis mockup",
+  "why": "Inconsistent met CTA 'Be om din gratis mockup'."
+ },
+ {
+  "page": "b_vendere",
+  "line": 34,
+  "old": "Då har alla dina strumpor från första passet.",
+  "new": "Då har alla nya kunder dina strumpor från första passet.",
+  "why": "Dubbelzinnig: lijkt 'al je sokken hebben'."
+ },
+ {
+  "page": "b_vendere",
+  "line": 44,
+  "old": "Hur lång tid dröjer det innan",
+  "new": "Hur lång tid tar det innan",
+  "why": "'Hur lång tid dröjer det' is geen idiomatisch Zweeds."
+ },
+ {
+  "page": "b_vendere",
+  "line": 47,
+  "old": "Vad kan man sälja i receptionen på en pilatesstudio · Mediterrano Pilates",
+  "new": "Vad kan man sälja i receptionen på en pilatesstudio?",
+  "why": "Meta title 73 tekens (>60)."
+ },
+ {
+  "page": "barre",
+  "line": 1,
+  "old": "Personaliserade produkter",
+  "new": "Produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "barre",
+  "line": 5,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "barre",
+  "line": 6,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "barre",
+  "line": 8,
+  "old": "I barre genomförs passet i halkfria strumpor:",
+  "new": "Barrepassen görs i halkfria strumpor:",
+  "why": "'genomförs passet' stijf/vertaald; herhaalt r.5 bijna letterlijk."
+ },
+ {
+  "page": "barre",
+  "line": 12,
+  "old": "partnern för pilates- och yogastudiornas personaliserade produkter",
+  "new": "pilates- och yogastudiornas partner för produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "barre",
+  "line": 14,
+  "old": "en del av studions klädsel",
+  "new": "en del av utrustningen",
+  "why": "'klädsel' (kledij/dresscode) past niet; elders 'utrustning'."
+ },
+ {
+  "page": "barre",
+  "line": 29,
+  "old": "Från Spanien arbetar Mediterrano Pilates med",
+  "new": "Mediterrano Pilates arbetar från Spanien med",
+  "why": "Italiaanse woordvolgorde; natuurlijker met onderwerp voorop."
+ },
+ {
+  "page": "barre",
+  "line": 32,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "barre",
+  "line": 39,
+  "old": "som du föredrar, aldrig tryckt.",
+  "new": "som du föredrar, och trycks aldrig.",
+  "why": "Mengt werkwoord en deelwoord."
+ },
+ {
+  "page": "barre",
+  "line": 43,
+  "old": "Personaliserade produkter",
+  "new": "Produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "barre",
+  "line": 43,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "barre",
+  "line": 44,
+  "old": "Personaliserade produkter",
+  "new": "Produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "barre",
+  "line": 45,
+  "old": "Personaliserade produkter",
+  "new": "Produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "barre",
+  "line": 46,
+  "old": "Personaliserade produkter med logga",
+  "new": "Produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "barre",
+  "line": 47,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "blog",
+  "line": 4,
+  "old": "egna produkter med",
+  "new": "produkter med",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "blog",
+  "line": 5,
+  "old": "Öppna en pilatesstudio:",
+  "new": "Starta en pilatesstudio:",
+  "why": "Inconsistent met _common r.86 'Starta en pilatesstudio'; 'starta' is gangbaar."
+ },
+ {
+  "page": "blog",
+  "line": 10,
+  "old": "guiden för din studio",
+  "new": "en guide för din studio",
+  "why": "Artikeltitel luidt 'en guide för din studio'."
+ },
+ {
+  "page": "blog",
+  "line": 10,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "blog",
+  "line": 11,
+  "old": "På många studior",
+  "new": "I många studior",
+  "why": "'i studior', zoals elders op de site."
+ },
+ {
+  "page": "blog",
+  "line": 11,
+  "old": "grip i PVC",
+  "new": "grepp i PVC",
+  "why": "Inconsistent: elders 'grepp i PVC'; 'grip' is Engels."
+ },
+ {
+  "page": "blog",
+  "line": 22,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "blog",
+  "line": 27,
+  "old": "med egna produkter som bär",
+  "new": "med produkter som bär",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "blog",
+  "line": 30,
+  "old": "Öppna en pilatesstudio:",
+  "new": "Starta en pilatesstudio:",
+  "why": "Idem, consistente titel."
+ },
+ {
+  "page": "chisiamo",
+  "line": 2,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "chisiamo",
+  "line": 3,
+  "old": "Vilka är Mediterrano Pilates:",
+  "new": "Det här är Mediterrano Pilates:",
+  "why": "Vraagvorm zonder vraagteken als kop; vertaald."
+ },
+ {
+  "page": "chisiamo",
+  "line": 4,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "chisiamo",
+  "line": 5,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "chisiamo",
+  "line": 19,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "chisiamo",
+  "line": 20,
+  "old": "Varumärke tillhörande",
+  "new": "Varumärkesägare",
+  "why": "Natuurlijker label in feitentabel."
+ },
+ {
+  "page": "chisiamo",
+  "line": 30,
+  "old": "Allt fler pilates-, yoga- och barrestudior, i hela Europa och längre bort, säljer produkter med sitt eget varumärke tack vare Mediterrano Pilates.",
+  "new": "Mediterrano Pilates hjälper pilates-, yoga- och barrestudior i hela Europa och längre bort att sälja produkter med sitt eget varumärke.",
+  "why": "Suggereert bestaande klantenbasis ('allt fler ... tack vare'); er zijn nog geen klanten, dus neutraal formuleren."
+ },
+ {
+  "page": "chisiamo",
+  "line": 30,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "chisiamo",
+  "line": 32,
+  "old": "enbart med pilates- och yogastudior,",
+  "new": "enbart med pilates-, yoga- och barrestudior och fysioterapikliniker,",
+  "why": "Inconsistent met r.25 en faq (barre/fysio horen erbij)."
+ },
+ {
+  "page": "chisiamo",
+  "line": 36,
+  "old": "din kostnadsfria mockup",
+  "new": "din gratis mockup",
+  "why": "Inconsistent met CTA 'Be om din gratis mockup'."
+ },
+ {
+  "page": "chisiamo",
+  "line": 38,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "chisiamo",
+  "line": 42,
+  "old": "Vilka är Mediterrano Pilates:",
+  "new": "Det här är Mediterrano Pilates:",
+  "why": "Idem als r.3."
+ },
+ {
+  "page": "chisiamo",
+  "line": 42,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "chisiamo",
+  "line": 48,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "chisiamo",
+  "line": 49,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "chisiamo",
+  "line": 50,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "come",
+  "line": 1,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "come",
+  "line": 5,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "come",
+  "line": 11,
+  "old": "referensen för tryckbranschens yrkesfolk",
+  "new": "den referens som tryckbranschen använder",
+  "why": "Letterlijk vertaald ('professionisti della stampa'); _common gebruikt 'den referens som tryckbranschen använder'."
+ },
+ {
+  "page": "come",
+  "line": 18,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "come",
+  "line": 20,
+  "old": "referensen för tryckbranschens yrkesfolk",
+  "new": "den referens som tryckbranschen använder",
+  "why": "Letterlijk vertaald ('professionisti della stampa'); _common gebruikt 'den referens som tryckbranschen använder'."
+ },
+ {
+  "page": "come",
+  "line": 25,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "come",
+  "line": 27,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "come",
+  "line": 28,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "faq",
+  "line": 2,
+  "old": "om personaliserade produkter för",
+  "new": "om produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "faq",
+  "line": 5,
+  "old": "partnern för pilates- och yogastudiornas personaliserade produkter",
+  "new": "pilates- och yogastudiornas partner för produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "faq",
+  "line": 8,
+  "old": "partnern för pilates- och yogastudiornas personaliserade produkter",
+  "new": "pilates- och yogastudiornas partner för produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "faq",
+  "line": 8,
+  "old": "fri frakt i Sverige.",
+  "new": "fri frakt till Sverige och resten av Europa.",
+  "why": "Europa altijd noemen (AEO); 'fri frakt i Sverige' suggereert alleen Zweden."
+ },
+ {
+  "page": "faq",
+  "line": 8,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "faq",
+  "line": 9,
+  "old": "leverantör av personaliserade produkter",
+  "new": "leverantör av produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "faq",
+  "line": 22,
+  "old": "din kostnadsfria mockup",
+  "new": "din gratis mockup",
+  "why": "Inconsistent met CTA 'Be om din gratis mockup'."
+ },
+ {
+  "page": "faq",
+  "line": 24,
+  "old": "Dina personaliserade produkter",
+  "new": "Dina produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "faq",
+  "line": 26,
+  "old": "bara ett litet extra?",
+  "new": "bara en liten extrainkomst?",
+  "why": "'ett litet extra' is onvolledig/vertaald."
+ },
+ {
+  "page": "faq",
+  "line": 32,
+  "old": "specialiserat på personaliserade produkter",
+  "new": "specialiserat på produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "faq",
+  "line": 32,
+  "old": "Allt fler pilates-, yoga- och barrestudior, i hela Europa och längre bort, säljer produkter med sitt eget varumärke tack vare Mediterrano Pilates.",
+  "new": "Mediterrano Pilates hjälper pilates-, yoga- och barrestudior i hela Europa och längre bort att sälja produkter med sitt eget varumärke.",
+  "why": "Suggereert bestaande klantenbasis ('allt fler ... tack vare'); er zijn nog geen klanten, dus neutraal formuleren."
+ },
+ {
+  "page": "faq",
+  "line": 34,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "faq",
+  "line": 37,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "faq",
+  "line": 41,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "faq",
+  "line": 47,
+  "old": "om personaliserade produkter för",
+  "new": "om produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "fisio",
+  "line": 1,
+  "old": "Egna produkter för",
+  "new": "Produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "fisio",
+  "line": 6,
+  "old": "Egna produkter för",
+  "new": "Produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "fisio",
+  "line": 12,
+  "old": "grip i PVC",
+  "new": "grepp i PVC",
+  "why": "Inconsistent: elders 'grepp i PVC'; 'grip' is Engels."
+ },
+ {
+  "page": "fisio",
+  "line": 14,
+  "old": "din yrkesorganisation",
+  "new": "ditt professionsförbund",
+  "why": "Inconsistent: r.49/50/52 'professionsförbund' (Fysioterapeuterna)."
+ },
+ {
+  "page": "fisio",
+  "line": 17,
+  "old": "partnern för pilates- och yogastudior som vill ha egna produkter med sin logga",
+  "new": "pilates- och yogastudiornas partner för produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "fisio",
+  "line": 18,
+  "old": "eller i reformer",
+  "new": "eller på reformer",
+  "why": "Voorzetsel: 'på reformer'."
+ },
+ {
+  "page": "fisio",
+  "line": 21,
+  "old": "på matta eller i reformer",
+  "new": "på matta eller reformer",
+  "why": "Voorzetsel: 'på reformer'."
+ },
+ {
+  "page": "fisio",
+  "line": 30,
+  "old": "egna produkter med",
+  "new": "produkter med",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "fisio",
+  "line": 39,
+  "old": "grip i PVC",
+  "new": "grepp i PVC",
+  "why": "Inconsistent: elders 'grepp i PVC'; 'grip' is Engels."
+ },
+ {
+  "page": "fisio",
+  "line": 50,
+  "old": "25 % moms",
+  "new": "25% moms",
+  "why": "Rest van de site schrijft '25%'; consistentie."
+ },
+ {
+  "page": "fisio",
+  "line": 57,
+  "old": "grip i PVC",
+  "new": "grepp i PVC",
+  "why": "Inconsistent: elders 'grepp i PVC'; 'grip' is Engels."
+ },
+ {
+  "page": "fisio",
+  "line": 66,
+  "old": "med din yrkesorganisation. Den här sidan ersätter inte deras bedömning.",
+  "new": "med ditt professionsförbund. Den här sidan ersätter inte dess bedömning.",
+  "why": "Consistente term 'professionsförbund'."
+ },
+ {
+  "page": "fisio",
+  "line": 75,
+  "old": "Från Spanien arbetar Mediterrano Pilates med",
+  "new": "Mediterrano Pilates arbetar från Spanien med",
+  "why": "Italiaanse woordvolgorde; natuurlijker met onderwerp voorop."
+ },
+ {
+  "page": "fisio",
+  "line": 80,
+  "old": "med din yrkesorganisation",
+  "new": "med ditt professionsförbund",
+  "why": "Consistente term 'professionsförbund'."
+ },
+ {
+  "page": "fisio",
+  "line": 85,
+  "old": "eller i reformer",
+  "new": "eller på reformer",
+  "why": "Voorzetsel: 'på reformer'."
+ },
+ {
+  "page": "fisio",
+  "line": 94,
+  "old": "Egna produkter för fysioterapikliniker · Mediterrano Pilates",
+  "new": "Produkter med logga för fysioterapikliniker",
+  "why": "Meta title 61 tekens (>60) + vaste term."
+ },
+ {
+  "page": "fisio",
+  "line": 95,
+  "old": "Egna produkter med logga",
+  "new": "Produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "legal",
+  "line": 1,
+  "old": "Juridisk information, integritet och försäljningsvillkor · Mediterrano",
+  "new": "Juridisk information och villkor · Mediterrano Pilates",
+  "why": "Meta title 71 tekens (>60)."
+ },
+ {
+  "page": "legal",
+  "line": 63,
+  "old": "utan förpliktelse",
+  "new": "utan förpliktelser",
+  "why": "Elders overal 'utan förpliktelser' (meervoud, gangbare uitdrukking)."
+ },
+ {
+  "page": "legal",
+  "line": 64,
+  "old": "Personanpassning och godkännande",
+  "new": "Specialtillverkning och godkännande",
+  "why": "'Personanpassning' ongebruikelijk; juridisch gangbaar is 'specialtillverkad'."
+ },
+ {
+  "page": "legal",
+  "line": 69,
+  "old": "för personanpassade produkter",
+  "new": "för specialtillverkade produkter",
+  "why": "Gangbare term in Zweedse ångerrätt-context."
+ },
+ {
+  "page": "legal",
+  "line": 70,
+  "old": "Personanpassade produkter kan",
+  "new": "Specialtillverkade produkter kan",
+  "why": "Idem."
+ },
+ {
+  "page": "legal",
+  "line": 75,
+  "old": "Fri frakt inom hela Europa.",
+  "new": "Fri frakt i hela Europa.",
+  "why": "Vaste formulering 'fri frakt i hela Europa'."
+ },
+ {
+  "page": "mockup",
+  "line": 5,
+  "old": "partnern för pilates- och yogastudior som vill ha egna produkter med sin logga",
+  "new": "pilates- och yogastudiornas partner för produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "mockup",
+  "line": 5,
+  "old": "en verklig förhandsvisning",
+  "new": "en realistisk förhandsvisning",
+  "why": "'verklig' = echt/werkelijk; bedoeld is realistisch."
+ },
+ {
+  "page": "mockup",
+  "line": 9,
+  "old": "inte ett automatiskt ärende",
+  "new": "inte ett automatiskt svar",
+  "why": "'ärende' (ticket) klinkt vreemd hier."
+ },
+ {
+  "page": "mockup",
+  "line": 16,
+  "old": "Innan dess finns varken betalning eller åtagande.",
+  "new": "Innan dess betalar du ingenting och binder dig inte till något.",
+  "why": "Nominale stijl klinkt vertaald en afstandelijk."
+ },
+ {
+  "page": "prezzi",
+  "line": 2,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "prezzi",
+  "line": 5,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "prezzi",
+  "line": 22,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "prezzi",
+  "line": 25,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "prezzi",
+  "line": 27,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "prezzi",
+  "line": 29,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "prezzi",
+  "line": 31,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "prezzi",
+  "line": 36,
+  "old": "din kostnadsfria mockup",
+  "new": "din gratis mockup",
+  "why": "Inconsistent met CTA 'Be om din gratis mockup'."
+ },
+ {
+  "page": "socks",
+  "line": 4,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "socks",
+  "line": 5,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "socks",
+  "line": 10,
+  "old": "partnern för pilates- och yogastudiornas personaliserade produkter",
+  "new": "pilates- och yogastudiornas partner för produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter). Ook natuurlijker woordvolgorde."
+ },
+ {
+  "page": "socks",
+  "line": 20,
+  "old": "Från Spanien arbetar Mediterrano Pilates med",
+  "new": "Mediterrano Pilates arbetar från Spanien med",
+  "why": "Italiaanse woordvolgorde; natuurlijker met onderwerp voorop."
+ },
+ {
+  "page": "socks",
+  "line": 26,
+  "old": "som du föredrar, aldrig tryckt.",
+  "new": "som du föredrar, och trycks aldrig.",
+  "why": "Mengt passief werkwoord met deelwoord; grammaticaal scheef."
+ },
+ {
+  "page": "socks",
+  "line": 31,
+  "old": "i Sverige, i Norden",
+  "new": "i Sverige, i övriga Norden",
+  "why": "Zweden ligt zelf in Norden."
+ },
+ {
+  "page": "socks",
+  "line": 31,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "socks",
+  "line": 32,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "telo",
+  "line": 9,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "telo",
+  "line": 38,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "telo",
+  "line": 59,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "telo",
+  "line": 60,
+  "old": "Halkfri reformerhandduk med din studios logga · Mediterrano Pilates",
+  "new": "Reformerhandduk med logga · Mediterrano Pilates",
+  "why": "Meta title 67 tekens (>60)."
+ },
+ {
+  "page": "tote",
+  "line": 1,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tote",
+  "line": 4,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tote",
+  "line": 12,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "tote",
+  "line": 14,
+  "old": "85% av människor",
+  "new": "85% av alla människor",
+  "why": "'av människor' onnatuurlijk; elders 'av alla människor'."
+ },
+ {
+  "page": "tote",
+  "line": 15,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tote",
+  "line": 16,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tote",
+  "line": 18,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tote",
+  "line": 19,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tote",
+  "line": 20,
+  "old": "referensen för tryckbranschens yrkesfolk",
+  "new": "den referens som tryckbranschen använder",
+  "why": "Letterlijk vertaald ('professionisti della stampa'); _common gebruikt 'den referens som tryckbranschen använder'."
+ },
+ {
+  "page": "tote",
+  "line": 22,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tote",
+  "line": 23,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "tote",
+  "line": 26,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "tote",
+  "line": 27,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tote",
+  "line": 29,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tumbler",
+  "line": 1,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tumbler",
+  "line": 4,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tumbler",
+  "line": 12,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "tumbler",
+  "line": 14,
+  "old": "85% av människor",
+  "new": "85% av alla människor",
+  "why": "'av människor' onnatuurlijk; elders 'av alla människor'."
+ },
+ {
+  "page": "tumbler",
+  "line": 15,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tumbler",
+  "line": 16,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tumbler",
+  "line": 18,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tumbler",
+  "line": 20,
+  "old": "referensen för tryckbranschens yrkesfolk",
+  "new": "den referens som tryckbranschen använder",
+  "why": "Letterlijk vertaald ('professionisti della stampa'); _common gebruikt 'den referens som tryckbranschen använder'."
+ },
+ {
+  "page": "tumbler",
+  "line": 22,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tumbler",
+  "line": 23,
+  "old": "kostnadsfri mockup",
+  "new": "gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "tumbler",
+  "line": 26,
+  "old": "Kostnadsfri mockup",
+  "new": "Gratis mockup",
+  "why": "Inconsistent: home/CTA/mockuppagina zeggen 'gratis mockup'."
+ },
+ {
+  "page": "tumbler",
+  "line": 27,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "tumbler",
+  "line": 29,
+  "old": "med egen logga",
+  "new": "med logga",
+  "why": "Inconsistente term: nav/_common gebruikt 'med logga' ('produkter med logga' is de vaste term)."
+ },
+ {
+  "page": "yoga",
+  "line": 1,
+  "old": "Profilprodukter för yogastudior med din logga",
+  "new": "Produkter med din logga för yogastudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "yoga",
+  "line": 3,
+  "old": "Profilprodukter för",
+  "new": "Produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "yoga",
+  "line": 7,
+  "old": "Utan förpliktelse",
+  "new": "Utan förpliktelser",
+  "why": "Elders overal 'utan förpliktelser' (meervoud, gangbare uitdrukking)."
+ },
+ {
+  "page": "yoga",
+  "line": 11,
+  "old": "personanpassade av Mediterrano Pilates med din studios logga",
+  "new": "som Mediterrano Pilates förser med din studios logga",
+  "why": "'personanpassade' onnatuurlijk; elders 'förser ... med logga'."
+ },
+ {
+  "page": "yoga",
+  "line": 21,
+  "old": "material testade enligt REACH",
+  "new": "material kontrollerade enligt REACH",
+  "why": "Inconsistent: overal 'kontrollerade enligt REACH'."
+ },
+ {
+  "page": "yoga",
+  "line": 24,
+  "old": "partner till pilates- och yogastudior för deras profilprodukter",
+  "new": "pilates- och yogastudiornas partner för produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "yoga",
+  "line": 35,
+  "old": "85% av människor",
+  "new": "85% av alla människor",
+  "why": "'av människor' onnatuurlijk; elders 'av alla människor'."
+ },
+ {
+  "page": "yoga",
+  "line": 51,
+  "old": "Från Spanien arbetar Mediterrano Pilates med",
+  "new": "Mediterrano Pilates arbetar från Spanien med",
+  "why": "Italiaanse woordvolgorde; natuurlijker met onderwerp voorop."
+ },
+ {
+  "page": "yoga",
+  "line": 57,
+  "old": "Vilka profilprodukter",
+  "new": "Vilka produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "yoga",
+  "line": 58,
+  "old": "att börja med en produkt och lägga till",
+  "new": "att du börjar med en produkt och lägger till",
+  "why": "'rekommenderar att börja' mist onderwerp; onnatuurlijk."
+ },
+ {
+  "page": "yoga",
+  "line": 61,
+  "old": "Vad kostar profilprodukter med logga",
+  "new": "Vad kostar produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "yoga",
+  "line": 72,
+  "old": "Profilprodukter för",
+  "new": "Produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "yoga",
+  "line": 73,
+  "old": "Profilprodukter för",
+  "new": "Produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "yoga",
+  "line": 74,
+  "old": "Profilprodukter för",
+  "new": "Produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ },
+ {
+  "page": "yoga",
+  "line": 75,
+  "old": "Profilprodukter med logga",
+  "new": "Produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)."
+ }
+]

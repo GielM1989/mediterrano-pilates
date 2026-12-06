@@ -12,7 +12,7 @@ from build_sv import URL_MAP, BASE, TODAY
 from pages_sv import PAGES
 NOINDEX = {"/sv/produkter-med-logga-for-fysioterapi/", "/sv/legal.html"}
 LANG8_CSS = ('<style data-mp-lang8>/* 8 talen in de taalknop: nog compacter op smalle schermen, zodat de WhatsApp-knop in beeld blijft */'
-             '@media (max-width:420px){html body .lang-switch a{padding:5px 3px}}'
+             '@media (max-width:480px){html body .lang-switch{gap:0;padding:2px}html body .lang-switch a{padding:5px 3px;letter-spacing:0}}'
              '@media (max-width:374px){html body .lang-switch a{padding:5px 2px;font-size:.66rem}}'
              '@media (max-width:339px){html body .lang-switch a{padding:4px 1px;font-size:.62rem}}</style>')
 n_css = 0
