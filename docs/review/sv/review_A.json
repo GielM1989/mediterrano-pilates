@@ -127,6 +127,13 @@
  },
  {
   "page": "home",
+  "line": 287,
+  "old": "Pilatesstrumpor och produkter med din logga",
+  "new": "Pilatesstrumpor med din logga",
+  "why": "Titel 65 tekens (>60)."
+ },
+ {
+  "page": "home",
   "line": 293,
   "old": "Egna produkter med",
   "new": "Produkter med",
@@ -257,6 +264,13 @@
   "old": "en veckas marginal",
   "new": "en veckas buffert",
   "why": "'marginal' betekent op deze site winstmarge; verwarrend."
+ },
+ {
+  "page": "b_aprire",
+  "line": 47,
+  "old": "En plan med minsta order, tidsplan och marginal, plus en",
+  "new": "Minsta order, tidsplan, marginal och en",
+  "why": "Meta description 157 tekens (>155)."
  },
  {
   "page": "b_aprire",
@@ -1202,6 +1216,13 @@
   "old": "Fri frakt inom hela Europa.",
   "new": "Fri frakt i hela Europa.",
   "why": "Vaste formulering 'fri frakt i hela Europa'."
+ },
+ {
+  "page": "legal",
+  "line": 90,
+  "old": "allmänna försäljningsvillkor för Mediterrano Pilates, ett",
+  "new": "försäljningsvillkor för Mediterrano Pilates, ett",
+  "why": "Meta description 163 tekens (>155)."
  },
  {
   "page": "mockup",
