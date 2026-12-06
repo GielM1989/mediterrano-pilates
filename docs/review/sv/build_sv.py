@@ -52,9 +52,11 @@ def _kr(x):
     v = round(float(x.replace("\u00a0", "").replace(" ", "").replace(",", ".")) * RATE)
     return f"{v:,}".replace(",", "\u00a0")
 
+CELLRX = r"≈?\s*(?P<a>" + NUMRX + r")(?:–(?P<b>" + NUMRX + r"))?[ \u00a0]€(?:\s*\((?P<pct>[\d–]+\s?%)\))?"
+
 def sek(t):
-    if "kr)" in t or "kronor)" in t:
-        return t
+    if "kr)" in t or "kronor)" in t or re.fullmatch(CELLRX, t.strip()):
+        return t  # losse bedragen (tabelcellen, kassabon) krijgen de kronen via post()
     def rep(m):
         a, b, pct = m.group("a"), m.group("b"), m.group("pct")
         kr = _kr(a) + ("–" + _kr(b) if b else "")
@@ -267,6 +269,14 @@ def post(out, src, pt_path):
     out = out.replace('<input type="hidden" name="language" value="it">', '<input type="hidden" name="language" value="sv">')
     for k, v in JS.items():
         out = out.replace(k, v)
+    # tabelcellen met een bedrag: kronen klein eronder
+    def cell(m):
+        mm = re.fullmatch(CELLRX, html.unescape(m.group(2)).strip())
+        if not mm:
+            return m.group(0)
+        kr = _kr(mm.group("a")) + ("–" + _kr(mm.group("b")) if mm.group("b") else "")
+        return m.group(1) + m.group(2) + '<br><span style="font-size:.82em;font-weight:400;opacity:.75;white-space:nowrap">ca. ' + kr + '\u00a0kr</span>' + m.group(3)
+    out = re.sub(r'(<td[^>]*>)([^<]*€[^<]*)(</td>)', cell, out)
     # rekenhulp: startwaarden in kronen, gelijk aan wat het script berekent (40 paar x 9,01 € x koers)
     m0 = 40 * 9.01 * RATE
     out = re.sub(r'(id="mcMonth">)[^<]*(<)', lambda m: m.group(1) + f"{round(m0):,}".replace(",", "\u00a0") + "\u00a0kr" + m.group(2), out)

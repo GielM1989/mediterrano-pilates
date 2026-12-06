@@ -214,7 +214,7 @@ def build(name):
         n = B.norm(tt)
         if n in tmap:
             new = tmap[n]
-        elif tt in B.SKIP_EXACT or n in B.SKIP_EXACT or n in ("IT", "PT"):
+        elif tt in B.SKIP_EXACT or n in B.SKIP_EXACT or n in ("IT", "PT", "SV"):
             continue
         else:
             miss.append((kind, n[:90]))
