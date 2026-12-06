@@ -1,0 +1,1220 @@
+[
+ {
+  "page": "b_aprire",
+  "line": 19,
+  "old": "som extra i receptionen",
+  "new": "som extraförsäljning i receptionen",
+  "why": "'som extra' is onvolledig"
+ },
+ {
+  "page": "b_aprire",
+  "line": 21,
+  "old": "Vill du börja i liten skala, välj strumpor och reformerhandduk. Är du fortfarande osäker, börja med bara strumporna:",
+  "new": "Vill du börja i liten skala räcker det med strumpor och reformerhandduk. Är du osäker kan du börja med bara strumporna:",
+  "why": "Inversie + gebiedende wijs klinkt stroef; natuurlijker zinsbouw"
+ },
+ {
+  "page": "b_aprire",
+  "line": 28,
+  "old": "ordern kommer till din studio.",
+  "new": "ordern levereras till din studio.",
+  "why": "Natuurlijker werkwoord"
+ },
+ {
+  "page": "b_aprire",
+  "line": 29,
+  "old": "Med 5 veckor har du en veckas marginal. Det kostar ingenting; en öppning utan strumpor gör det.",
+  "new": "Med 5 veckor har du en veckas buffert. Den kostar ingenting. En öppning utan strumpor gör det.",
+  "why": "'marginal' is de vaste term voor winst; hier tijdsbuffer. Korter en helder"
+ },
+ {
+  "page": "b_aprire",
+  "line": 31,
+  "old": "blir det kvar cirka",
+  "new": "har du kvar cirka",
+  "why": "Consistent met de rest ('har du kvar')"
+ },
+ {
+  "page": "b_aprire",
+  "line": 31,
+  "old": "alltså 52–56%.",
+  "new": "alltså en marginal på 52–56%.",
+  "why": "Percentage zonder referent"
+ },
+ {
+  "page": "b_aprire",
+  "line": 33,
+  "old": "(har du inte loggan till hands? Då går det bra med din Instagram)",
+  "new": "(har du inte filen till hands räcker det med din Instagram)",
+  "why": "Vraag+antwoord tussen haakjes is onrustig"
+ },
+ {
+  "page": "b_aprire",
+  "line": 37,
+  "old": "Är min studio inte för liten eller för ny för produkter med logga?",
+  "new": "Är min studio för liten eller för ny för produkter med logga?",
+  "why": "Ontkennende vraag klinkt vertaald (zoals op home)"
+ },
+ {
+  "page": "b_aprire",
+  "line": 45,
+  "old": "Och om strumporna inte blir som de ska?",
+  "new": "Vad händer om strumporna inte blir som de ska?",
+  "why": "Volledige vraag, beter citeerbaar"
+ },
+ {
+  "page": "b_aprire",
+  "line": 46,
+  "old": "Hos oss är ett allvarligt fel ett undantag.",
+  "new": "Allvarliga fel är ovanliga hos oss.",
+  "why": "Letterlijke vertaling; natuurlijker"
+ },
+ {
+  "page": "b_aprire",
+  "line": 47,
+  "old": "Vad ska du beställa när du öppnar en pilatesstudio, hur mycket och när? En plan med minsta order, tidsplan och marginal, plus en kostnadsfri mockup med din logga.",
+  "new": "Vad ska du beställa när du öppnar en pilatesstudio, och när? Plan med minsta order, tidsplan och marginal, plus kostnadsfri mockup.",
+  "why": "Meta-description te lang (162 > 155)"
+ },
+ {
+  "page": "b_aprire",
+  "line": 48,
+  "old": "Öppna en pilatesstudio: din logga från första dagen · Mediterrano Pilates",
+  "new": "Öppna en pilatesstudio med din logga · Mediterrano Pilates",
+  "why": "Meta-title te lang (>60 tekens)"
+ },
+ {
+  "page": "b_calze",
+  "line": 6,
+  "old": "ett godtyckligt varumärkes eller din studios",
+  "new": "ett annat märkes eller din studios",
+  "why": "'godtyckligt' is vertaald ('qualsiasi')"
+ },
+ {
+  "page": "b_calze",
+  "line": 7,
+  "old": "Vad är en halkfri pilatesstrumpa",
+  "new": "Vad är en halkfri pilatesstrumpa?",
+  "why": "Vraagteken ontbreekt in kop"
+ },
+ {
+  "page": "b_calze",
+  "line": 8,
+  "old": "Bara fötter ger dåligt grepp och är ofta inte tillåtna av hygienskäl, och en vanlig strumpa utan den här sulan glider faktiskt mer än bara fötter på de här ytorna.",
+  "new": "Bara fötter ger dåligt grepp och är ofta inte tillåtna av hygienskäl. En vanlig strumpa utan halkfri sula glider dessutom mer än en bar fot.",
+  "why": "Te lange zin; korter en directer"
+ },
+ {
+  "page": "b_calze",
+  "line": 12,
+  "old": "för ett fullständigt pass på reformern",
+  "new": "för ett helt reformerpass",
+  "why": "Natuurlijker, korter"
+ },
+ {
+  "page": "b_calze",
+  "line": 14,
+  "old": "Loggan vävs in direkt i strumpan eller broderas, aldrig tryckt:",
+  "new": "Loggan vävs in direkt i strumpan eller broderas, den trycks aldrig:",
+  "why": "Grammaticale breuk (werkwoord + deelwoord)"
+ },
+ {
+  "page": "b_calze",
+  "line": 19,
+  "old": "obligatoriska på pilates?",
+  "new": "obligatoriska på pilatespass?",
+  "why": "'på pilates' is onvolledig"
+ },
+ {
+  "page": "b_calze",
+  "line": 20,
+  "old": "I många studior ja, särskilt på reformern.",
+  "new": "Ja, i många studior, särskilt på reformern.",
+  "why": "Woordvolgorde; antwoord begint met 'Ja'"
+ },
+ {
+  "page": "b_calze",
+  "line": 21,
+  "old": "Vilken är minsta order",
+  "new": "Hur stor är minsta order",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "b_calze",
+  "line": 25,
+  "old": "Hur lång tid går det från",
+  "new": "Hur lång tid tar det från",
+  "why": "Idioom: 'tar det'"
+ },
+ {
+  "page": "b_fatturato",
+  "line": 7,
+  "old": "Inga varor som står still i din studio",
+  "new": "Inga varor som blir liggande i studion",
+  "why": "'står still' is vertaald ('ferma')"
+ },
+ {
+  "page": "b_fatturato",
+  "line": 9,
+  "old": "(ett krav på de flesta reformerpass i pilates)",
+  "new": "(ett krav i många studior, särskilt på reformern)",
+  "why": "Consistent met andere pagina's ('i många studior'), geen overclaim"
+ },
+ {
+  "page": "b_fatturato",
+  "line": 12,
+  "old": "85% av människor minns",
+  "new": "85% av alla människor minns",
+  "why": "'85% av människor' onidiomatisch; 'av alla människor' (zoals elders)"
+ },
+ {
+  "page": "b_fatturato",
+  "line": 12,
+  "old": "reklam som rör sig ute i världen",
+  "new": "reklam som rör sig ute på stan",
+  "why": "Natuurlijker beeld"
+ },
+ {
+  "page": "b_fatturato",
+  "line": 31,
+  "old": "Öka din studios omsättning utan lager · Mediterrano Pilates",
+  "new": "Öka studions omsättning utan lager · Mediterrano Pilates",
+  "why": "Meta-title te lang (>60 tekens) (62)"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 1,
+  "old": "Bygg lojalitet hos dina kunder med produkter som bär din logga",
+  "new": "Bygg kundlojalitet med produkter som bär din logga",
+  "why": "Titel te lang (63)"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 7,
+  "old": "påminner hela tiden kunden om att",
+  "new": "påminner kunden hela tiden om att",
+  "why": "Woordvolgorde"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 10,
+  "old": "förklarar delvis varför människor stannar",
+  "new": "förklarar delvis varför kunder stannar",
+  "why": "Consistente term 'kunder'"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 23,
+  "old": "85% av människor minns",
+  "new": "85% av alla människor minns",
+  "why": "'85% av människor' onidiomatisch; 'av alla människor' (zoals elders)"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 26,
+  "old": "enligt sin Pantone-kod, referensen för tryckbranschens yrkesfolk,",
+  "new": "enligt din Pantone-kod, tryckbranschens standard,",
+  "why": "Pantone-zin klinkt vertaald ('referensen för tryckbranschens yrkesfolk'); 'sin' verwijst verkeerd"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 30,
+  "old": "Bygg lojalitet hos dina kunder med produkter som bär din logga · Mediterrano Pilates",
+  "new": "Bygg kundlojalitet med din logga · Mediterrano Pilates",
+  "why": "Meta-title te lang (>60 tekens) (86)"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 6,
+  "old": "Om personaliseringen spricker",
+  "new": "Om loggan spricker",
+  "why": "'personaliseringen' is vertaald"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 7,
+  "old": "Fem precisa frågor",
+  "new": "Fem konkreta frågor",
+  "why": "Natuurlijker"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 9,
+  "old": "tål täta tvättar och dagligt slitage väl; tryck på ett sporttyg som en strumpa tenderar att nötas snabbare.",
+  "new": "tål många tvättar och dagligt slitage; tryck på ett sporttyg som en strumpa nöts ofta snabbare.",
+  "why": "'täta tvättar' en 'tenderar att' vertaald"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 10,
+  "old": "inte en uppskattning på ögonmått",
+  "new": "inte en färg bedömd på ögonmått",
+  "why": "Natuurlijker"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 11,
+  "old": "Vilken är den verkliga minsta ordern?",
+  "new": "Hur stor är den verkliga minsta ordern?",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 12,
+  "old": "kan ligga kring 50 stycken per modell, att bekräfta med leverantören, och inte flera hundra.",
+  "new": "kan ligga kring 50 stycken per modell, inte flera hundra (stäm av med leverantören).",
+  "why": "'att bekräfta med' is Italiaanse constructie ('da confermare')"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 12,
+  "old": "som personaliserade produkter ska bespara dig",
+  "new": "som produkter med logga ska bespara dig",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 12,
+  "old": "är det ett tecken på att man tar varje fall för sig, utan verklig öppenhet.",
+  "new": "är det ett tecken på bristande öppenhet.",
+  "why": "Vertaald en omslachtig"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 18,
+  "old": "Betydligt kortare tider för en personaliserad produkt är värda en fråga: fråga om det rör sig om färdigtillverkade varor och inte en order som görs för dig.",
+  "new": "Betydligt kortare tider för en produkt med logga är värda en fråga: rör det sig om färdiga lagervaror snarare än en order som tillverkas för dig?",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter); dubbel 'fråga' weg"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 20,
+  "old": "med en offert efter dina behov för tumblers",
+  "new": "och tumblers offereras efter antal",
+  "why": "Onnatuurlijke volgorde"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 23,
+  "old": "kan ligga kring 50 stycken per modell, att bekräfta med leverantören, och inte flera hundra.",
+  "new": "kan ligga kring 50 stycken per modell, inte flera hundra (stäm av med leverantören).",
+  "why": "Italiaanse constructie ('da confermare')"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 25,
+  "old": "tål täta tvättar och slitage väl. En tryckt logga på sportstrumpor tenderar att nötas snabbt; fråga hellre vilken teknik leverantören använder, och godta aldrig enbart tryck.",
+  "new": "tål många tvättar och slitage. En tryckt logga på sportstrumpor nöts ofta snabbt. Fråga vilken teknik leverantören använder och nöj dig inte med enbart tryck.",
+  "why": "Vertaald ('täta', 'tenderar', 'fråga hellre'); kortere zinnen"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 31,
+  "old": "för personaliserade order är föga realistiska",
+  "new": "för order med logga är sällan realistiska",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter); 'föga' is stijf"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 33,
+  "old": "Välja leverantör av halkfria strumpor med logga · Mediterrano Pilates",
+  "new": "Välj leverantör av strumpor med logga · Mediterrano Pilates",
+  "why": "Meta-title te lang (>60 tekens) (72)"
+ },
+ {
+  "page": "b_kit",
+  "line": 5,
+  "old": "som en reklam som går på egna ben",
+  "new": "som reklam på två ben",
+  "why": "Idioom"
+ },
+ {
+  "page": "b_kit",
+  "line": 8,
+  "old": "är ett av skälen till att man stannar",
+  "new": "är ett av skälen till att kunder stannar",
+  "why": "Consistente term 'kunder'"
+ },
+ {
+  "page": "b_kit",
+  "line": 9,
+  "old": "85% av människor minns",
+  "new": "85% av alla människor minns",
+  "why": "'85% av människor' onidiomatisch; 'av alla människor' (zoals elders)"
+ },
+ {
+  "page": "b_kit",
+  "line": 45,
+  "old": "men det hjälpte inte till vid anmälan. Om du berättar om det i förväg gör det båda.",
+  "new": "men det hjälper inte till vid anmälan. Berättar du om det i förväg gör det både och.",
+  "why": "Tijdsfout (hjälpte) en idioom 'både och'"
+ },
+ {
+  "page": "b_kit",
+  "line": 48,
+  "old": "Färgen i ditt varumärke återges",
+  "new": "Din varumärkesfärg återges",
+  "why": "Consistente term"
+ },
+ {
+  "page": "b_kit",
+  "line": 51,
+  "old": "den europeiska REACH-förordningen",
+  "new": "EU:s REACH-förordning",
+  "why": "Consistent met andere pagina's"
+ },
+ {
+  "page": "b_kit",
+  "line": 56,
+  "old": "Vad är bäst, en välkomstgåva eller en rabatt?",
+  "new": "Vad är bättre, en välkomstgåva eller en rabatt?",
+  "why": "Vergelijking van twee: 'bättre'"
+ },
+ {
+  "page": "b_kit",
+  "line": 60,
+  "old": "Vilka är leveranstiderna och minsta order?",
+  "new": "Hur lång är leveranstiden och hur stor är minsta order?",
+  "why": "Onnatuurlijke vraag"
+ },
+ {
+  "page": "b_kit",
+  "line": 66,
+  "old": "Välkomstpaket för nya kunder: vad det ska innehålla, vad det kostar och hur det ger fler anmälningar · Mediterrano Pilates",
+  "new": "Välkomstpaket för nya pilateskunder · Mediterrano Pilates",
+  "why": "Meta-title te lang (>60 tekens) (127)"
+ },
+ {
+  "page": "b_prezzo",
+  "line": 46,
+  "old": "Vad kostar halkfria strumpor med din logga · Mediterrano Pilates",
+  "new": "Vad kostar halkfria strumpor med logga? · Mediterrano",
+  "why": "Meta-title te lang (>60 tekens) (65); vraagteken; zoekwoord exact"
+ },
+ {
+  "page": "b_tote",
+  "line": 5,
+  "old": "till jobbet, till torget, till stranden",
+  "new": "till jobbet, till affären, till stranden",
+  "why": "'torget' is letterlijk 'mercato'; Zweeds: affären"
+ },
+ {
+  "page": "b_tote",
+  "line": 8,
+  "old": "fortsätter en tygkasse att vara i omlopp efteråt",
+  "new": "fortsätter en tygkasse att synas efteråt",
+  "why": "'i omlopp' klinkt vertaald"
+ },
+ {
+  "page": "b_tote",
+  "line": 16,
+  "old": "på jobbet, på torget, på gatan",
+  "new": "på jobbet, i affären, på gatan",
+  "why": "'torget' is letterlijk 'mercato'; Zweeds: affären"
+ },
+ {
+  "page": "b_tote",
+  "line": 21,
+  "old": "Vilken är minsta order",
+  "new": "Hur stor är minsta order",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "b_tote",
+  "line": 23,
+  "old": "Hur lång tid går det från",
+  "new": "Hur lång tid tar det från",
+  "why": "Idioom: 'tar det'"
+ },
+ {
+  "page": "b_vendere",
+  "line": 34,
+  "old": "Då har alla dina strumpor från första passet.",
+  "new": "Då har alla nya kunder dina strumpor från första passet.",
+  "why": "Dubbelzinnig onderwerp"
+ },
+ {
+  "page": "b_vendere",
+  "line": 44,
+  "old": "Hur lång tid dröjer det innan",
+  "new": "Hur lång tid tar det innan",
+  "why": "Idioom"
+ },
+ {
+  "page": "b_vendere",
+  "line": 47,
+  "old": "Vad kan man sälja i receptionen på en pilatesstudio · Mediterrano Pilates",
+  "new": "Vad kan man sälja i en pilatesstudio? · Mediterrano Pilates",
+  "why": "Meta-title te lang (>60 tekens) (76)"
+ },
+ {
+  "page": "barre",
+  "line": 1,
+  "old": "Personaliserade produkter för barrestudior",
+  "new": "Produkter med logga för barrestudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "barre",
+  "line": 8,
+  "old": "I barre genomförs passet i halkfria strumpor:",
+  "new": "I barre tränar man i halkfria strumpor:",
+  "why": "Stijf ambtelijk ('genomförs')"
+ },
+ {
+  "page": "barre",
+  "line": 12,
+  "old": "är partnern för pilates- och yogastudiornas personaliserade produkter.",
+  "new": "är pilates- och yogastudiornas partner för produkter med logga.",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "barre",
+  "line": 17,
+  "old": "Det här fungerar i en barrestudio,",
+  "new": "Vad som fungerar i en barrestudio,",
+  "why": "Kop loopt door in 'och i vilken ordning.'; zoals yoga-pagina"
+ },
+ {
+  "page": "barre",
+  "line": 33,
+  "old": "Vilken är minsta order",
+  "new": "Hur stor är minsta order",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "barre",
+  "line": 34,
+  "old": "För tumblers bestäms kvantiteten i offerten.",
+  "new": "För tumblers anges antalet i offerten.",
+  "why": "Consistent met andere pagina's"
+ },
+ {
+  "page": "barre",
+  "line": 39,
+  "old": "efter dess Pantone-kod, tryckbranschens referens.",
+  "new": "efter dess Pantone-kod, tryckbranschens standard.",
+  "why": "'referens' klinkt vertaald"
+ },
+ {
+  "page": "barre",
+  "line": 39,
+  "old": "som du föredrar, aldrig tryckt.",
+  "new": "som du föredrar. Den trycks aldrig.",
+  "why": "Grammaticale breuk"
+ },
+ {
+  "page": "barre",
+  "line": 43,
+  "old": "Personaliserade produkter för barrestudior:",
+  "new": "Produkter med logga för barrestudior:",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "barre",
+  "line": 44,
+  "old": "Personaliserade produkter för barrestudior · Mediterrano Pilates",
+  "new": "Produkter med logga för barrestudior · Mediterrano Pilates",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter); Meta-title te lang (>60 tekens) (66)"
+ },
+ {
+  "page": "barre",
+  "line": 45,
+  "old": "Personaliserade produkter för barrestudior",
+  "new": "Produkter med logga för barrestudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "barre",
+  "line": 46,
+  "old": "Personaliserade produkter med logga för barrestudior",
+  "new": "Produkter med logga för barrestudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "blog",
+  "line": 10,
+  "old": "guiden för din studio",
+  "new": "en guide för din studio",
+  "why": "Gelijk aan artikeltitel"
+ },
+ {
+  "page": "blog",
+  "line": 11,
+  "old": "en sula med grip i PVC eller silikon, som hindrar",
+  "new": "en sula med grepp av PVC eller silikon som hindrar",
+  "why": "Anglicisme 'grip'; vaste term elders 'grepp'"
+ },
+ {
+  "page": "blog",
+  "line": 11,
+  "old": "På många studior är den obligatorisk.",
+  "new": "I många studior är den obligatorisk.",
+  "why": "Consistent met artikel ('I många studior')"
+ },
+ {
+  "page": "blog",
+  "line": 27,
+  "old": "med egna produkter som bär studions logga",
+  "new": "med produkter som bär studions logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "chisiamo",
+  "line": 3,
+  "old": "Vilka är Mediterrano Pilates: din studios partner",
+  "new": "Det här är Mediterrano Pilates: din studios partner",
+  "why": "'Vilka är' als kop klinkt vertaald ('Chi è')"
+ },
+ {
+  "page": "chisiamo",
+  "line": 42,
+  "old": "Vilka är Mediterrano Pilates:",
+  "new": "Om Mediterrano Pilates:",
+  "why": "Natuurlijker meta-opening"
+ },
+ {
+  "page": "come",
+  "line": 11,
+  "old": "enligt sin Pantone-kod, referensen för tryckbranschens yrkesfolk.",
+  "new": "enligt din Pantone-kod, tryckbranschens standard.",
+  "why": "Pantone-zin klinkt vertaald ('referensen för tryckbranschens yrkesfolk'); 'sin' verwijst verkeerd"
+ },
+ {
+  "page": "come",
+  "line": 20,
+  "old": "enligt sin Pantone-kod, referensen för tryckbranschens yrkesfolk.",
+  "new": "enligt din Pantone-kod, tryckbranschens standard.",
+  "why": "Pantone-zin klinkt vertaald ('referensen för tryckbranschens yrkesfolk'); 'sin' verwijst verkeerd"
+ },
+ {
+  "page": "come",
+  "line": 27,
+  "old": "en order av produkter med egen logga",
+  "new": "en order på produkter med egen logga",
+  "why": "Voorzetsel: 'order på'"
+ },
+ {
+  "page": "faq",
+  "line": 2,
+  "old": "om personaliserade produkter för pilates- och yogastudior",
+  "new": "om produkter med logga för pilates- och yogastudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "faq",
+  "line": 5,
+  "old": "är partnern för pilates- och yogastudiornas personaliserade produkter.",
+  "new": "är pilates- och yogastudiornas partner för produkter med logga.",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "faq",
+  "line": 8,
+  "old": "partnern för pilates- och yogastudiornas personaliserade produkter.",
+  "new": "pilates- och yogastudiornas partner för produkter med logga.",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "faq",
+  "line": 9,
+  "old": "leverantör av personaliserade produkter för pilatesstudior",
+  "new": "leverantör av produkter med logga för pilatesstudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "faq",
+  "line": 14,
+  "old": "efter deras Pantone-kod, tryckbranschens referens,",
+  "new": "efter deras Pantone-kod, tryckbranschens standard,",
+  "why": "'referens' klinkt vertaald"
+ },
+ {
+  "page": "faq",
+  "line": 17,
+  "old": "Vilken är minsta order",
+  "new": "Hur stor är minsta order",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "faq",
+  "line": 24,
+  "old": "Det naturliga är flera gånger om året:",
+  "new": "Oftast flera gånger om året:",
+  "why": "Vertaald ('Il naturale è')"
+ },
+ {
+  "page": "faq",
+  "line": 24,
+  "old": "Dina personaliserade produkter blir",
+  "new": "Dina produkter med logga blir",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "faq",
+  "line": 26,
+  "old": "Är det inte bara ett litet extra?",
+  "new": "Är det inte bara en liten extrainkomst?",
+  "why": "Onvolledig ('ett litet extra')"
+ },
+ {
+  "page": "faq",
+  "line": 32,
+  "old": "specialiserat på personaliserade produkter för",
+  "new": "specialiserat på produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "faq",
+  "line": 47,
+  "old": "alla svar om personaliserade produkter för",
+  "new": "alla svar om produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "fisio",
+  "line": 1,
+  "old": "Egna produkter för fysioterapikliniker",
+  "new": "Produkter med logga för fysioterapikliniker",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "fisio",
+  "line": 6,
+  "old": "Egna produkter för",
+  "new": "Produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "fisio",
+  "line": 12,
+  "old": "sula med grip i PVC",
+  "new": "sula med grepp i PVC",
+  "why": "Anglicisme 'grip'; vaste term elders 'grepp'"
+ },
+ {
+  "page": "fisio",
+  "line": 14,
+  "old": "hänvisar till din yrkesorganisation.",
+  "new": "hänvisar till ditt professionsförbund.",
+  "why": "Consistente term (r. 50/52 'professionsförbund')"
+ },
+ {
+  "page": "fisio",
+  "line": 17,
+  "old": "som vill ha egna produkter med sin logga.",
+  "new": "som vill ha produkter med sin logga.",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "fisio",
+  "line": 18,
+  "old": "eller i reformer, och",
+  "new": "eller på reformer, och",
+  "why": "Voorzetsel: 'på reformer'"
+ },
+ {
+  "page": "fisio",
+  "line": 19,
+  "old": "precis som på en pilatesstudio.",
+  "new": "precis som i en pilatesstudio.",
+  "why": "Consistent voorzetsel"
+ },
+ {
+  "page": "fisio",
+  "line": 21,
+  "old": "på matta eller i reformer.",
+  "new": "på matta eller på reformer.",
+  "why": "Voorzetsel: 'på reformer'"
+ },
+ {
+  "page": "fisio",
+  "line": 36,
+  "old": "Det här fungerar på en fysioterapiklinik,",
+  "new": "Vad som fungerar på en fysioterapiklinik,",
+  "why": "Kop loopt door in 'och i vilken ordning.'"
+ },
+ {
+  "page": "fisio",
+  "line": 39,
+  "old": "grip i PVC eller silikon",
+  "new": "grepp i PVC eller silikon",
+  "why": "Anglicisme 'grip'; vaste term elders 'grepp'"
+ },
+ {
+  "page": "fisio",
+  "line": 57,
+  "old": "med grip i PVC eller silikon",
+  "new": "med grepp i PVC eller silikon",
+  "why": "Anglicisme 'grip'; vaste term elders 'grepp'"
+ },
+ {
+  "page": "fisio",
+  "line": 66,
+  "old": "stäm av det med din yrkesorganisation.",
+  "new": "stäm av det med ditt professionsförbund.",
+  "why": "Consistente term"
+ },
+ {
+  "page": "fisio",
+  "line": 68,
+  "old": "Man börjar med den halkfria strumpan.",
+  "new": "Börja med den halkfria strumpan.",
+  "why": "Directer, past bij 'du'-toon"
+ },
+ {
+  "page": "fisio",
+  "line": 80,
+  "old": "stäm av den med din yrkesorganisation.",
+  "new": "stäm av den med ditt professionsförbund.",
+  "why": "Consistente term"
+ },
+ {
+  "page": "fisio",
+  "line": 81,
+  "old": "Vilken är minsta order",
+  "new": "Hur stor är minsta order",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "fisio",
+  "line": 85,
+  "old": "slätt golv eller i reformer:",
+  "new": "slätt golv eller på reformer:",
+  "why": "Voorzetsel: 'på reformer'"
+ },
+ {
+  "page": "fisio",
+  "line": 94,
+  "old": "Egna produkter för fysioterapikliniker · Mediterrano Pilates",
+  "new": "Produkter med logga för fysioterapikliniker · Mediterrano",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter); Meta-title te lang (>60 tekens) (62)"
+ },
+ {
+  "page": "fisio",
+  "line": 95,
+  "old": "Egna produkter med logga för fysioterapikliniker",
+  "new": "Produkter med logga för fysioterapikliniker",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "mockup",
+  "line": 5,
+  "old": "som vill ha egna produkter med sin logga",
+  "new": "som vill ha produkter med sin logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "mockup",
+  "line": 5,
+  "old": "en verklig förhandsvisning",
+  "new": "en realistisk förhandsvisning",
+  "why": "'verklig' klinkt vertaald ('reale')"
+ },
+ {
+  "page": "mockup",
+  "line": 9,
+  "old": "inte ett automatiskt ärende.",
+  "new": "inte ett automatiskt svar.",
+  "why": "'ärende' past niet"
+ },
+ {
+  "page": "socks",
+  "line": 10,
+  "old": "är partnern för pilates- och yogastudiornas personaliserade produkter.",
+  "new": "är pilates- och yogastudiornas partner för produkter med logga.",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "socks",
+  "line": 22,
+  "old": "Vilken är minsta order",
+  "new": "Hur stor är minsta order",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "socks",
+  "line": 26,
+  "old": "efter dess Pantone-kod, tryckbranschens referens.",
+  "new": "efter dess Pantone-kod, tryckbranschens standard.",
+  "why": "'referens' klinkt vertaald"
+ },
+ {
+  "page": "socks",
+  "line": 26,
+  "old": "som du föredrar, aldrig tryckt.",
+  "new": "som du föredrar. Den trycks aldrig.",
+  "why": "Grammaticale breuk"
+ },
+ {
+  "page": "telo",
+  "line": 60,
+  "old": "Halkfri reformerhandduk med din studios logga · Mediterrano Pilates",
+  "new": "Halkfri reformerhandduk med logga · Mediterrano Pilates",
+  "why": "Meta-title te lang (>60 tekens) (68)"
+ },
+ {
+  "page": "tote",
+  "line": 14,
+  "old": "85% av människor minns",
+  "new": "85% av alla människor minns",
+  "why": "'85% av människor' onidiomatisch; 'av alla människor' (zoals elders)"
+ },
+ {
+  "page": "tote",
+  "line": 14,
+  "old": "på jobbet och på torget:",
+  "new": "på jobbet och i affären:",
+  "why": "'torget' is letterlijk 'mercato'; Zweeds: affären"
+ },
+ {
+  "page": "tote",
+  "line": 18,
+  "old": "Vilken är minsta order",
+  "new": "Hur stor är minsta order",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "tote",
+  "line": 20,
+  "old": "enligt sin Pantone-kod, referensen för tryckbranschens yrkesfolk.",
+  "new": "enligt din Pantone-kod, tryckbranschens standard.",
+  "why": "Pantone-zin klinkt vertaald ('referensen för tryckbranschens yrkesfolk'); 'sin' verwijst verkeerd"
+ },
+ {
+  "page": "tumbler",
+  "line": 14,
+  "old": "85% av människor minns",
+  "new": "85% av alla människor minns",
+  "why": "'85% av människor' onidiomatisch; 'av alla människor' (zoals elders)"
+ },
+ {
+  "page": "tumbler",
+  "line": 14,
+  "old": "till kontoret, gymmet och på resan:",
+  "new": "till kontoret, till gymmet och på resor:",
+  "why": "Parallelle opsomming"
+ },
+ {
+  "page": "tumbler",
+  "line": 18,
+  "old": "Vilken är minsta order",
+  "new": "Hur stor är minsta order",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "tumbler",
+  "line": 20,
+  "old": "enligt sin Pantone-kod, referensen för tryckbranschens yrkesfolk.",
+  "new": "enligt din Pantone-kod, tryckbranschens standard.",
+  "why": "Pantone-zin klinkt vertaald ('referensen för tryckbranschens yrkesfolk'); 'sin' verwijst verkeerd"
+ },
+ {
+  "page": "yoga",
+  "line": 1,
+  "old": "Profilprodukter för yogastudior med din logga",
+  "new": "Produkter med logga för yogastudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "yoga",
+  "line": 3,
+  "old": "Profilprodukter för",
+  "new": "Produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "yoga",
+  "line": 11,
+  "old": "personanpassade av Mediterrano Pilates med din studios logga.",
+  "new": "med din studios logga, från Mediterrano Pilates.",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "yoga",
+  "line": 24,
+  "old": "är partner till pilates- och yogastudior för deras profilprodukter.",
+  "new": "är pilates- och yogastudiornas partner för produkter med logga.",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "yoga",
+  "line": 35,
+  "old": "85% av människor minns",
+  "new": "85% av alla människor minns",
+  "why": "'85% av människor' onidiomatisch; 'av alla människor' (zoals elders)"
+ },
+ {
+  "page": "yoga",
+  "line": 46,
+  "old": "till grossistpriset cirka 6,95 €",
+  "new": "till grossistpris för cirka 6,95 €",
+  "why": "Consistent met andere pagina's"
+ },
+ {
+  "page": "yoga",
+  "line": 49,
+  "old": "Om din studio bara har yoga, börja med det som dina kunder redan använder varje gång de kommer, tygkassen och tumblern, och lägg till strumpor för yin, restorative och vinterpassen.",
+  "new": "Har din studio bara yoga kan du börja med det som dina kunder använder varje gång: tygkassen och tumblern. Lägg sedan till strumpor för yin, restorative och vinterpassen.",
+  "why": "Te lange zin; korter en directer"
+ },
+ {
+  "page": "yoga",
+  "line": 57,
+  "old": "Vilka profilprodukter fungerar",
+  "new": "Vilka produkter med logga fungerar",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "yoga",
+  "line": 58,
+  "old": "Vi rekommenderar att börja med en produkt och lägga till de andra",
+  "new": "Vi rekommenderar att du börjar med en produkt och lägger till de andra",
+  "why": "Grammatica (subject ontbreekt)"
+ },
+ {
+  "page": "yoga",
+  "line": 59,
+  "old": "Vilken är minsta order",
+  "new": "Hur stor är minsta order",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "yoga",
+  "line": 61,
+  "old": "Vad kostar profilprodukter med logga,",
+  "new": "Vad kostar produkter med logga,",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "yoga",
+  "line": 72,
+  "old": "Profilprodukter för yogastudior:",
+  "new": "Produkter med logga för yogastudior:",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "yoga",
+  "line": 73,
+  "old": "Profilprodukter för yogastudior · Mediterrano Pilates",
+  "new": "Produkter med logga för yogastudior · Mediterrano Pilates",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "yoga",
+  "line": 74,
+  "old": "Profilprodukter för yogastudior",
+  "new": "Produkter med logga för yogastudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "yoga",
+  "line": 75,
+  "old": "Profilprodukter med logga för yogastudior",
+  "new": "Produkter med logga för yogastudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "legal",
+  "line": 1,
+  "old": "Juridisk information, integritet och försäljningsvillkor · Mediterrano",
+  "new": "Juridisk information, integritet och villkor · Mediterrano",
+  "why": "Meta-title te lang (>60 tekens) (73)"
+ },
+ {
+  "page": "legal",
+  "line": 35,
+  "old": "(hosting och mottagning av formulär, USA)",
+  "new": "(webbhotell och mottagning av formulär, USA)",
+  "why": "Anglicisme 'hosting'; r. 19 gebruikt 'Webbhotell'"
+ },
+ {
+  "page": "legal",
+  "line": 90,
+  "old": "allmänna försäljningsvillkor för Mediterrano Pilates, ett varumärke som tillhör Ecomtierra Group SL (Spanien).",
+  "new": "försäljningsvillkor för Mediterrano Pilates (Ecomtierra Group SL, Spanien).",
+  "why": "Meta-description te lang (169 > 155)"
+ },
+ {
+  "page": "_common",
+  "line": 35,
+  "old": "profilprodukter med din logga",
+  "new": "produkter med din logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "_common",
+  "line": 101,
+  "old": "är ett av skälen till att man stannar.",
+  "new": "är ett av skälen till att kunderna stannar.",
+  "why": "Consistente term 'kunder'"
+ },
+ {
+  "page": "_common",
+  "line": 106,
+  "old": "Profilprodukter för pilates- och yogastudior",
+  "new": "Produkter med logga för pilates- och yogastudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "_common",
+  "line": 125,
+  "old": "psykologin kring ”negativitetsdominans”",
+  "new": "forskning om negativitetsbias",
+  "why": "Gangbare Zweedse term is 'negativitetsbias'"
+ },
+ {
+  "page": "_common",
+  "line": 138,
+  "old": "Vilken är minsta order?",
+  "new": "Hur stor är minsta order?",
+  "why": "'Vilken är minsta order' is onidiomatisch; Zweeds vraagt 'Hur stor är'"
+ },
+ {
+  "page": "_common",
+  "line": 144,
+  "old": "Personanpassad reformerhandduk",
+  "new": "Reformerhandduk med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter) (consistent met r. 105)"
+ },
+ {
+  "page": "_common",
+  "line": 146,
+  "old": "85% av människor minns",
+  "new": "85% av alla människor minns",
+  "why": "'85% av människor' onidiomatisch; 'av alla människor' (zoals elders)"
+ },
+ {
+  "page": "_common",
+  "line": 149,
+  "old": "profilprodukter för pilates- och yogastudior",
+  "new": "produkter med logga för pilates- och yogastudior",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "_common",
+  "line": 151,
+  "old": "För halkfria strumpor 50 par.",
+  "new": "Halkfria strumpor: 50 par.",
+  "why": "Onvolledige zin"
+ },
+ {
+  "page": "_common",
+  "line": 158,
+  "old": "Profilprodukter",
+  "new": "Produkter med logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "home",
+  "line": 1,
+  "old": "Pilatesstrumpor med din logga · Mediterrano Pilates",
+  "new": "Halkfria pilatesstrumpor med logga · Mediterrano Pilates",
+  "why": "Beide hoofdzoekwoorden (halkfria strumpor / pilatesstrumpor + logga) in title, 56 tekens"
+ },
+ {
+  "page": "home",
+  "line": 32,
+  "old": "Först då hela ordern",
+  "new": "Sedan tillverkas hela ordern",
+  "why": "Fragment zonder werkwoord"
+ },
+ {
+  "page": "home",
+  "line": 35,
+  "old": "Vi gör om det kostnadsfritt. 100% gratis.",
+  "new": "Vi gör om det, utan kostnad för dig.",
+  "why": "Dubbel + verkooptoon ('100% gratis')"
+ },
+ {
+  "page": "home",
+  "line": 127,
+  "old": "Fyra egna produkter för pilates- och yogastudior.",
+  "new": "Fyra produkter med logga för pilates- och yogastudior.",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "home",
+  "line": 129,
+  "old": "särskilt i reformern",
+  "new": "särskilt på reformern",
+  "why": "Voorzetsel: 'på reformern'"
+ },
+ {
+  "page": "home",
+  "line": 129,
+  "old": "grip i PVC",
+  "new": "grepp i PVC",
+  "why": "Anglicisme 'grip'; vaste term elders 'grepp'"
+ },
+ {
+  "page": "home",
+  "line": 133,
+  "old": "till passet, till torget och till stranden",
+  "new": "till passet, till affären och till stranden",
+  "why": "'torget' is letterlijk 'mercato'; Zweeds: affären"
+ },
+ {
+  "page": "home",
+  "line": 135,
+  "old": "flik för nackstödet",
+  "new": "flik för huvudstödet",
+  "why": "Consistent met reformerhandduk-pagina ('huvudstödet')"
+ },
+ {
+  "page": "home",
+  "line": 143,
+  "old": "Upp till 56% på det de redan köper.",
+  "new": "Upp till 56% marginal på det de redan köper.",
+  "why": "Percentage zonder referent"
+ },
+ {
+  "page": "home",
+  "line": 155,
+  "old": "I hela Europa, alltid inkluderad.",
+  "new": "Ingår alltid, i hela Europa.",
+  "why": "'inkluderad' is anglicisme"
+ },
+ {
+  "page": "home",
+  "line": 172,
+  "old": "exakt efter Pantone-koden, på begäran skickar vi",
+  "new": "exakt efter Pantone-koden. På begäran skickar vi",
+  "why": "Komma-splice; korter"
+ },
+ {
+  "page": "home",
+  "line": 270,
+  "old": "Träning i reformer med halkfria strumpor",
+  "new": "Träning på reformer med halkfria strumpor",
+  "why": "Voorzetsel: 'på reformer'"
+ },
+ {
+  "page": "home",
+  "line": 287,
+  "old": "Mediterrano Pilates · Pilatesstrumpor och produkter med din logga",
+  "new": "Mediterrano Pilates · Halkfria pilatesstrumpor med logga",
+  "why": "Meta-title te lang (>60 tekens) (66); zoekwoord"
+ },
+ {
+  "page": "home",
+  "line": 293,
+  "old": "LD Egna produkter med din studios logga",
+  "new": "LD Produkter med din studios logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "home",
+  "line": 298,
+  "old": "LD Egna produkter med logga för",
+  "new": "LD Produkter med logga för",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ },
+ {
+  "page": "home",
+  "line": 299,
+  "old": "av egna produkter med studions logga",
+  "new": "av produkter med studions logga",
+  "why": "Vaste term: 'produkter med logga' (niet personaliserade/profil-/egna produkter)"
+ }
+]

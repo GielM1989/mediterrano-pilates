@@ -1,0 +1,60 @@
+1	Halkfri reformerhandduk med din studios logga
+2	Reformerhandduken med
+3	din studios logga.
+4	Calma är Mediterrano Pilates halkfria reformerhandduk, med din logga. Dina kunder använder den på varje pass och du säljer den i receptionen.
+5	Calma är en reformerhandduk med din studios logga, tillverkad av Mediterrano Pilates.
+6	Ovansidan är av mjukt mockaliknande tyg som suger upp svett. Baksidan har halkskydd i silikon, så att handduken ligger stilla.
+7	Den mäter 99,6 × 61 cm, har en flik för huvudstödet och finns i 8 färger. Din logga syns tydligt, där du själv väljer.
+8	Minsta order 50 stycken, från 11,95 € per styck exkl. moms. Rekommenderat pris till dina kunder: 24,95 € inkl. moms.
+9	Gratis mockup med din logga inom 24 timmar, utan förpliktelser. Tillverkning och leverans tar cirka 4 veckor från godkännande och betalning.
+10	Fri frakt i hela Europa. Mediterrano Pilates är ett varumärke som tillhör Ecomtierra Group SL (Spanien) och arbetar med studior i hela Europa och längre bort.
+11	Dina kunder har redan med sig en handduk. Från och med nu är det din.
+12	På ett reformerpass behövs en handduk. I dag tar dina kunder med sig en hemifrån, av alla sorter och storlekar. Med Calma köper de den av dig, i receptionen, med din logga. Du tjänar på det, och på varje reformer ligger samma handduk, stilren och med ditt namn.
+13	Gjord för reformern
+14	Vad
+15	Hur
+16	Ligger stilla
+17	Halkfri baksida i silikon
+18	Suger upp svett
+19	Mjukt mockaliknande tyg på ovansidan
+20	Passar vagnen
+21	99,6 × 61 cm, med en flik för huvudstödet
+22	Din logga
+23	Syns tydligt, där du själv väljer
+24	Färger
+25	Lavanda, Menta, Carbón, Cielo, Niebla, Almendro, Albahaca, Arena
+26	Vad den ger dig
+27	Handduken är en produkt som dina kunder redan behöver. Du säljer den i receptionen eller lägger den i ett välkomstpaket. Exempel med ett rekommenderat pris på 24,95 € inkl. moms (25% moms):
+28	Antal
+29	Inköpspris per styck, exkl. moms
+30	Kvar per styck, efter moms
+31	50–99
+32	cirka 8,01 €
+33	100–199
+34	cirka 9,01 €
+35	200 eller fler
+36	cirka 9,51 €
+37	Det rekommenderade priset är bara ett förslag. Det är du som bestämmer vad dina kunder betalar.
+38	Gratis mockup.
+39	Du skickar din logga och väljer en färg. Inom 24 timmar ser du handduken med din logga.
+40	Offert.
+41	Du får det slutliga priset för din kvantitet.
+42	Tillverkning och leverans.
+43	Efter godkännande och betalning tar det cirka 4 veckor innan handdukarna är i din studio. Frakten är fri i hela Europa.
+44	Vanliga frågor om reformerhandduken med logga
+45	50 stycken per färg.
+46	Vad kostar reformerhandduken med logga?
+47	Från 11,95 € per styck exkl. moms vid 50 stycken, 10,95 € från 100 och 10,45 € från 200. Rekommenderat pris till dina kunder är 24,95 € inkl. moms.
+48	Var hamnar min logga?
+49	Där du själv väljer. I den kostnadsfria mockupen ser du direkt hur den syns.
+50	Hur stor är handduken?
+51	99,6 × 61 cm, med en flik som faller över huvudstödet. Den är gjord för en vanlig reformervagn.
+52	Glider handduken under passet?
+53	Nej. Baksidan har halkskydd i silikon med ett Y-mönster. Därför ligger handduken stilla på vagnen.
+54	Vilka färger finns?
+55	Åtta: Lavanda, Menta, Carbón, Cielo, Niebla, Almendro, Albahaca och Arena.
+56	Kan jag se hur den blir först?
+57	Ja. Mockupen med din logga är kostnadsfri och du får den inom 24 timmar, utan förpliktelser.
+58	Reformerhandduken med din studios logga.
+59	Halkfri reformerhandduk i mockaliknande tyg, med din logga. 99,6 × 61 cm, 8 färger, från 50 stycken. Gratis mockup inom 24 timmar.
+60	Reformerhandduk med logga · Mediterrano Pilates

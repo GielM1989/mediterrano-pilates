@@ -1,0 +1,42 @@
+1	Prezzi e margini: calze, tumbler e tote bag con logo
+2	dei prodotti personalizzati
+3	Prezzi e margini, in tutta trasparenza,
+4	prima di ordinare qualsiasi cosa.
+5	Mediterrano Pilates è il partner degli studi di pilates e yoga per i loro prodotti personalizzati, un marchio di Ecomtierra Group SL (Spagna). Qui trovi il prezzo d'acquisto, il prezzo di vendita consigliato e il margine dei quattro prodotti, senza dover prima chiedere un preventivo.
+6	Una precisazione prima dei numeri: il prezzo d'acquisto di circa 6,95 € IVA esclusa si riferisce a una calza antiscivolo tecnica, con grip in PVC o silicone sulla suola e logo intessuto o ricamato, lo stesso tipo di calza che le tue allieve comprano già per le loro lezioni. È con questa che va confrontata.
+7	Prezzo d'acquisto, prezzo di vendita e margine per prodotto
+8	Prezzi d'acquisto all'ingrosso indicativi, IVA esclusa. Il prezzo di vendita è un prezzo consigliato, IVA inclusa; il margine è calcolato al netto dell'IVA (25%). Il preventivo esatto per la tua quantità ti arriva quando hai scelto il design.
+9	Acquisto (IVA esclusa)
+10	Vendita consigliata (IVA inclusa)
+11	Margine (al netto dell'IVA)
+12	17,95–19,95 €
+13	≈7,41–9,01 € (52–56%)
+14	≈8,20 € (43%)
+15	14,95–19,95 €
+16	≈4,51–8,51 € (38–53%)
+17	11,95 €
+18	24,95 €
+19	≈8,01 € (40%)
+20	Il prezzo d'acquisto è il prezzo all'ingrosso IVA esclusa. Il prezzo di vendita è un prezzo consigliato, IVA inclusa, e il prezzo finale per le tue allieve lo decidi tu. Il margine è ciò che ti resta al netto dell'IVA (25%).
+21	Vuoi vedere il calcolo completo con l'IVA e un esempio su 50 paia? Leggi
+22	quanto costano le calze antiscivolo personalizzate
+23	Il margine sulla rivendita è nella tabella qui sopra, ma non è l'essenziale. L'essenziale è questo:
+24	Domande frequenti su prezzi e margini.
+25	Quanto costano le calze antiscivolo personalizzate e quanto margine lasciano?
+26	Le calze costano circa 6,95 € al paio IVA esclusa, a prezzo all'ingrosso. Il prezzo di vendita consigliato in Svezia è di 17,95–19,95 € IVA inclusa; al netto dell'IVA (25%) ti restano circa 7,41–9,01 € di margine al paio (circa il 52–56%).
+27	Quanto costa un tumbler termico personalizzato e quanto margine lascia?
+28	Il tumbler termico da 1,2 L costa circa 11 € IVA esclusa e si vende intorno ai 24 € IVA inclusa; al netto dell'IVA ti restano circa 8,20 € di margine a pezzo (circa il 43%).
+29	Quanto costa una tote bag personalizzata e quanto margine lascia?
+30	La tote bag in cotone costa circa 7,45 € IVA esclusa e si vende intorno ai 14,95–19,95 € IVA inclusa; al netto dell'IVA ti restano circa 4,51–8,51 € di margine a pezzo (circa il 38–53%).
+31	Quanto costa un telo per reformer personalizzato e quanto margine lascia?
+32	Il telo per reformer Calma costa 11,95 € al pezzo, IVA esclusa, a partire da 50 pezzi (10,95 € da 100 e 10,45 € da 200). Si rivende a circa 24,95 € IVA inclusa; al netto dell'IVA, ti restano circa 8,01 € di margine a pezzo con un ordine di 50 (circa il 40%).
+33	I prezzi includono l'IVA?
+34	I prezzi d'acquisto sono prezzi all'ingrosso IVA esclusa. I prezzi di vendita consigliati sono ciò che pagano le tue allieve, IVA inclusa. I margini di questa pagina sono calcolati con l'IVA svedese del 25%; a seconda del tuo paese e della tua situazione, l'aliquota applicabile può essere diversa.
+35	Devo pagare qualcosa prima di vedere il design?
+36	No. Richiedi il tuo mockup gratuito, vedi il tuo logo sul prodotto in 24 ore e ordini solo dopo aver approvato il design e il prezzo definitivo.
+37	Quanto costa un primo ordine di 50 paia?
+38	A titolo di esempio, 50 paia di calze antiscivolo con il tuo logo corrispondono a 347,50 € IVA esclusa, spedizione gratuita compresa. Vendute a 17,95–19,95 € al paio IVA inclusa, lasciano circa 7,41–9,01 € di margine al paio al netto dell'IVA (25%). Ricevi il preventivo esatto per la tua quantità quando hai scelto il design.
+39	@@OVR prezzi:39@@
+40	@@OVR prezzi:40@@
+41	Prezzo d'acquisto, prezzo di vendita consigliato e margine al netto dell'IVA di calze antiscivolo, tumbler termici e tote bag con il tuo logo.
+42	Prezzi e margini · Mediterrano Pilates
