@@ -1,0 +1,184 @@
+[
+ {
+  "page": "home",
+  "line": 94,
+  "old": "Därför visar vi dig:",
+  "new": "Därför visar vi den för dig:",
+  "why": "'visa' mist lijdend voorwerp; 'visar vi dig' is onvolledig"
+ },
+ {
+  "page": "home",
+  "line": 39,
+  "old": "Gör du det senast den 15 december",
+  "new": "Är allt godkänt och betalt senast den 15 december",
+  "why": "'Gör du det' verwijst naar een passieve bijzin zonder handeling; onduidelijke verwijzing"
+ },
+ {
+  "page": "b_kit",
+  "line": 64,
+  "old": "Gör du det senast den 15 december",
+  "new": "Är allt godkänt och betalt senast den 15 december",
+  "why": "idem als home 39: 'det' hangt in de lucht"
+ },
+ {
+  "page": "home",
+  "line": 86,
+  "old": "Räkneantagande,",
+  "new": "Antagande för beräkningen,",
+  "why": "'Räkneantagande' is geen gangbaar Zweeds woord"
+ },
+ {
+  "page": "home",
+  "line": 138,
+  "old": "Det här är vad som verkligen förändras",
+  "new": "Det här förändras verkligen",
+  "why": "'Det här är vad som' is een anglicisme (this is what)"
+ },
+ {
+  "page": "home",
+  "line": 190,
+  "old": "som du godkänner det",
+  "new": "som du har godkänt det",
+  "why": "tijd: levering volgt op goedkeuring, dus perfectum"
+ },
+ {
+  "page": "_common",
+  "line": 115,
+  "old": "Det är vad det handlar om.",
+  "new": "Det är det som det handlar om.",
+  "why": "'vad' als betrekkelijk voornaamwoord is een anglicisme"
+ },
+ {
+  "page": "socks",
+  "line": 9,
+  "old": "Den enklaste produkten att börja med.",
+  "new": "Den självklara produkten att börja med.",
+  "why": "superlatief, in strijd met huisstijl"
+ },
+ {
+  "page": "socks",
+  "line": 10,
+  "old": "är partnern för pilates- och yogastudiornas produkter med logga",
+  "new": "är pilates- och yogastudiornas partner för produkter med logga",
+  "why": "entiteitszin gelijktrekken met prezzi/tumbler/tote/mockup/come/chisiamo; 'partnern för ...studiornas produkter' leest scheef"
+ },
+ {
+  "page": "barre",
+  "line": 12,
+  "old": "är partnern för pilates- och yogastudiornas produkter med logga",
+  "new": "är pilates- och yogastudiornas partner för produkter med logga",
+  "why": "idem: consistente entiteitszin"
+ },
+ {
+  "page": "faq",
+  "line": 5,
+  "old": "är partnern för pilates- och yogastudiornas produkter med logga",
+  "new": "är pilates- och yogastudiornas partner för produkter med logga",
+  "why": "idem: consistente entiteitszin"
+ },
+ {
+  "page": "faq",
+  "line": 8,
+  "old": "partnern för pilates- och yogastudiornas produkter med logga",
+  "new": "pilates- och yogastudiornas partner för produkter med logga",
+  "why": "idem: consistente entiteitszin"
+ },
+ {
+  "page": "yoga",
+  "line": 24,
+  "old": "är partner till pilates- och yogastudior för deras produkter med logga",
+  "new": "är pilates- och yogastudiornas partner för produkter med logga",
+  "why": "idem: derde variant van de entiteitszin, gelijktrekken"
+ },
+ {
+  "page": "prezzi",
+  "line": 6,
+  "old": "grepp av PVC",
+  "new": "grepp i PVC",
+  "why": "vaste formulering elders: 'grepp i PVC eller silikon'"
+ },
+ {
+  "page": "b_calze",
+  "line": 4,
+  "old": "grepp av PVC",
+  "new": "grepp i PVC",
+  "why": "consistentie met 'grepp i PVC eller silikon' op product- en FAQ-pagina's"
+ },
+ {
+  "page": "b_calze",
+  "line": 6,
+  "old": "grepp av PVC",
+  "new": "grepp i PVC",
+  "why": "idem"
+ },
+ {
+  "page": "b_calze",
+  "line": 8,
+  "old": "grepp av PVC",
+  "new": "grepp i PVC",
+  "why": "idem"
+ },
+ {
+  "page": "b_calze",
+  "line": 18,
+  "old": "grepp av PVC",
+  "new": "grepp i PVC",
+  "why": "idem"
+ },
+ {
+  "page": "fisio",
+  "line": 34,
+  "old": "En omsorgsfull klinik",
+  "new": "En omsorgsfullt skött klinik",
+  "why": "'omsorgsfull' zegt men van personen; elders 'omsorgsfullt skött studio'"
+ },
+ {
+  "page": "fisio",
+  "line": 37,
+  "old": "vägledande försäljningspriser",
+  "new": "riktpriser för försäljning",
+  "why": "zelfde zin op barre/yoga gebruikt 'riktpriser för försäljning'"
+ },
+ {
+  "page": "fisio",
+  "line": 52,
+  "old": "att upplägget stämmer med",
+  "new": "att upplägget följer",
+  "why": "'Stäm av ... stämmer' herhaling"
+ },
+ {
+  "page": "fisio",
+  "line": 52,
+  "old": "Mer information i vår",
+  "new": "Läs mer i vår",
+  "why": "linktekst begint met 'information': 'information i vår information' herhaling"
+ },
+ {
+  "page": "fisio",
+  "line": 58,
+  "old": "utan paket eller rabatter som hänger ihop",
+  "new": "utan paketpriser eller rabatter som kopplar ihop dem",
+  "why": "'som hänger ihop' is vaag; bedoeld: gekoppeld aan de behandeling"
+ },
+ {
+  "page": "b_fornitore",
+  "line": 18,
+  "old": "är värda en fråga: fråga om",
+  "new": "väcker frågor: ta reda på om",
+  "why": "herhaling 'fråga: fråga' en letterlijk vertaald (meritano una domanda)"
+ },
+ {
+  "page": "b_kit",
+  "line": 59,
+  "old": "för 17,95–19,95 € per par inkl. moms, rekommenderat pris i Sverige:",
+  "new": "till rekommenderat pris i Sverige, 17,95–19,95 € per par inkl. moms:",
+  "why": "losse bijstelling na het bedrag loopt niet"
+ },
+ {
+  "page": "b_fidelizzare",
+  "line": 25,
+  "old": "som köps in igen regelbundet",
+  "new": "som köps igen regelbundet",
+  "why": "klanten kopen opnieuw; 'köpa in' is inkopen voor voorraad"
+ }
+]
