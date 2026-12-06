@@ -41,6 +41,29 @@ TERMS = [
     (r"4\.325 €", "4 325 €"),
 ]
 
+# Kronen naast euro's (klantbesluit 06-12-2026): we factureren in euro; kronen zijn een indicatie tegen de ECB-referentiekoers.
+RATE = 11.2360            # ECB-referentiekoers EUR/SEK
+RATE_DATE = "4 december 2026"
+RATE_NOTE = ("Vi fakturerar i euro. Beloppen i kronor är ungefärliga och omräknade efter Europeiska centralbankens "
+             "referenskurs den " + RATE_DATE + " (1 € = " + f"{RATE:.2f}".replace(".", ",") + " kr); den faktiska kursen varierar.")
+NUMRX = r"\d{1,3}(?:[ \u00a0]\d{3})*(?:,\d{1,2})?"
+
+def _kr(x):
+    v = round(float(x.replace("\u00a0", "").replace(" ", "").replace(",", ".")) * RATE)
+    return f"{v:,}".replace(",", "\u00a0")
+
+def sek(t):
+    if "kr)" in t or "kronor)" in t:
+        return t
+    def rep(m):
+        a, b, pct = m.group("a"), m.group("b"), m.group("pct")
+        kr = _kr(a) + ("–" + _kr(b) if b else "")
+        extra = f", {pct}" if pct else ""
+        return f"{m.group('eur')} (ca. {kr} kr{extra})"
+    t = re.sub(r"(?P<eur>(?P<a>" + NUMRX + r")(?:–(?P<b>" + NUMRX + r"))?[ \u00a0]€)(?: \((?P<pct>\d{1,2}(?:–\d{1,2})?\s?%)\))?", rep, t)
+    t = re.sub(r"(?P<eur>(?P<a>" + NUMRX + r") euro)\b", lambda m: f"{m.group('eur')} (cirka {_kr(m.group('a'))} kronor)", t)
+    return t
+
 def norm_sv(t):
     for a, b in TERMS:
         t = re.sub(a, b, t)
@@ -64,6 +87,9 @@ def load_pairs(name):
         for c in CORR:
             if c.get("page") in (name, "*") and c["old"] in b:
                 b = b.replace(c["old"], c["new"])
+        b = sek(b)
+        if (name == "home" and b.startswith("Beräkningen bygger på")) or b.startswith("Mediterrano Pilates fakturerar från Spanien."):
+            b = b.rstrip() + " " + RATE_NOTE
         out[a] = b
     return out
 
@@ -139,7 +165,8 @@ JS = {
     "'.mw-card[data-product=\"Calze antiscivolo\"]'": "'.mw-card[data-product=\"Halkfria strumpor\"]'",
     "remember(a.getAttribute('hreflang')||'it')": "remember(a.getAttribute('hreflang')||'sv')",
     "toLocaleString('de-DE')": "toLocaleString('sv-SE')",
-    "m=pairs*7.76;": "m=pairs*9.01;",
+    "m=pairs*7.76;": "m=pairs*9.01*11.236;",
+    "toLocaleString('sv-SE')+'\\u00a0€';}": "toLocaleString('sv-SE')+'\\u00a0kr';}",
 }
 ATTR = {
     'data-product="Calze antiscivolo"': 'data-product="Halkfria strumpor"',
@@ -240,6 +267,10 @@ def post(out, src, pt_path):
     out = out.replace('<input type="hidden" name="language" value="it">', '<input type="hidden" name="language" value="sv">')
     for k, v in JS.items():
         out = out.replace(k, v)
+    # rekenhulp: startwaarden in kronen, gelijk aan wat het script berekent (40 paar x 9,01 € x koers)
+    m0 = 40 * 9.01 * RATE
+    out = re.sub(r'(id="mcMonth">)[^<]*(<)', lambda m: m.group(1) + f"{round(m0):,}".replace(",", "\u00a0") + "\u00a0kr" + m.group(2), out)
+    out = re.sub(r'(id="mcYear">)[^<]*(<)', lambda m: m.group(1) + f"{round(m0 * 12):,}".replace(",", "\u00a0") + "\u00a0kr" + m.group(2), out)
     for k, v in ATTR.items():
         out = out.replace(k, v)
     for k, v in COMMENTS:
