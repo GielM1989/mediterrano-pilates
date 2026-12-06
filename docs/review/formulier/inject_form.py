@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from cssdiff import rules, style_text, norm
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else 'site'
-LANGS = ['', 'en', 'de', 'nl', 'fr', 'it', 'pt']
+LANGS = ['', 'en', 'de', 'nl', 'fr', 'it', 'pt', 'sv']
 START, END = '<!-- MP-FORM:start (gegenereerd door docs/review/formulier/inject_form.py) -->', '<!-- MP-FORM:end -->'
 CSS_START, CSS_END = '<style data-mp-form-css>', '</style><!-- /mp-form-css -->'
 FORM_SEL = re.compile(r'\.(mw-[\w-]+|mockup-wizard|op-form|form-card|wa-alt[\w-]*|btn-wa[\w-]*|success[\w-]*|founder-note|form-note|hidden-field)\b|#(mockup-form|mockupWizard|success)\b')
@@ -44,7 +44,7 @@ def targets(lang):
     out = []
     for f in sorted(glob.glob(base + '**/index.html', recursive=True)):
         rel = f[len(ROOT) + 1:]
-        if not lang and re.match(r'(en|de|nl|fr|it|pt)/', rel): continue
+        if not lang and re.match(r'(en|de|nl|fr|it|pt|sv)/', rel): continue
         if rel in (f'{lang + "/" if lang else ""}index.html', f'{lang + "/" if lang else ""}blog/index.html'): continue
         out.append(f)
     return out

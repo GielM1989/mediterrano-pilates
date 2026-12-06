@@ -14,7 +14,7 @@ KEY = re.compile(r'tote|tasche|bag|sac\b|borsa|bolsa', re.I)
 
 
 def lang_of(rel):
-    m = re.match(r'(en|de|nl|fr|it|pt)/', rel)
+    m = re.match(r'(en|de|nl|fr|it|pt|sv)/', rel)
     return m.group(1) if m else 'es'
 
 

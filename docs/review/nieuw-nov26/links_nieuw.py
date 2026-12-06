@@ -18,7 +18,7 @@ for lang, arts in A.items():
     base = f'{ROOT}/{lang + "/" if lang else ""}'
     for f in sorted(glob.glob(base + '**/index.html', recursive=True)):
         rel = f[len(ROOT):]
-        if not lang and re.match(r'/(en|de|nl|fr|it|pt)/', rel): continue
+        if not lang and re.match(r'/(en|de|nl|fr|it|pt|sv)/', rel): continue
         t = open(f, encoding='utf-8').read()
         m = re.search(r'(<!-- MP-FORM:links -->.*?)(</p>)(\s*</div></section><!-- /MP-FORM:links -->)', t, re.S)
         if not m: continue
