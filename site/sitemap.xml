@@ -2532,4 +2532,29 @@
     <xhtml:link rel="alternate" hreflang="sv" href="https://mediterranopilates.com/sv/blogg/vad-salja-i-pilatesstudio/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mediterranopilates.com/blog/que-vender-estudio-pilates/" />
   </url>
+  <!-- Artikelen reformer en yoga FR/IT (2026-12-09) -->
+  <url>
+    <loc>https://mediterranopilates.com/fr/blog/chaussettes-pilates-reformer/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mediterranopilates.com/fr/blog/chaussettes-pilates-reformer/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://mediterranopilates.com/it/blog/calze-pilates-reformer/" />
+  </url>
+  <url>
+    <loc>https://mediterranopilates.com/it/blog/calze-pilates-reformer/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mediterranopilates.com/fr/blog/chaussettes-pilates-reformer/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://mediterranopilates.com/it/blog/calze-pilates-reformer/" />
+  </url>
+  <url>
+    <loc>https://mediterranopilates.com/fr/blog/chaussettes-yoga-antiderapantes/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mediterranopilates.com/fr/blog/chaussettes-yoga-antiderapantes/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://mediterranopilates.com/it/blog/calze-yoga-antiscivolo/" />
+  </url>
+  <url>
+    <loc>https://mediterranopilates.com/it/blog/calze-yoga-antiscivolo/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mediterranopilates.com/fr/blog/chaussettes-yoga-antiderapantes/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://mediterranopilates.com/it/blog/calze-yoga-antiscivolo/" />
+  </url>
 </urlset>
