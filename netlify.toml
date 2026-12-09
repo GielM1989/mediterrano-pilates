@@ -10,6 +10,13 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
 
+# Eén versie van de site: www stuurt permanent door naar het domein zonder www.
+[[redirects]]
+  from = "https://www.mediterranopilates.com/*"
+  to = "https://mediterranopilates.com/:splat"
+  status = 301
+  force = true
+
 # Brandloom: persoonlijke link naar de ontwerpen van een studio, mediterranopilates.com/d/<token>.
 # Stuurt door naar haar klantpagina in Brandloom; de querystring gaat mee.
 [[redirects]]
