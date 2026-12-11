@@ -18,16 +18,16 @@
   force = true
 
 # Brandloom: persoonlijke link naar de ontwerpen van een studio, mediterranopilates.com/d/<token>.
-# Stuurt door naar haar klantpagina in Brandloom; de querystring gaat mee.
+# Sinds 11-12 zonder door te sturen: de studio blijft op mediterranopilates.com en Netlify haalt
+# haar klantpagina op bij Brandloom (status 200 = doorzetten; de querystring gaat mee).
+# Terug naar doorsturen kan altijd: status = 302.
 [[redirects]]
   from = "/d/*"
   to = "https://brandloom.cogenta.nl/p/o/:splat"
-  status = 302
+  status = 200
   force = true
 
-# Brandloom, proef 11-12: dezelfde klantpagina, maar zonder door te sturen. De studio blijft op
-# mediterranopilates.com; Netlify haalt de pagina op bij Brandloom (status 200 = doorzetten).
-# /dt/<token> is de proeflink; werkt dit goed, dan gaat /d/* hierboven ook op 200.
+# Proeflink van 11-12 (zelfde pagina als /d/<token>); mag weg als /d/ een tijd goed draait.
 [[redirects]]
   from = "/dt/*"
   to = "https://brandloom.cogenta.nl/p/o/:splat"
