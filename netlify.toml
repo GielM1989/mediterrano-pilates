@@ -25,6 +25,34 @@
   status = 302
   force = true
 
+# Brandloom, proef 11-12: dezelfde klantpagina, maar zonder door te sturen. De studio blijft op
+# mediterranopilates.com; Netlify haalt de pagina op bij Brandloom (status 200 = doorzetten).
+# /dt/<token> is de proeflink; werkt dit goed, dan gaat /d/* hierboven ook op 200.
+[[redirects]]
+  from = "/dt/*"
+  to = "https://brandloom.cogenta.nl/p/o/:splat"
+  status = 200
+  force = true
+
+# Wat die pagina zelf nodig heeft: scripts en stijl (/_next), vervolgpagina's (/p) en productfoto's.
+[[redirects]]
+  from = "/_next/*"
+  to = "https://brandloom.cogenta.nl/_next/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/p/*"
+  to = "https://brandloom.cogenta.nl/p/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/producten/*"
+  to = "https://brandloom.cogenta.nl/producten/:splat"
+  status = 200
+  force = true
+
 # Internationale bio-link: mediterranopilates.com/free-design
 # Stuurt naar het mockupformulier onderaan de homepage in de taal van de browser (standaard Spaans), met UTM-tracking.
 
