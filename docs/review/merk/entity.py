@@ -34,12 +34,5 @@ for p in sorted(glob.glob('site/**/*.html',recursive=True)):
     for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>',h,re.S):
         json.loads(m.group(1))
     if h!=o: open(p,'w',encoding='utf-8').write(h); changed.append(p)
-for L,p in ABOUT.items():
-    h=open(p,encoding='utf-8').read()
-    if DIS[L] in h.split('<script')[0] or ('<p class="sub">' in h and DIS[L] in h[h.find('<p class="sub">'):h.find('<p class="sub">')+1500]): continue
-    i=h.find('<p class="sub">'); assert i>0,p
-    j=h.find('</p>',i)
-    h=h[:j]+' '+DIS[L]+h[j:]
-    open(p,'w',encoding='utf-8').write(h)
-    if p not in changed: changed.append(p)
+# Zichtbare zin op over-ons bewust NIET geplaatst (besluit Giel 14-12): alleen onzichtbare JSON-LD.
 print(len(changed)); print("\n".join(changed))
