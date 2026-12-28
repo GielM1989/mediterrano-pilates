@@ -1450,32 +1450,139 @@ footer a{white-space:nowrap}
 .gA-tl li{padding-left:54px;min-height:38px}.gA-tl .n{position:absolute;left:0;top:0;margin:0}.gA-end{padding:16px 20px;align-items:flex-start}}
 .gm-b{color:var(--ochre);font-weight:800}</style>
 <style data-mp="sokwidget">
-/* Sokkenwidget van Brandloom (testpagina): het blok in het formulier en de schermvullende laag. */
-.sokblok{display:flex;align-items:center;gap:16px}
-.sokblok-beeld{flex:none;width:112px;height:112px;border-radius:14px;background:#fff;border:1px solid var(--line);object-fit:contain}
-.sokblok-beeld.is-leeg{object-fit:cover}
-.sokblok-tekst{flex:1;min-width:0}
-.sokblok .mw-q{margin:0 0 4px}
-.sokblok p{margin:0;font-size:.92rem;line-height:1.45;color:#5c5a50}
-.sokblok ul{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}
-.sokblok li{padding:4px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:.82rem;font-weight:600;color:var(--ink);overflow-wrap:anywhere}
-.sokblok-knop{display:block;width:100%;min-height:52px;margin-top:16px;border:0;border-radius:999px;background:var(--terra-2);color:#fff;font:700 1.02rem 'Inter',sans-serif;cursor:pointer}
-.sokblok-knop:hover{background:#9c4825}
-.sokblok-knop.is-klaar{border:2px solid var(--terra-2);background:#fff;color:var(--terra-2)}
-.sokblok-knop:focus-visible,.sokblok-uit:focus-visible,.soklaag-dicht:focus-visible{outline:3px solid var(--green);outline-offset:2px}
-.sokblok-uit{display:block;min-height:44px;margin:4px auto -10px;padding:0 14px;border:0;background:none;color:#6b6a60;font:500 .86rem 'Inter',sans-serif;text-decoration:underline;cursor:pointer}
-@media (max-width:420px){.sokblok{align-items:flex-start;gap:12px}.sokblok-beeld{width:88px;height:88px}}
-.soklaag{position:fixed;inset:0;width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:0;border:0;background:var(--cream);overflow:hidden}
+/* Het aanvraagformulier als één doorlopende laag (testpagina). Stap 1 staat op de pagina, stap 2 is de
+   sokkenwidget van Brandloom (iframe), stap 3 zijn de gegevens. Maten, kleuren en knoppen zijn die van de
+   widget (brandloom-app, sokwidget.css), zodat je de overgang niet ziet. */
+.lg-open{display:block;width:100%;margin-top:18px!important;padding:16px 24px}
+.lg-kies{margin:12px 0 0;color:#a5321f;font-size:.9rem;font-weight:600}
+.lg-deel,.lg-contactkop{margin-top:24px}
+.lg-rest .opt{font-weight:500;color:#6f6b60;font-size:.86em}
+.lg-meer{margin:0 0 16px}
+.lg-meer summary{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:700;color:var(--green);cursor:pointer;list-style:none}
+.lg-meer summary::-webkit-details-marker{display:none}
+.lg-meer summary::before{content:"+";flex:none;width:24px;height:24px;border-radius:50%;background:var(--cream);text-align:center;font-weight:700;line-height:23px;color:var(--terra-2)}
+.lg-meer[open] summary::before{content:"–"}
+.lg-fout{margin:0 0 12px;padding:11px 14px;border-radius:13px;background:#fff4dc;box-shadow:0 0 0 1px #ecc88f;font-size:.92rem;line-height:1.45;color:#4d4638}
+.lg-fout a{font-weight:700;color:#8f4a2f}
+
+.soklaag{--terra:#C86A4A;--terra-2:#a4573d;--line:#E4DAC6;--licht:#ebe5d8;--tekst:#5c5a50;position:fixed;inset:0;width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:0;border:0;background:var(--cream);color:var(--ink);overflow:hidden;font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.4;text-align:left}
 .soklaag::backdrop{background:var(--cream)}
-.soklaag iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0}
-.soklaag.is-gereed iframe{opacity:1}
+.soklaag iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.soklaag iframe.is-wacht{opacity:0}
 .soklaag-wacht{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-weight:600;color:var(--green)}
 .soklaag-wacht i{width:34px;height:34px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--terra);animation:soklaag 1s linear infinite}
 @keyframes soklaag{to{transform:rotate(360deg)}}
-.soklaag-dicht{position:absolute;top:18px;right:18px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer}
-.soklaag.is-gereed .soklaag-wacht,.soklaag.is-gereed .soklaag-dicht{display:none}
+.lg-x{display:grid;flex:none;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--cream);color:var(--ink);cursor:pointer}
+.soklaag-dicht{position:absolute;top:18px;right:32px;background:#fff}
+.soklaag :is(button,input,textarea,summary,a,.mw-dropzone):focus-visible{outline:3px solid var(--green);outline-offset:2px;box-shadow:none}
+.lg-kop h2:focus,.soklaag .success h3:focus{outline:none}
+
+.lg-datos{display:grid;grid-template-columns:minmax(0,1fr) 620px;height:100%;background:#fff}
+.lg-links{display:flex;flex-direction:column;gap:10px;min-width:0;min-height:0;padding:22px 24px 24px;background:var(--cream)}
+.lg-toneel{position:relative;flex:1;min-height:0}
+.lg-sok{position:absolute;inset:0 176px 14px -24px;width:calc(100% - 152px);height:calc(100% - 14px);object-fit:contain}
+.lg-andere{position:absolute;top:0;right:0;display:grid;gap:8px;width:176px;margin:0;padding:0;list-style:none}
+.lg-andere li{min-width:0;overflow-wrap:anywhere;display:flex;align-items:center;gap:10px;padding:6px;border-radius:14px;background:#fff;font-size:.85rem;font-weight:600;line-height:1.25}
+.lg-andere img{flex:none;width:52px;height:52px;border-radius:10px;object-fit:cover}
+/* Zonder sokken: de gekozen producten zelf groot in beeld. */
+.is-los .lg-andere{inset:0;width:auto;grid-template-columns:repeat(auto-fit,minmax(0,1fr));grid-auto-flow:column;gap:16px;align-content:center;justify-content:center}
+.is-los .lg-andere li{flex-direction:column;align-items:stretch;gap:0;max-width:380px;width:100%;margin:0 auto;padding:10px;border-radius:20px;font-size:1rem;text-align:center}
+.is-los .lg-andere img{width:100%;height:auto;aspect-ratio:3/4;max-height:56vh;margin-bottom:10px;border-radius:14px}
+.lg-woorden{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.lg-woorden li{padding:7px 13px;border-radius:99px;background:#fff;font-size:.9rem;font-weight:600;overflow-wrap:anywhere}
+@media (min-width:1024px){.lg-woorden .is-product{display:none}}
+.lg-cambiar{height:52px;border:2px solid var(--green);border-radius:14px;background:none;color:var(--green);font:700 18px 'Inter',sans-serif;cursor:pointer}
+.lg-rechts{min-width:0;padding:18px 32px 24px;overflow:hidden auto;overscroll-behavior:contain;background:#fff}
+.lg-kop{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.soklaag p{max-width:none}
+html body .soklaag .lg-kop h2{max-width:none;margin:0;font-family:'Inter',sans-serif;font-size:28px!important;font-weight:800;line-height:1.2;letter-spacing:-.03em;color:var(--green)}
+.soklaag .lg-kop h2 .fx{font-size:1em;color:var(--terra)}
+.lg-stappen{display:flex;gap:5px;margin-left:auto}
+.lg-stappen i{width:7px;height:7px;border-radius:99px;background:var(--line)}
+.lg-stappen .is-nu{width:20px;background:var(--terra)}
+
+/* De velden in de laag */
+.soklaag .lg-rest{padding-top:12px}
+.soklaag .mw-q{margin:0 0 10px;font-size:16px;font-weight:700;line-height:1.3;letter-spacing:0}
+.soklaag .mw-q .fx{font:inherit;color:inherit;letter-spacing:0}
+.soklaag .lg-deel{margin:0 0 22px}
+.soklaag .lg-contactkop{margin-top:0}
+.soklaag .field{margin-bottom:14px}
+.soklaag .field.two{gap:14px}
+.soklaag .field label{margin-bottom:5px;font-size:14px;font-weight:600}
+.soklaag .lg-uitleg{margin:6px 0 0;font-size:13px;line-height:1.4;color:var(--tekst)}
+.soklaag :is(input[type=text],input[type=email],input[type=tel],.mw-wishes){min-height:50px;padding:0 16px;border:1.5px solid #dcd3c0;border-radius:14px;background:#fff;box-shadow:none;font-size:16px}
+.soklaag textarea.mw-wishes.mw-wishes{min-height:96px;padding:13px 16px}
+.lg-meer .lg-uitleg{display:none}
+.soklaag ::placeholder{color:#8f897b;font-family:inherit;font-style:normal;opacity:1}
+.soklaag .mw-color-grid{gap:4px}
+.soklaag .mw-swatch{width:62px;min-height:62px;padding:4px 0}
+.soklaag .mw-chip-grid{gap:8px;margin:0}
+.soklaag .mw-chip{min-height:44px;padding:0 15px;border:1.5px solid var(--licht);background:#fff;color:var(--ink);font-size:14px}
+.soklaag .mw-chip.is-selected{border-color:var(--terra);background:#fcf1ea;box-shadow:none}
+.soklaag .mw-chip-tag{background:#8a5a14}
+.soklaag .mw-dropzone{margin:0 0 12px;padding:14px;border:1.5px dashed #cfc5b0;border-radius:16px;background:#fff}
+.soklaag .mw-dropzone-empty{gap:4px;font-size:15px}
+.soklaag .mw-dropzone-file-actions button{min-height:44px;padding:0 14px}
+.soklaag .mw-upload-error{margin:0 0 12px}
+.soklaag .lg-meer{margin-bottom:8px}
+.soklaag .mw-consent{margin-bottom:12px}
+.soklaag .mw-checkbox-line{align-items:center;min-height:44px;margin:0;font-size:15px}
+.soklaag .mw-checkbox-line input{width:22px;height:22px;margin:0}
+.soklaag .mw-actions{margin:0}
+.soklaag .mw-actions .btn{flex:none;width:100%;height:52px;margin:0;padding:0 20px;background:var(--terra);box-shadow:none;font-size:18px}
+.soklaag .mw-actions .btn:hover:not(:disabled){background:var(--terra-2);box-shadow:none;transform:none}
+.soklaag .form-note{margin:10px 0 0;font-size:13px}
+.lg-vervolg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 0;padding:16px 0 0;border-top:1px solid var(--line);list-style:none;counter-reset:stap}
+.lg-vervolg li{counter-increment:stap;font-size:12.5px;line-height:1.4;color:var(--tekst)}
+.lg-vervolg li::before{content:counter(stap);display:grid;place-items:center;width:24px;height:24px;margin-bottom:6px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;font-weight:700}
+.lg-vervolg li:nth-child(2)::before{background:var(--terra)}
+.lg-vervolg b{display:block;font-size:14px;color:var(--green)}
+.soklaag .mw-disclaimer{margin:16px 0 0;font-size:12px}
+
+/* Verstuurd */
+.soklaag .success{padding:12px 0 0;border-radius:0;background:none;box-shadow:none}
+.soklaag .success h3{margin:0 0 10px;font-size:28px;font-weight:800;line-height:1.2;letter-spacing:-.03em}
+.soklaag .success p{font-size:17px;line-height:1.5}
+.is-verstuurd .lg-kop h2,.is-verstuurd .lg-stappen,.is-verstuurd .lg-cambiar,.is-verstuurd .lg-rest{display:none}
+.is-verstuurd .lg-kop{justify-content:flex-end}
+.lg-terug{display:block;width:100%;height:52px;margin-top:24px;border:2px solid var(--line);border-radius:99px;background:#fff;color:var(--ink);font:700 17px 'Inter',sans-serif;cursor:pointer}
+
+@media (min-width:1024px) and (max-width:1240px){
+  .lg-datos{grid-template-columns:minmax(0,1fr) 560px}
+  .lg-sok{right:116px;width:calc(100% - 92px)}
+  .lg-andere{width:132px}
+}
+@media (max-width:1023px){
+  .lg-datos{position:relative;display:block;overflow:hidden auto;overscroll-behavior:contain}
+  .lg-links{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px 14px;padding:12px 72px 12px 16px}
+  .lg-toneel{position:static;grid-row:1/3}
+  .lg-sok{position:static;display:block;width:104px;height:112px}
+  .lg-woorden{display:block;align-self:end;font-size:14px;line-height:1.45}
+  .lg-woorden li{display:inline-block;padding:0;background:none;font-size:inherit;font-weight:500}
+  .lg-woorden li:not(:last-child)::after{content:"\00a0·\00a0";color:var(--terra)}
+  .lg-cambiar{justify-self:start;align-self:start;height:44px;padding:0;border:0;color:var(--terra-2);font-size:15px;text-decoration:underline}
+  .lg-andere,.is-los .lg-andere{position:static;display:none}
+  .is-los .lg-andere{display:flex;gap:8px;width:auto}
+  .is-los .lg-andere li{width:auto;margin:0;padding:4px;border-radius:12px;font-size:0}
+  .is-los .lg-andere img{width:56px;height:64px;margin:0;border-radius:9px}
+  .lg-rechts{overflow:visible;max-width:652px;margin:0 auto;padding:12px 16px max(20px,env(safe-area-inset-bottom))}
+  html body .soklaag .lg-kop h2{font-size:24px!important}
+  #lgDicht{position:absolute;top:12px;right:16px;background:#fff}
+  .soklaag-dicht{top:12px;right:16px}
+  .soklaag .success h3{font-size:24px}
+  .is-verstuurd .lg-kop{display:none}
+}
+@media (max-width:560px){
+  .lg-vervolg{grid-template-columns:1fr;gap:10px}
+  .lg-vervolg li{display:grid;grid-template-columns:24px 1fr;gap:0 10px;font-size:13.5px}
+  .lg-vervolg li::before{grid-row:1/3;margin:0}
+  .lg-vervolg li span{grid-column:2}
+}
+@media (prefers-reduced-motion:reduce){.soklaag-wacht i{animation:none}}
 html.sok-open{overflow:hidden}
 </style>
+<noscript><style>#logoFile[hidden]{display:block!important}.mw-dropzone-empty{display:none!important}</style></noscript>
 <style data-mp-lang7>/* 7 talen in de taalknop: compacter op smalle schermen, zodat de WhatsApp-knop in beeld blijft */@media (max-width:420px){html body .lang-switch{gap:0;padding:2px}html body .lang-switch a{padding:5px 4px;letter-spacing:0}}@media (max-width:359px){html body .lang-switch a{padding:5px 2px;font-size:.68rem}}</style>
 <style data-mp-navfit>/* menubalk desktop: knop "gratis mockup" en taalknop altijd volledig zichtbaar; menulinks wijken als de ruimte krap is */@media (min-width:940px){html body .nav-links{flex:1 1 0;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}html body .nav-links a{flex:none}html body .nav-inner>.lang-switch,html body .nav-inner>.nav-cta,html body .nav-inner>.brand-lockup{flex:none}}@media (min-width:940px) and (max-width:1599px){html body .lang-switch a{padding:5px 6px;letter-spacing:.02em}}@media (min-width:940px) and (max-width:1439px){html body .brand-tag{display:none}}</style>
 <style data-mp-lang8>/* 8 talen in de taalknop: nog compacter op smalle schermen, zodat de WhatsApp-knop in beeld blijft */@media (max-width:480px){html body .lang-switch{gap:0;padding:2px}html body .lang-switch a{padding:5px 3px;letter-spacing:0}}@media (max-width:374px){html body .lang-switch a{padding:5px 2px;font-size:.66rem}}@media (max-width:339px){html body .lang-switch a{padding:4px 1px;font-size:.62rem}}</style>
@@ -2038,155 +2145,175 @@ html.sok-open{overflow:hidden}
           <input type="hidden" name="sokconfig" id="sokconfig">
           <p class="hidden-field" style="display:none"><label>No rellenar: <input name="bot-field"></label></p>
 
-          <h3 class="mw-q" style="margin:0 0 6px">¿Qué productos quieres <span class="fx">personalizar</span>?</h3>
-          <p class="mw-hint" style="margin:0 0 12px">Puedes elegir más de uno.</p>
+          <!-- Stap 1 staat op de pagina. De rest (#lgRest) verhuist met JavaScript naar de laag onderaan dit
+               formulier; zonder JavaScript staat alles gewoon onder elkaar. -->
+          <h3 class="mw-q" style="margin:0 0 6px" data-nl="Welke producten wil je &lt;span class=&quot;fx&quot;&gt;personaliseren&lt;/span&gt;?">¿Qué productos quieres <span class="fx">personalizar</span>?</h3>
+          <p class="mw-hint" style="margin:0 0 12px" data-nl="Je mag er meer dan één kiezen.">Puedes elegir más de uno.</p>
           <div class="mw-product-grid" id="mwProductGrid">
-              <button type="button" class="mw-card" data-product="Calcetines antideslizantes">
+              <button type="button" class="mw-card" aria-pressed="false" data-product="Calcetines antideslizantes">
                 <picture><source srcset="/images/product-sokken.webp" type="image/webp"><img src="/images/product-sokken.jpg" width="900" height="1200" alt="Calcetines antideslizantes" loading="lazy"></picture>
                 <span class="mw-card-check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                <span class="mw-card-label">Calcetines antideslizantes</span>
+                <span class="mw-card-label" data-nl="Antislipsokken">Calcetines antideslizantes</span>
               </button>
-              <button type="button" class="mw-card" data-product="Tumbler premium">
+              <button type="button" class="mw-card" aria-pressed="false" data-product="Tumbler premium">
                 <picture><source srcset="/images/product-tumbler.webp" type="image/webp"><img src="/images/product-tumbler.jpg" width="900" height="1200" alt="Vaso térmico premium" loading="lazy"></picture>
                 <span class="mw-card-check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                <span class="mw-card-label">Vaso térmico premium</span>
+                <span class="mw-card-label" data-nl="Premium thermosbeker">Vaso térmico premium</span>
               </button>
-              <button type="button" class="mw-card" data-product="Tote bag">
+              <button type="button" class="mw-card" aria-pressed="false" data-product="Tote bag">
                 <picture><source srcset="/images/product-tote.webp" type="image/webp"><img src="/images/product-tote.jpg" width="900" height="1200" alt="Tote bag" loading="lazy"></picture>
                 <span class="mw-card-check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                <span class="mw-card-label">Tote bag</span>
+                <span class="mw-card-label" data-nl="Tote bag">Tote bag</span>
               </button>
-              <button type="button" class="mw-card" data-product="Toalla reformer Calma">
+              <button type="button" class="mw-card" aria-pressed="false" data-product="Toalla reformer Calma">
                 <picture><source srcset="/images/product-towel.webp" type="image/webp"><img src="/images/product-towel.jpg" width="900" height="1200" alt="Toalla para reformer" style="object-position:50% 40%" loading="lazy"></picture>
                 <span class="mw-card-check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                <span class="mw-card-label">Toalla para reformer</span>
+                <span class="mw-card-label" data-nl="Handdoek voor reformer">Toalla para reformer</span>
               </button>
             </div>
+          <p class="lg-kies" id="lgKies" role="alert" hidden data-nl="Kies minstens één product.">Elige al menos un producto.</p>
+          <button type="button" class="btn lg-open" id="lgOpen" hidden>Diseñar mi calcetín</button>
 
-          <div id="mwSockOpts" class="mw-sock-panel" hidden>
-              <!-- Sokkenwidget van Brandloom. Zonder script of zonder widget blijft het kleurenblok eronder staan. -->
-              <div id="sokBlok" hidden>
-                <div class="sokblok">
-                  <img class="sokblok-beeld is-leeg" id="sokBeeld" src="/images/product-sokken.jpg" width="112" height="112" alt="">
-                  <div class="sokblok-tekst">
-                    <h3 class="mw-q" id="sokKop">Diseña tu <span class="fx">calcetín</span></h3>
-                    <p id="sokUitleg"></p>
-                    <ul id="sokKeuzes" hidden></ul>
-                  </div>
-                </div>
-                <button type="button" class="sokblok-knop" id="sokKnop">Diseñar mi calcetín</button>
-                <button type="button" class="sokblok-uit" id="sokUit">Mejor sin calcetines</button>
-              </div>
-              <div id="mwSockOud">
-              <h3 class="mw-q" style="margin:0 0 14px">El color de tus calcetines</h3>
+          <div class="lg-rest" id="lgRest">
+            <div id="mwSockOpts" class="lg-deel" hidden>
+              <h3 class="mw-q" data-nl="De kleur van je sokken">El color de tus calcetines</h3>
               <div class="mw-color-grid" id="mwSockColors">
-                <button type="button" class="mw-swatch" data-color="Negro"><span class="mw-swatch-dot" style="--sw:#26241F"></span><span class="mw-swatch-label">Negro</span></button>
-                <button type="button" class="mw-swatch" data-color="Blanco"><span class="mw-swatch-dot" style="--sw:#FFFFFF"></span><span class="mw-swatch-label">Blanco</span></button>
-                <button type="button" class="mw-swatch" data-color="Crema"><span class="mw-swatch-dot" style="--sw:#EFE4CC"></span><span class="mw-swatch-label">Crema</span></button>
-                <button type="button" class="mw-swatch" data-color="Beige"><span class="mw-swatch-dot" style="--sw:#D8C9B0"></span><span class="mw-swatch-label">Beige</span></button>
-                <button type="button" class="mw-swatch" data-color="Gris"><span class="mw-swatch-dot" style="--sw:#9B9893"></span><span class="mw-swatch-label">Gris</span></button>
-                <button type="button" class="mw-swatch" data-color="Rosa"><span class="mw-swatch-dot" style="--sw:#D8B4B0"></span><span class="mw-swatch-label">Rosa</span></button>
-                <button type="button" class="mw-swatch" data-color="Terracota"><span class="mw-swatch-dot" style="--sw:#C86A4A"></span><span class="mw-swatch-label">Terracota</span></button>
-                <button type="button" class="mw-swatch" data-color="Burdeos"><span class="mw-swatch-dot" style="--sw:#7A3B47"></span><span class="mw-swatch-label">Burdeos</span></button>
-                <button type="button" class="mw-swatch" data-color="Lavanda"><span class="mw-swatch-dot" style="--sw:#B3A4C6"></span><span class="mw-swatch-label">Lavanda</span></button>
-                <button type="button" class="mw-swatch" data-color="Verde salvia"><span class="mw-swatch-dot" style="--sw:#9CAF88"></span><span class="mw-swatch-label">Verde salvia</span></button>
-                <button type="button" class="mw-swatch" data-color="Verde oscuro"><span class="mw-swatch-dot" style="--sw:#2E4034"></span><span class="mw-swatch-label">Verde oscuro</span></button>
-                <button type="button" class="mw-swatch" data-color="Azul marino"><span class="mw-swatch-dot" style="--sw:#2C3E5C"></span><span class="mw-swatch-label">Azul marino</span></button>
-                <button type="button" class="mw-swatch" data-color="Chocolate"><span class="mw-swatch-dot" style="--sw:#6B4F3A"></span><span class="mw-swatch-label">Chocolate</span></button>
-                <button type="button" class="mw-swatch mw-swatch-custom" data-color="__custom__"><span class="mw-swatch-dot"></span><span class="mw-swatch-label">Otro</span></button>
+                <button type="button" class="mw-swatch" data-color="Negro"><span class="mw-swatch-dot" style="--sw:#26241F"></span><span class="mw-swatch-label" data-nl="Zwart">Negro</span></button>
+                <button type="button" class="mw-swatch" data-color="Blanco"><span class="mw-swatch-dot" style="--sw:#FFFFFF"></span><span class="mw-swatch-label" data-nl="Wit">Blanco</span></button>
+                <button type="button" class="mw-swatch" data-color="Crema"><span class="mw-swatch-dot" style="--sw:#EFE4CC"></span><span class="mw-swatch-label" data-nl="Crème">Crema</span></button>
+                <button type="button" class="mw-swatch" data-color="Beige"><span class="mw-swatch-dot" style="--sw:#D8C9B0"></span><span class="mw-swatch-label" data-nl="Beige">Beige</span></button>
+                <button type="button" class="mw-swatch" data-color="Gris"><span class="mw-swatch-dot" style="--sw:#9B9893"></span><span class="mw-swatch-label" data-nl="Grijs">Gris</span></button>
+                <button type="button" class="mw-swatch" data-color="Rosa"><span class="mw-swatch-dot" style="--sw:#D8B4B0"></span><span class="mw-swatch-label" data-nl="Roze">Rosa</span></button>
+                <button type="button" class="mw-swatch" data-color="Terracota"><span class="mw-swatch-dot" style="--sw:#C86A4A"></span><span class="mw-swatch-label" data-nl="Terracotta">Terracota</span></button>
+                <button type="button" class="mw-swatch" data-color="Burdeos"><span class="mw-swatch-dot" style="--sw:#7A3B47"></span><span class="mw-swatch-label" data-nl="Bordeaux">Burdeos</span></button>
+                <button type="button" class="mw-swatch" data-color="Lavanda"><span class="mw-swatch-dot" style="--sw:#B3A4C6"></span><span class="mw-swatch-label" data-nl="Lavendel">Lavanda</span></button>
+                <button type="button" class="mw-swatch" data-color="Verde salvia"><span class="mw-swatch-dot" style="--sw:#9CAF88"></span><span class="mw-swatch-label" data-nl="Salie&shy;groen">Verde salvia</span></button>
+                <button type="button" class="mw-swatch" data-color="Verde oscuro"><span class="mw-swatch-dot" style="--sw:#2E4034"></span><span class="mw-swatch-label" data-nl="Donker&shy;groen">Verde oscuro</span></button>
+                <button type="button" class="mw-swatch" data-color="Azul marino"><span class="mw-swatch-dot" style="--sw:#2C3E5C"></span><span class="mw-swatch-label" data-nl="Marine&shy;blauw">Azul marino</span></button>
+                <button type="button" class="mw-swatch" data-color="Chocolate"><span class="mw-swatch-dot" style="--sw:#6B4F3A"></span><span class="mw-swatch-label" data-nl="Chocolade">Chocolate</span></button>
+                <button type="button" class="mw-swatch mw-swatch-custom" data-color="__custom__"><span class="mw-swatch-dot"></span><span class="mw-swatch-label" data-nl="Anders">Otro</span></button>
               </div>
               <div class="mw-field-custom-color" id="mwCustomColor" hidden>
-                <label for="customColorInput">¿Qué color tienes en mente?</label>
-                <input type="text" id="customColorInput" name="color_otro" placeholder="Ej. terracota suave, lavanda…">
-              </div>
+                <label for="customColorInput" data-nl="Welke kleur heb je in gedachten?">¿Qué color tienes en mente?</label>
+                <input type="text" id="customColorInput" name="color_otro" placeholder="Ej. terracota suave, lavanda…" data-nl-placeholder="Bijv. zacht terracotta, lavendel…">
               </div>
               <input type="hidden" name="color_calcetin" id="sockColor">
-
               <input type="hidden" name="tecnica_logo" id="sockTech" value="Tejido">
             </div>
-          <div id="mwTowelOpts" class="mw-sock-panel" hidden>
-              <h3 class="mw-q" style="margin:0 0 14px">El color de tu toalla</h3>
+            <div id="mwTowelOpts" class="lg-deel" hidden>
+              <h3 class="mw-q" data-nl="De kleur van je handdoek">El color de tu toalla</h3>
               <div class="mw-color-grid" id="mwTowelColors">
-                <button type="button" class="mw-swatch" data-color="Lavanda"><span class="mw-swatch-dot" style="--sw:#CDBCCB"></span><span class="mw-swatch-label">Lavanda</span></button>
-                <button type="button" class="mw-swatch" data-color="Menta"><span class="mw-swatch-dot" style="--sw:#C3D2C8"></span><span class="mw-swatch-label">Menta</span></button>
-                <button type="button" class="mw-swatch" data-color="Carbón"><span class="mw-swatch-dot" style="--sw:#232323"></span><span class="mw-swatch-label">Carbón</span></button>
-                <button type="button" class="mw-swatch" data-color="Cielo"><span class="mw-swatch-dot" style="--sw:#A3BFD6"></span><span class="mw-swatch-label">Cielo</span></button>
-                <button type="button" class="mw-swatch" data-color="Niebla"><span class="mw-swatch-dot" style="--sw:#BEBDB9"></span><span class="mw-swatch-label">Niebla</span></button>
-                <button type="button" class="mw-swatch" data-color="Almendro"><span class="mw-swatch-dot" style="--sw:#EFBDB8"></span><span class="mw-swatch-label">Almendro</span></button>
-                <button type="button" class="mw-swatch" data-color="Albahaca"><span class="mw-swatch-dot" style="--sw:#79AE7D"></span><span class="mw-swatch-label">Albahaca</span></button>
-                <button type="button" class="mw-swatch" data-color="Arena"><span class="mw-swatch-dot" style="--sw:#B9A585"></span><span class="mw-swatch-label">Arena</span></button>
+                <button type="button" class="mw-swatch" data-color="Lavanda"><span class="mw-swatch-dot" style="--sw:#CDBCCB"></span><span class="mw-swatch-label" data-nl="Lavendel">Lavanda</span></button>
+                <button type="button" class="mw-swatch" data-color="Menta"><span class="mw-swatch-dot" style="--sw:#C3D2C8"></span><span class="mw-swatch-label" data-nl="Munt">Menta</span></button>
+                <button type="button" class="mw-swatch" data-color="Carbón"><span class="mw-swatch-dot" style="--sw:#232323"></span><span class="mw-swatch-label" data-nl="Antraciet">Carbón</span></button>
+                <button type="button" class="mw-swatch" data-color="Cielo"><span class="mw-swatch-dot" style="--sw:#A3BFD6"></span><span class="mw-swatch-label" data-nl="Lichtblauw">Cielo</span></button>
+                <button type="button" class="mw-swatch" data-color="Niebla"><span class="mw-swatch-dot" style="--sw:#BEBDB9"></span><span class="mw-swatch-label" data-nl="Lichtgrijs">Niebla</span></button>
+                <button type="button" class="mw-swatch" data-color="Almendro"><span class="mw-swatch-dot" style="--sw:#EFBDB8"></span><span class="mw-swatch-label" data-nl="Zachtroze">Almendro</span></button>
+                <button type="button" class="mw-swatch" data-color="Albahaca"><span class="mw-swatch-dot" style="--sw:#79AE7D"></span><span class="mw-swatch-label" data-nl="Basilicum">Albahaca</span></button>
+                <button type="button" class="mw-swatch" data-color="Arena"><span class="mw-swatch-dot" style="--sw:#B9A585"></span><span class="mw-swatch-label" data-nl="Zand">Arena</span></button>
               </div>
               <input type="hidden" name="color_toalla" id="towelColor">
             </div>
-
-
-          <h3 class="mw-q" style="margin-top:24px">¿Cuántas unidades aproximadamente?</h3>
-            <p class="mw-hint" style="margin:-8px 0 12px">Solo orientativo, no es un compromiso.</p>
-            <div class="mw-chip-grid" id="mwQtyChips">
+            <div id="lgAantal" class="lg-deel">
+              <h3 class="mw-q" data-nl="Hoeveel stuks ongeveer?">¿Cuántas unidades aproximadamente?</h3>
+              <div class="mw-chip-grid" id="mwQtyChips">
               <button type="button" class="mw-chip" data-qty="50">50</button>
-              <button type="button" class="mw-chip mw-chip-bestseller" data-qty="100">100 <span class="mw-chip-tag">Más elegido</span></button>
+              <button type="button" class="mw-chip mw-chip-bestseller" data-qty="100">100 <span class="mw-chip-tag" data-nl="Meest gekozen">Más elegido</span></button>
               <button type="button" class="mw-chip" data-qty="200">200</button>
-              <button type="button" class="mw-chip" data-qty="Más de 200">Más de 200</button>
-              <button type="button" class="mw-chip mw-chip-ghost" data-qty="Aún no lo sé">Aún no lo sé</button>
+              <button type="button" class="mw-chip" data-qty="Más de 200" data-nl="Meer dan 200">Más de 200</button>
+              <button type="button" class="mw-chip mw-chip-ghost" data-qty="Aún no lo sé" data-nl="Weet ik nog niet">Aún no lo sé</button>
             </div>
-            <input type="hidden" name="cantidad" id="qtyWanted">
-
-          <h3 class="mw-q mw-q-sub" style="margin-top:28px">Tu logo: súbelo o déjanos tu Instagram <span style="font-size:.72em;color:#9a9484;font-weight:400;font-family:'Inter',sans-serif">(opcional)</span></h3>
-            <p class="mw-hint" style="margin:-8px 0 14px">Lo ideal: PNG o SVG con fondo transparente.</p>
-            <div class="mw-dropzone" id="mwDropzone" tabindex="0" role="button" aria-label="Subir logo">
+              <input type="hidden" name="cantidad" id="qtyWanted">
+            </div>
+            <div id="lgLogo" class="lg-deel">
+              <h3 class="mw-q" data-nl="Je logo &lt;span class=&quot;opt&quot;&gt;(optioneel)&lt;/span&gt;">Tu logo <span class="opt">(opcional)</span></h3>
+              <div class="mw-dropzone" id="mwDropzone" tabindex="0" role="button" aria-label="Subir logo" data-nl-label="Logo uploaden">
               <input type="file" id="logoFile" name="logo" accept=".png,.jpg,.jpeg,.svg" hidden>
               <div class="mw-dropzone-empty" id="mwDropzoneEmpty">
                 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-                <span>Arrastra tu logo aquí o <span class="mw-dropzone-link">haz clic para subirlo</span></span>
-                <span class="mw-dropzone-sub">PNG, JPG o SVG · máx. 7&nbsp;MB</span>
+                <span data-nl="Sleep je logo hierheen of &lt;span class=&quot;mw-dropzone-link&quot;&gt;klik om te uploaden&lt;/span&gt;">Arrastra tu logo aquí o <span class="mw-dropzone-link">haz clic para subirlo</span></span>
+                <span class="mw-dropzone-sub" data-nl="PNG, JPG of SVG · max. 7&nbsp;MB">PNG, JPG o SVG · máx. 7&nbsp;MB</span>
               </div>
               <div class="mw-dropzone-file" id="mwDropzoneFile" hidden>
                 <img id="mwLogoPreview" alt="" hidden>
                 <span id="mwLogoName"></span>
                 <div class="mw-dropzone-file-actions">
-                  <button type="button" class="mw-file-replace" id="mwFileReplace">Cambiar</button>
-                  <button type="button" class="mw-file-remove" id="mwFileRemove">Quitar</button>
+                  <button type="button" class="mw-file-replace" id="mwFileReplace" data-nl="Wijzigen">Cambiar</button>
+                  <button type="button" class="mw-file-remove" id="mwFileRemove" data-nl="Verwijderen">Quitar</button>
                 </div>
               </div>
             </div>
             <p class="mw-upload-error" id="mwUploadError" hidden></p>
-
-          <p class="mw-insta-note"><b>¿No tienes el logo a mano?</b> No pasa nada: déjanos el Instagram de tu estudio y <b>lo cogemos directamente de tu perfil</b>.</p>
-          <div class="field" style="margin-bottom:0">
-            <label for="instagram">Instagram de tu estudio <span class="opt">(opcional)</span></label>
-                <input type="text" id="instagram" name="instagram" placeholder="@tuestudio">
-          </div>
-
-          <h3 class="mw-q" style="margin-top:24px">Cuéntanos qué tienes <span class="fx">en mente</span> <span style="font-size:.72em;color:#9a9484;font-weight:400;font-family:'Inter',sans-serif">(opcional)</span></h3>
-          <textarea id="bericht" name="bericht" class="mw-wishes" rows="2" placeholder="Ej.: algo en tonos terracota, minimalista, con el logo en el lateral…"></textarea>
-
-          <h3 class="mw-q" style="margin-top:24px">¿Dónde te enviamos <span class="fx">tu diseño</span>?</h3>
-          <div class="field two">
-            <div><label for="nombre">Tu nombre</label>
-              <input type="text" id="nombre" name="nombre" required autocomplete="name" placeholder="María García"></div>
-            <div><label for="estudio">Nombre de tu estudio</label>
-              <input type="text" id="estudio" name="estudio" required autocomplete="organization" placeholder="Estudio Reforma"></div>
-          </div>
-          <div class="field two">
-            <div><label for="email">Tu email</label>
-              <input type="email" id="email" name="email" required autocomplete="email" placeholder="maria@tuestudio.com"></div>
-            <div><label for="telefono">Teléfono / WhatsApp <span class="opt">(opcional)</span></label>
-                <input type="tel" id="telefono" name="telefono" placeholder="+34 600 000 000" autocomplete="tel"></div>
-          </div>
-          <div class="field">
-            <label for="paisCiudad">País y ciudad <span class="opt">(opcional)</span></label>
-            <input type="text" id="paisCiudad" name="pais_ciudad" placeholder="España · Valencia">
-          </div>
-
-          <p class="mw-disclaimer">El boceto es una primera visualización. Los colores y detalles finales pueden variar ligeramente según el material y la producción.</p>
-          <div class="mw-consent">
-              <label class="mw-checkbox-line"><input type="checkbox" id="privacyConsent" required><span>He leído la <a href="/legal.html#privacidad" target="_blank" rel="noopener">política de privacidad</a>.</span></label>
+              <div class="field" id="lgInsta">
+                <label for="instagram" data-nl="Instagram van je studio &lt;span class=&quot;opt&quot;&gt;(optioneel)&lt;/span&gt;">Instagram de tu estudio <span class="opt">(opcional)</span></label>
+                <input type="text" id="instagram" name="instagram" placeholder="@tuestudio" data-nl-placeholder="@jouwstudio">
+                <p class="lg-uitleg" data-nl="Heb je je logo niet bij de hand? Dan halen we het van je profiel.">¿No tienes el logo a mano? Lo cogemos de tu perfil.</p>
+              </div>
             </div>
 
-          <div class="mw-actions" style="margin-top:14px">
-            <button class="btn" type="submit" id="mwSubmitBtn">Quiero mi boceto gratis</button>
+            <h3 class="mw-q lg-contactkop" id="lgContactkop" data-nl="Waar sturen we &lt;span class=&quot;fx&quot;&gt;je ontwerp&lt;/span&gt; heen?">¿Dónde te enviamos <span class="fx">tu diseño</span>?</h3>
+            <div class="field two">
+              <div><label for="nombre" data-nl="Je naam">Tu nombre</label>
+                <input type="text" id="nombre" name="nombre" required autocomplete="name" placeholder="María García"></div>
+              <div><label for="estudio" data-nl="Naam van je studio">Nombre de tu estudio</label>
+                <input type="text" id="estudio" name="estudio" required autocomplete="organization" placeholder="Estudio Reforma"></div>
+            </div>
+            <div class="field two">
+              <div><label for="email" data-nl="Je e-mail">Tu email</label>
+                <input type="email" id="email" name="email" required autocomplete="email" placeholder="maria@tuestudio.com"></div>
+              <div><label for="telefono" data-nl="Telefoon of WhatsApp &lt;span class=&quot;opt&quot;&gt;(optioneel)&lt;/span&gt;">Teléfono o WhatsApp <span class="opt">(opcional)</span></label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+34 600 000 000" autocomplete="tel"></div>
+            </div>
+            <div class="field">
+              <label for="paisCiudad" data-nl="Land en stad &lt;span class=&quot;opt&quot;&gt;(optioneel)&lt;/span&gt;">País y ciudad <span class="opt">(opcional)</span></label>
+              <input type="text" id="paisCiudad" name="pais_ciudad" placeholder="España · Valencia">
+            </div>
+            <details class="lg-meer" id="lgMeer">
+              <summary data-nl="Nog iets? &lt;span class=&quot;opt&quot;&gt;(optioneel)&lt;/span&gt;">¿Algo más? <span class="opt">(opcional)</span></summary>
+              <div class="field">
+                <label for="bericht" data-nl="Wat heb je in gedachten?">Cuéntanos qué tienes en mente</label>
+                <textarea id="bericht" name="bericht" class="mw-wishes" rows="3" placeholder="Ej.: algo en tonos terracota, minimalista, con el logo en el lateral…" data-nl-placeholder="Bijv. iets in terracotta, minimalistisch, met het logo opzij…"></textarea>
+              </div>
+            </details>
+
+            <div class="mw-consent">
+              <label class="mw-checkbox-line"><input type="checkbox" id="privacyConsent" required><span data-nl="Ik heb het &lt;a href=&quot;/legal.html#privacidad&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;privacybeleid&lt;/a&gt; gelezen.">He leído la <a href="/legal.html#privacidad" target="_blank" rel="noopener">política de privacidad</a>.</span></label>
+            </div>
+            <p class="lg-fout" id="lgFout" role="alert" hidden></p>
+            <div class="mw-actions">
+              <button class="btn" type="submit" id="mwSubmitBtn" data-nl="Ik wil mijn gratis ontwerp">Quiero mi boceto gratis</button>
+            </div>
+            <p class="form-note" data-nl="Geen spam, geen verkooptelefoontjes, gewoon een eerlijk antwoord.">Sin spam, sin llamadas comerciales, solo una respuesta sincera.</p>
+            <ol class="lg-vervolg" id="lgVervolg" hidden>
+              <li><b data-nl="Offerte">Presupuesto</b><span data-nl="Je krijgt je ontwerp en de prijs.">Recibes tu diseño y el precio.</span></li>
+              <li><b data-nl="Echte foto">Foto real</b><span data-nl="3 tot 4 werkdagen na je akkoord zie je een echte sok.">3 o 4 días laborables tras tu visto bueno ves un calcetín real.</span></li>
+              <li><b data-nl="Aanpassen">Cambios</b><span data-nl="Alles kan dan nog anders.">Todavía se puede cambiar todo.</span></li>
+              <li><b data-nl="Productie">Producción</b><span data-nl="Pas als jij de foto goedkeurt.">Solo cuando apruebas la foto.</span></li>
+            </ol>
+            <p class="mw-disclaimer" data-nl="Het ontwerp is een eerste beeld. Kleuren en details kunnen iets afwijken door materiaal en productie.">El boceto es una primera visualización. Los colores y detalles finales pueden variar ligeramente según el material y la producción.</p>
           </div>
-          <p class="form-note">Sin spam, sin llamadas comerciales, solo una respuesta sincera.</p>
+
+          <dialog class="soklaag" id="sokLaag" aria-label="Tu solicitud" data-nl-label="Je aanvraag">
+            <div class="soklaag-wacht" id="sokWacht" role="status"><i aria-hidden="true"></i><span data-nl="Je sok wordt klaargezet">Preparando tu calcetín</span></div>
+            <button type="button" class="lg-x soklaag-dicht" id="sokDicht" aria-label="Cerrar" data-nl-label="Sluiten"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+            <div class="lg-datos" id="lgDatos" hidden>
+              <div class="lg-links">
+                <div class="lg-toneel" id="lgToneel">
+                  <img class="lg-sok" id="lgSok" alt="" hidden>
+                  <ul class="lg-andere" id="lgAndere"></ul>
+                </div>
+                <ul class="lg-woorden" id="lgWoorden"></ul>
+                <button type="button" class="lg-cambiar" id="lgCambiar" data-nl="Wijzigen">Cambiar</button>
+              </div>
+              <div class="lg-rechts" id="lgRechts">
+                <div class="lg-kop">
+                  <h2 id="lgTitel" tabindex="-1" data-nl="Jouw &lt;span class=&quot;fx&quot;&gt;gegevens&lt;/span&gt;">Tus <span class="fx">datos</span></h2>
+                  <span class="lg-stappen" id="lgStappen" role="img"></span>
+                  <button type="button" class="lg-x" id="lgDicht" aria-label="Cerrar" data-nl-label="Sluiten"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+                </div>
+              </div>
+            </div>
+          </dialog>
         </form>
       </div>
 
@@ -2198,10 +2325,10 @@ html.sok-open{overflow:hidden}
         </a>
       </div>
       <div class="success" id="success">
-        <h3>Gracias, ya tenemos todo lo que necesitamos.</h3>
-        <p id="successStudioLine">Normalmente recibirás tu boceto en un plazo de 24 horas.</p>
+        <h3 id="successKop" tabindex="-1" data-nl="Bedankt, we hebben alles wat we nodig hebben.">Gracias, ya tenemos todo lo que necesitamos.</h3>
+        <p id="successStudioLine" data-nl="Meestal krijg je je ontwerp binnen 24 uur.">Normalmente recibirás tu boceto en un plazo de 24 horas.</p>
         <p class="success-ref" id="successRef"></p>
-        <a class="success-ig" href="https://www.instagram.com/mediterranopilates/" target="_blank" rel="noopener">Síguenos en Instagram @mediterranopilates</a>
+        <a class="success-ig" href="https://www.instagram.com/mediterranopilates/" target="_blank" rel="noopener" data-nl="Volg ons op Instagram @mediterranopilates">Síguenos en Instagram @mediterranopilates</a>
       </div>
     </div>
   </div>
@@ -2271,6 +2398,7 @@ html.sok-open{overflow:hidden}
 <script>
 (function(){
   /* formulier */
+  var NL = new URLSearchParams(location.search).get('widget') === 'nl';
   var form = document.getElementById('lead-form');
   var success = document.getElementById('success');
   var wizardEl = document.getElementById('mockupWizard');
@@ -2278,24 +2406,34 @@ html.sok-open{overflow:hidden}
     e.preventDefault();
     var btn = form.querySelector('button[type=submit]');
     var originalBtnText = btn.textContent;
-    btn.disabled = true; btn.textContent = 'Enviando…';
+    var foutEl = document.getElementById('lgFout');
+    /* Melding boven de knop; alles wat ze invulde blijft staan. */
+    function mislukt(tekst){
+      btn.disabled=false; btn.textContent=originalBtnText;
+      foutEl.textContent = tekst + ' ';
+      var a = document.createElement('a'); a.href = 'mailto:hola@mediterranopilates.com'; a.textContent = 'hola@mediterranopilates.com';
+      foutEl.appendChild(a); foutEl.appendChild(document.createTextNode('.'));
+      foutEl.hidden = false; foutEl.scrollIntoView({block:'nearest'});
+    }
+    foutEl.hidden = true;
+    btn.disabled = true; btn.textContent = NL ? 'Versturen…' : 'Enviando…';
     var data = new FormData(form);
     fetch('/', {
       method:'POST',
       body: data
     }).then(function(r){
       if (r.ok){
-        if (wizardEl) wizardEl.style.display='none'; else form.style.display='none';
-        success.style.display='block';
         var studioName = (document.getElementById('estudio')||{}).value || '';
         var studioLine = document.getElementById('successStudioLine');
         if (studioLine && studioName){
-          studioLine.textContent = 'Ya estamos preparando una primera propuesta para ' + studioName + '. Normalmente la recibirás en un plazo de 24 horas.';
+          studioLine.textContent = NL ? 'We maken al een eerste voorstel voor ' + studioName + '. Meestal heb je het binnen 24 uur.' : 'Ya estamos preparando una primera propuesta para ' + studioName + '. Normalmente la recibirás en un plazo de 24 horas.';
         }
         var refEl = document.getElementById('successRef');
         var leadIdField = document.getElementById('lead_id_field');
-        if (refEl && leadIdField && leadIdField.value) refEl.textContent = 'Referencia: ' + leadIdField.value;
-        success.scrollIntoView({behavior:'smooth', block:'start'});
+        if (refEl && leadIdField && leadIdField.value) refEl.textContent = (NL ? 'Referentie: ' : 'Referencia: ') + leadIdField.value;
+        /* In de laag als die open is, anders op de pagina (zie de laag verderop). */
+        if (window.MP_LAAG) window.MP_LAAG.verstuurd();
+        else { if (wizardEl) wizardEl.style.display='none'; success.style.display='block'; success.scrollIntoView({behavior:'smooth', block:'start'}); }
         if (window.MP_CONSENT){
           if (typeof fbq === 'function') fbq('track','Lead');
           if (typeof gtag === 'function'){
@@ -2308,12 +2446,10 @@ html.sok-open{overflow:hidden}
           }
         }
       } else {
-        btn.disabled=false; btn.textContent=originalBtnText;
-        alert('No se ha podido enviar. Revisa los campos e inténtalo de nuevo, o escríbenos a hola@mediterranopilates.com');
+        mislukt(NL ? 'Versturen is niet gelukt. Controleer de velden en probeer het nog eens, of mail ons op' : 'No se ha podido enviar. Revisa los campos e inténtalo de nuevo, o escríbenos a');
       }
     }).catch(function(){
-      btn.disabled=false; btn.textContent=originalBtnText;
-      alert('No se ha podido enviar. Revisa tu conexión e inténtalo de nuevo, o escríbenos a hola@mediterranopilates.com');
+      mislukt(NL ? 'Versturen is niet gelukt. Controleer je verbinding en probeer het nog eens, of mail ons op' : 'No se ha podido enviar. Revisa tu conexión e inténtalo de nuevo, o escríbenos a');
     });
   });
 
@@ -2333,11 +2469,6 @@ html.sok-open{overflow:hidden}
 })();
 </script>
 
-<dialog class="soklaag" id="sokLaag">
-  <div class="soklaag-wacht" role="status"><i aria-hidden="true"></i><span id="sokWacht">Preparando tu calcetín</span></div>
-  <button type="button" class="soklaag-dicht" id="sokDicht" aria-label="Cerrar">×</button>
-</dialog>
-
 <!-- ============ MOCKUP WIZARD LOGICA ============ -->
 <script>
 (function(){
@@ -2355,7 +2486,7 @@ html.sok-open{overflow:hidden}
 
   var productGrid = document.getElementById('mwProductGrid');
   var productField = document.getElementById('productos_elegidos_field');
-  var sockOpts = document.getElementById('mwSockOpts');
+  var laag = null;
 
   function setCard(card, selected){
     card.classList.toggle('is-selected', selected);
@@ -2364,17 +2495,14 @@ html.sok-open{overflow:hidden}
     if (selected && idx === -1) state.products.push(val);
     if (!selected && idx > -1) state.products.splice(idx, 1);
     productField.value = state.products.join(', ');
-    if (sockOpts) sockOpts.hidden = state.products.indexOf('Calcetines antideslizantes') === -1;
-    var towelOpts = document.getElementById('mwTowelOpts');
-    if (towelOpts) towelOpts.hidden = state.products.indexOf('Toalla reformer Calma') === -1;
+    card.setAttribute('aria-pressed', selected ? 'true' : 'false');
+    if (laag) laag.anders();
   }
 
   productGrid.addEventListener('click', function(e){
     var card = e.target.closest('.mw-card');
     if (!card) return;
-    /* De sokkaart opent de widget; uitzetten kan in het blok eronder. */
-    if (card === sockCard && sok.werkt()){ setCard(card, true); sok.open(); }
-    else setCard(card, !card.classList.contains('is-selected'));
+    setCard(card, !card.classList.contains('is-selected'));
     track('mockup_product_selected', {product: card.getAttribute('data-product')});
   });
 
@@ -2385,8 +2513,7 @@ html.sok-open{overflow:hidden}
   if (form) form.addEventListener('submit', function(e){
     if (state.products.length === 0){
       e.preventDefault(); e.stopImmediatePropagation();
-      alert('Elige al menos un producto.');
-      productGrid.scrollIntoView({behavior:'smooth', block:'center'});
+      if (laag) laag.geenProduct();
     }
   }, true);
 
@@ -2440,8 +2567,9 @@ html.sok-open{overflow:hidden}
   var ALLOWED_EXT = ['png','jpg','jpeg','svg'];
   var ALLOWED_MIME = ['image/png','image/jpeg','image/svg+xml'];
   var MAX_BYTES = 7*1024*1024;
-  var ERR_FORMAT = 'Formato no admitido. Usa PNG, JPG o SVG.';
-  var ERR_SIZE = 'El archivo pesa demasiado (máx. 7 MB).';
+  var NL = new URLSearchParams(location.search).get('widget') === 'nl';
+  var ERR_FORMAT = NL ? 'Dit bestand lukt niet. Gebruik een PNG, JPG of SVG.' : 'Formato no admitido. Usa PNG, JPG o SVG.';
+  var ERR_SIZE = NL ? 'Het bestand is te groot (max. 7 MB).' : 'El archivo pesa demasiado (máx. 7 MB).';
 
   function showError(msg){ uploadError.textContent = msg; uploadError.hidden = false; }
   function clearError(){ uploadError.hidden = true; uploadError.textContent=''; }
@@ -2463,12 +2591,12 @@ html.sok-open{overflow:hidden}
       reader.readAsDataURL(file);
     } else { logoPreview.hidden = true; }
     track('mockup_logo_uploaded', {});
-    if (sok) sok.logoAnders();
+    if (laag) laag.logoAnders();
   }
   function wisLogo(){
     fileInput.value=''; state.logoFile=null;
     dzEmpty.hidden=false; dzFile.hidden=true; logoPreview.hidden=true; logoPreview.src='';
-    if (sok) sok.logoAnders();
+    if (laag) laag.logoAnders();
   }
 
   dropzone.addEventListener('click', function(e){
@@ -2496,89 +2624,182 @@ html.sok-open{overflow:hidden}
     wisLogo();
   });
 
-  /* ---------- Sokkenwidget van Brandloom ----------
-     Een iframe in een schermvullende laag. Hij meldt "gereed", "dicht", "klaar" en "beeld"; wij sturen
-     "stand" (het logo en het aantal uit dit formulier). Komt "gereed" niet binnen 8 seconden, dan
-     verschijnt het gewone kleurenblok en werkt het formulier zoals voorheen. */
-  var sok = (function(){
-    var NL = new URLSearchParams(location.search).get('widget') === 'nl';
+  /* ---------- Het formulier als één laag ----------
+     Stap 1 (producten) staat op de pagina. De knop opent een schermvullende laag met eerst de
+     sokkenwidget van Brandloom (iframe) en daarna de gegevens. De velden zijn die van dit formulier:
+     ze verhuizen alleen naar de laag, die er zelf ook in staat.
+     De widget meldt "gereed", "dicht", "klaar" en "beeld"; wij sturen "stand" (logo en aantal). Komt
+     "gereed" niet binnen 8 seconden, dan verschijnt het gewone kleurenblok bij de gegevens. */
+  laag = (function(){
     var LOKAAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
     var HERKOMST = LOKAAL ? 'http://localhost:' + (new URLSearchParams(location.search).get('poort') || '3000') : 'https://brandloom.cogenta.nl';
     var T = NL ? {
-      kop:'Ontwerp je <span class="fx">sok</span>', uitleg:'Kies kleur, stijl en zool en zie je logo meteen op de sok.', knop:'Ontwerp mijn sok',
-      klaar:'Zo wordt <span class="fx">jouw sok</span>', wijzig:'Wijzigen', uit:'Toch geen sokken', wacht:'Je sok wordt klaargezet', dicht:'Sluiten', naam:'Ontwerp je sok', beeld:'Jouw sok', tekst:'Tekst'
+      ontwerp:'Ontwerp mijn sok', door:'Doorgaan', verder:'Verder met mijn aanvraag', widget:'Ontwerp je sok', beeld:'Jouw sok', tekst:'Tekst', paar:' paar', stap:function(n,m){ return 'Stap ' + n + ' van ' + m; }, terug:'Terug naar de site'
     } : {
-      kop:'Diseña tu <span class="fx">calcetín</span>', uitleg:'Elige color, estilo y suela, y mira tu logo en el calcetín al momento.', knop:'Diseñar mi calcetín',
-      klaar:'Así será <span class="fx">tu calcetín</span>', wijzig:'Cambiar', uit:'Mejor sin calcetines', wacht:'Preparando tu calcetín', dicht:'Cerrar', naam:'Diseña tu calcetín', beeld:'Tu calcetín', tekst:'Texto'
+      ontwerp:'Diseñar mi calcetín', door:'Continuar', verder:'Seguir con mi solicitud', widget:'Diseña tu calcetín', beeld:'Tu calcetín', tekst:'Texto', paar:' pares', stap:function(n,m){ return 'Paso ' + n + ' de ' + m; }, terug:'Volver a la web'
     };
     var AANTAL = {meer:'Más de 200', onbekend:'Aún no lo sé'};
     var REGEL = /^Texto en el calcetín: ".*"(\r?\n)*/;
     var el = function(id){ return document.getElementById(id); };
-    var blok = el('sokBlok'), oud = el('mwSockOud'), knop = el('sokKnop'), lijst = el('sokKeuzes'), plaatje = el('sokBeeld');
-    var configVeld = el('sokconfig'), bericht = el('bericht'), chips = el('mwQtyChips'), aantalVeld = el('qtyWanted');
-    var laag = el('sokLaag'), iframe = null, klok = null, gereed = false, stuk = false;
-    var keuze = null, vanWidget = null, vulBezig = false, terugKnop = null;
-    var inGeschiedenis = false, wachtOpTerug = false, naTerug = null;
+    var doos = el('sokLaag'), datos = el('lgDatos'), rechts = el('lgRechts'), openKnop = el('lgOpen'), wacht = el('sokWacht'), dicht = el('sokDicht');
+    var configVeld = el('sokconfig'), bericht = el('bericht'), chips = el('mwQtyChips'), aantalVeld = el('qtyWanted'), insta = el('lgInsta');
+    var succes = el('success'), succesPlek = succes.parentNode;
+    var iframe = null, klok = null, gereed = false, stuk = false, verstuurd = false;
+    var keuze = null, vanWidget = null, vulBezig = false;
+    /* Waar ze is: [] = de pagina, ['sok'], ['sok','datos'] of ['datos']. Staat ook in de geschiedenis,
+       zodat de terugknop precies één stap teruggaat. */
+    var DEZE = String(Math.random()).slice(2), pad = [], laatst = null, wachtOpTerug = false, naTerug = null;
 
     configVeld.value = '';
-    el('sokKop').innerHTML = T.kop; el('sokUitleg').textContent = T.uitleg; knop.textContent = T.knop;
-    el('sokUit').textContent = T.uit; el('sokWacht').textContent = T.wacht;
-    el('sokDicht').setAttribute('aria-label', T.dicht); laag.setAttribute('aria-label', T.naam);
-    blok.hidden = false; oud.hidden = true;
+    if (NL){
+      Array.prototype.forEach.call(document.querySelectorAll('[data-nl]'), function(e){ e.innerHTML = e.getAttribute('data-nl'); });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-nl-placeholder]'), function(e){ e.placeholder = e.getAttribute('data-nl-placeholder'); });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-nl-label]'), function(e){ e.setAttribute('aria-label', e.getAttribute('data-nl-label')); });
+    }
+    rechts.appendChild(el('lgRest'));
+    openKnop.hidden = false;
 
-    function gekozen(){ return state.products.indexOf('Calcetines antideslizantes') > -1; }
+    function heeft(p){ return state.products.indexOf(p) > -1; }
+    function sokken(){ return heeft('Calcetines antideslizantes'); }
+    /* Haar sok komt uit de widget (en niet uit het kleurenblok). */
+    function eigenSok(){ return sokken() && !!keuze && !stuk; }
 
-    function stuurStand(){
-      if (!iframe || !gereed) return;
-      var a = aantalVeld.value;
-      iframe.contentWindow.postMessage({
-        bron:'brandloom-sok', soort:'stand', logo: state.logoFile || null,
-        aantal: a === AANTAL.meer ? 'meer' : a === AANTAL.onbekend ? 'onbekend' : a
-      }, HERKOMST);
+    /* ---- wat er op de gegevensstap staat ---- */
+    function regelIn(){
+      var sok = eigenSok(), logoErbij = !(sok && vanWidget && state.logoFile === vanWidget);
+      el('mwSockOpts').hidden = !(sokken() && stuk);
+      el('mwTowelOpts').hidden = !heeft('Toalla reformer Calma');
+      el('lgAantal').hidden = sok;
+      el('lgLogo').hidden = !logoErbij;
+      if (logoErbij) el('lgLogo').appendChild(insta); else el('lgMeer').appendChild(insta);
+      el('lgContactkop').hidden = sok && !logoErbij && !heeft('Toalla reformer Calma');
+      el('lgVervolg').hidden = !sokken();
+      openKnop.textContent = !sokken() ? T.door : keuze || laatst === 'datos' ? T.verder : stuk ? T.door : T.ontwerp;
+      if (state.products.length) el('lgKies').hidden = true;
+
+      datos.classList.toggle('is-los', !sok);
+      var plaat = el('lgSok');
+      plaat.hidden = !(sok && keuze.beeld);
+      if (!plaat.hidden){ plaat.src = keuze.beeld; plaat.alt = T.beeld; }
+      var andere = el('lgAndere'); andere.innerHTML = '';
+      Array.prototype.forEach.call(productGrid.querySelectorAll('.mw-card.is-selected'), function(k){
+        if (sok && k === sockCard) return;
+        var li = document.createElement('li'), img = document.createElement('img');
+        img.src = k.querySelector('img').getAttribute('src'); img.alt = ''; img.style.objectPosition = k.querySelector('img').style.objectPosition;
+        li.appendChild(img); li.appendChild(document.createTextNode(k.querySelector('.mw-card-label').textContent)); andere.appendChild(li);
+      });
+      var a = aantalVeld.value, chip = chips.querySelector('.is-selected');
+      var w = !sok ? [] : keuze.woorden.concat(keuze.tekst ? [T.tekst + ': ' + keuze.tekst] : [], !a ? [] : /^\d+$/.test(a) ? [a + T.paar] : a === AANTAL.meer && chip ? [chip.textContent + T.paar] : []);
+      /* Op een telefoon staan de andere producten niet als plaatje naast de sok, maar hier als woord. */
+      var los = Array.prototype.map.call(andere.children, function(li){ return li.textContent; });
+      var lijst = el('lgWoorden'); lijst.innerHTML = '';
+      w.concat(los).forEach(function(x, i){
+        var li = document.createElement('li'); li.textContent = x;
+        if (i >= w.length) li.className = 'is-product';
+        lijst.appendChild(li);
+      });
+      var n = sokken() && !stuk ? 3 : 2, stappen = el('lgStappen'); stappen.innerHTML = '';
+      for (var i = 1; i <= n; i++){ var s = document.createElement('i'); if (i === n) s.className = 'is-nu'; stappen.appendChild(s); }
+      stappen.setAttribute('aria-label', T.stap(n, n));
     }
 
+    /* ---- de laag en de geschiedenis ---- */
+    function toon(){
+      var stap = pad[pad.length - 1];
+      clearTimeout(klok);
+      if (!stap){
+        if (doos.open) doos.close();
+        document.documentElement.classList.remove('sok-open');
+        regelIn();
+        if (verstuurd){
+          /* Al verstuurd: het bedankje blijft op de pagina staan in plaats van het formulier. */
+          wizard.style.display = 'none'; succesPlek.appendChild(succes);
+          el('lgTerug') && el('lgTerug').remove();
+        } else openKnop.focus({preventScroll:true});
+        return;
+      }
+      laatst = stap;
+      if (!doos.open){ document.documentElement.classList.add('sok-open'); doos.showModal(); }
+      var sok = stap === 'sok';
+      if (sok) zetIframe();
+      if (iframe) iframe.hidden = !sok;
+      wacht.hidden = dicht.hidden = !sok || gereed;
+      datos.hidden = sok;
+      if (!sok){ regelIn(); rechts.scrollTop = datos.scrollTop = 0; el('lgTitel').focus({preventScroll:true}); }
+      else if (gereed){ stuurStand(); iframe.focus(); }
+    }
+    function stapNaar(stap){
+      pad = pad.concat(stap);
+      history.pushState({mpLaag:DEZE, pad:pad}, '');
+      toon();
+    }
     function open(){
       if (wachtOpTerug){ naTerug = open; return; }
-      if (laag.open || stuk) return;
-      terugKnop = document.activeElement;
-      document.documentElement.classList.add('sok-open');
-      laag.showModal();
-      history.pushState({sok:1}, ''); inGeschiedenis = true;
+      if (pad.length || verstuurd) return;
+      if (!state.products.length){ geenProduct(); return; }
+      if (!sokken() || stuk) stapNaar('datos');
+      else { var verder = keuze && laatst === 'datos'; stapNaar('sok'); if (verder) stapNaar('datos'); }
+    }
+    function sluit(){
+      if (!pad.length) return;
+      var n = pad.length; pad = [];
+      toon();
+      wachtOpTerug = true; history.go(-n);
+    }
+    window.addEventListener('popstate', function(e){
+      if (wachtOpTerug){ wachtOpTerug = false; var na = naTerug; naTerug = null; if (na) na(); return; }
+      var st = e.state && e.state.mpLaag === DEZE ? e.state.pad : [];
+      if (verstuurd && pad.length && st.length){ pad = st; sluit(); return; }
+      if (verstuurd && !pad.length) return;
+      if (st[0] === 'sok' && (stuk || !sokken())) st = st.length > 1 ? ['datos'] : [];
+      if (!pad.length && !st.length) return;
+      pad = st; toon();
+    });
+    doos.addEventListener('cancel', function(e){ if (e.target === doos){ e.preventDefault(); sluit(); } });
+    doos.addEventListener('close', function(){ if (pad.length) sluit(); });
+    dicht.addEventListener('click', sluit);
+    el('lgDicht').addEventListener('click', sluit);
+    openKnop.addEventListener('click', open);
+    /* "Cambiar" is één stap terug: naar de widget, of zonder widget naar de producten op de pagina. */
+    el('lgCambiar').addEventListener('click', function(){ if (pad.length > 1) history.back(); else sluit(); });
+
+    function geenProduct(){
+      if (pad.length) sluit();
+      el('lgKies').hidden = false;
+      productGrid.scrollIntoView({behavior:'smooth', block:'center'});
+    }
+
+    /* ---- de widget ---- */
+    function zetIframe(){
       if (!iframe){
         iframe = document.createElement('iframe');
-        iframe.title = T.naam;
+        iframe.title = T.widget;
+        iframe.className = 'is-wacht';
         iframe.referrerPolicy = 'origin';
-        iframe.src = HERKOMST + '/p/widget/mediterrano?taal=' + (NL ? 'nl' : 'es');
-        laag.insertBefore(iframe, laag.firstChild);
-        klok = setTimeout(vangnet, 8000);
-      } else if (gereed){ stuurStand(); iframe.focus(); }
-      else klok = setTimeout(vangnet, 8000);
+        iframe.src = HERKOMST + '/p/widget/mediterrano?taal=' + (NL ? 'nl' : 'es') + '&formulier=1';
+        doos.insertBefore(iframe, datos);
+      }
+      if (!gereed) klok = setTimeout(vangnet, 8000);
     }
-    function sluit(viaTerug, naar){
-      clearTimeout(klok);
-      if (!laag.open) return;
-      laag.close();
-      document.documentElement.classList.remove('sok-open');
-      if (inGeschiedenis && !viaTerug){ wachtOpTerug = true; history.back(); }
-      inGeschiedenis = false;
-      var f = naar || terugKnop;
-      if (f && f.focus) f.focus({preventScroll: !naar});
-      if (naar) blok.scrollIntoView({block:'center'});
-    }
-    window.addEventListener('popstate', function(){
-      if (wachtOpTerug){ wachtOpTerug = false; var na = naTerug; naTerug = null; if (na) na(); return; }
-      sluit(true);
-    });
-    laag.addEventListener('cancel', function(e){ e.preventDefault(); sluit(); });
-    el('sokDicht').addEventListener('click', function(){ sluit(); });
-
-    /* Widget niet bereikbaar: het gewone kleurenblok, en de kaart werkt weer als aan/uit. */
+    /* Widget niet bereikbaar: meteen door naar de gegevens, met het gewone kleurenblok. */
     function vangnet(){
       if (gereed) return;
       stuk = true;
       if (iframe){ iframe.remove(); iframe = null; }
-      blok.hidden = true; oud.hidden = false;
-      sluit(false, oud.querySelector('.mw-swatch'));
+      if (!pad.length) return;
+      pad = ['datos'];
+      history.replaceState({mpLaag:DEZE, pad:pad}, '');
+      toon();
+    }
+    function stuurStand(){
+      if (!iframe || !gereed) return;
+      var a = aantalVeld.value;
+      iframe.contentWindow.postMessage({
+        bron:'brandloom-sok', soort:'stand',
+        /* Koos ze een eigen tekst, dan blijft die op de sok staan, ook met een logo in het formulier. */
+        logo: keuze && keuze.tekst ? null : state.logoFile || null,
+        aantal: a === AANTAL.meer ? 'meer' : a === AANTAL.onbekend ? 'onbekend' : a
+      }, HERKOMST);
     }
 
     function zetChip(waarde){
@@ -2591,11 +2812,14 @@ html.sok-open{overflow:hidden}
     }
     function zetLogo(file){
       if (file){
-        if (file === state.logoFile) return;
-        vulBezig = true;
-        var dt = new DataTransfer(); dt.items.add(file); fileInput.files = dt.files;
-        handleFile(fileInput.files[0] || file);
-        vulBezig = false;
+        /* Hetzelfde bestand komt als kopie terug van de widget. */
+        var oud = state.logoFile;
+        if (!oud || oud.name !== file.name || oud.size !== file.size || oud.lastModified !== file.lastModified){
+          vulBezig = true;
+          var dt = new DataTransfer(); dt.items.add(file); fileInput.files = dt.files;
+          handleFile(fileInput.files[0] || file);
+          vulBezig = false;
+        }
         vanWidget = state.logoFile;
       } else if (vanWidget && state.logoFile === vanWidget){
         vulBezig = true; wisLogo(); vulBezig = false; vanWidget = null;
@@ -2604,25 +2828,16 @@ html.sok-open{overflow:hidden}
     /* Haar sok in de velden van het formulier. Zonder sokken gaat er niets van de widget mee. */
     function vul(){
       if (!keuze) return;
-      var mee = gekozen(), tekst = mee ? keuze.tekst : null;
+      var mee = eigenSok();
       configVeld.value = mee ? JSON.stringify(keuze.config) : '';
+      if (stuk) return;
       var staal = keuze.kleur.code && Array.prototype.filter.call(document.querySelectorAll('#mwSockColors .mw-swatch'), function(s){
         return s.getAttribute('data-color').toLowerCase().replace(/ /g,'-') === keuze.kleur.code;
       })[0];
       sockColor.value = !mee ? '' : keuze.kleur.code ? (staal ? staal.getAttribute('data-color') : keuze.kleur.naam) : 'Otro';
       customInput.value = mee && !keuze.kleur.code ? keuze.kleur.naam : '';
       el('sockTech').value = mee && keuze.techniek === 'geborduurd' ? 'Bordado' : 'Tejido';
-      zetTekst(tekst);
-    }
-    function toon(){
-      if (!keuze) return;
-      el('sokKop').innerHTML = T.klaar; el('sokUitleg').hidden = true;
-      if (keuze.beeld){ plaatje.src = keuze.beeld; plaatje.alt = T.beeld; plaatje.classList.remove('is-leeg'); }
-      lijst.innerHTML = ''; lijst.hidden = false;
-      keuze.woorden.concat(keuze.tekst ? [T.tekst + ': ' + keuze.tekst] : []).forEach(function(w){
-        var li = document.createElement('li'); li.textContent = w; lijst.appendChild(li);
-      });
-      knop.textContent = T.wijzig; knop.classList.add('is-klaar');
+      zetTekst(mee ? keuze.tekst : null);
     }
     function woorden(x){ return Array.isArray(x) ? x.filter(function(w){ return typeof w === 'string'; }).slice(0, 12) : []; }
     function beeldVan(x){ return typeof x === 'string' && /^data:image\/(jpeg|png);base64,/.test(x) ? x : null; }
@@ -2632,37 +2847,41 @@ html.sok-open{overflow:hidden}
       var d = e.data;
       if (!d || typeof d !== 'object' || d.bron !== 'brandloom-sok') return;
       if (d.soort === 'gereed'){
-        gereed = true; clearTimeout(klok); laag.classList.add('is-gereed');
-        stuurStand(); if (laag.open) iframe.focus();
+        gereed = true; clearTimeout(klok); iframe.classList.remove('is-wacht');
+        wacht.hidden = dicht.hidden = true;
+        stuurStand(); if (pad[pad.length - 1] === 'sok') iframe.focus();
       } else if (d.soort === 'dicht'){ sluit(); }
-      else if (d.soort === 'beeld' && keuze){ keuze.beeld = beeldVan(d.beeld) || keuze.beeld; toon(); }
-      else if (d.soort === 'klaar' && d.config && d.kleur){
+      else if (d.soort === 'beeld' && keuze){ keuze.beeld = beeldVan(d.beeld) || keuze.beeld; regelIn(); }
+      else if (d.soort === 'klaar' && d.config && d.kleur && pad[pad.length - 1] === 'sok'){
         keuze = {config:d.config, kleur:d.kleur, techniek:d.techniek, tekst: typeof d.tekst === 'string' ? d.tekst : null, beeld: beeldVan(d.beeld), woorden: woorden(d.woorden)};
-        if (sockCard && !gekozen()) setCard(sockCard, true);
         zetChip(AANTAL[d.aantalKeuze] || String(d.aantalKeuze || ''));
         zetLogo(d.logo instanceof File ? d.logo : null);
-        vul(); toon();
+        vul();
         track('sokwidget_klaar', {});
-        sluit(false, knop);
+        stapNaar('datos');
       }
     });
 
-    /* Verandert ze later het aantal of het logo in het formulier, dan loopt haar sok mee. */
-    chips.addEventListener('click', function(e){
-      if (!keuze || !e.target.closest('.mw-chip')) return;
-      var a = aantalVeld.value === AANTAL.meer ? '200' : aantalVeld.value;
-      if (/^\d+$/.test(a)) keuze.config.aantal = Number(a); else delete keuze.config.aantal;
-      vul();
-    });
-    knop.addEventListener('click', open);
-    el('sokUit').addEventListener('click', function(){ if (sockCard){ setCard(sockCard, false); vul(); sockCard.focus(); } });
-
     return {
-      open: open,
-      werkt: function(){ return !stuk; },
-      logoAnders: function(){ if (!vulBezig && keuze) stuurStand(); }
+      anders: function(){ vul(); regelIn(); },
+      geenProduct: geenProduct,
+      logoAnders: function(){ if (!vulBezig && keuze) stuurStand(); },
+      verstuurd: function(){
+        verstuurd = true;
+        var btn = document.createElement('button');
+        btn.type = 'button'; btn.id = 'lgTerug'; btn.className = 'lg-terug'; btn.textContent = T.terug;
+        btn.addEventListener('click', sluit);
+        succes.appendChild(btn); succes.style.display = 'block';
+        if (pad.length){
+          datos.classList.add('is-verstuurd'); rechts.appendChild(succes);
+          rechts.scrollTop = datos.scrollTop = 0; el('successKop').focus({preventScroll:true});
+        } else toon();
+      },
+      start: regelIn
     };
   })();
+  window.MP_LAAG = laag;
+  laag.start();
 
   function makeLeadId(){
     var y = new Date().getFullYear();
