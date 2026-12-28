@@ -2402,6 +2402,47 @@ html.sok-open{overflow:hidden}
   var form = document.getElementById('lead-form');
   var success = document.getElementById('success');
   var wizardEl = document.getElementById('mockupWizard');
+  var LOKAAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  var BRANDLOOM = LOKAAL ? 'http://localhost:' + (new URLSearchParams(location.search).get('poort') || '3000') : 'https://brandloom.cogenta.nl';
+  var MAX_LOGO = 3.9*1024*1024;
+
+  /* Een groot logo wordt kleiner nagetekend; Brandloom neemt per aanvraag zo'n 4 MB aan. */
+  function kleinLogo(file){
+    if (!file || !file.size || file.size <= MAX_LOGO) return Promise.resolve(file);
+    return new Promise(function(goed, fout){
+      var url = URL.createObjectURL(file), img = new Image();
+      img.onerror = function(){ URL.revokeObjectURL(url); fout(new Error('logo')); };
+      img.onload = function(){
+        var maten = [2400, 1600, 1000, 600];
+        (function probeer(i){
+          if (i >= maten.length){ URL.revokeObjectURL(url); return fout(new Error('logo')); }
+          var b = img.naturalWidth || 1000, h = img.naturalHeight || 1000, f = Math.min(1, maten[i]/Math.max(b,h));
+          var c = document.createElement('canvas'); c.width = Math.max(1, Math.round(b*f)); c.height = Math.max(1, Math.round(h*f));
+          c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+          c.toBlob(function(blob){
+            if (!blob || blob.size > MAX_LOGO) return probeer(i+1);
+            URL.revokeObjectURL(url);
+            goed(new File([blob], file.name.replace(/\.[^.]*$/, '') + '.png', {type:'image/png'}));
+          }, 'image/png');
+        })(0);
+      };
+      img.src = url;
+    });
+  }
+  /* Geeft het ordernummer, of een fout als Brandloom de aanvraag niet heeft aangenomen. */
+  function naarBrandloom(data){
+    return kleinLogo(data.get('logo')).then(function(logo){
+      var d = new FormData();
+      data.forEach(function(v, k){ if (k !== 'logo') d.append(k, v); });
+      if (logo && logo.size) d.append('logo', logo, logo.name);
+      var stop = window.AbortController ? new AbortController() : null;
+      var klok = setTimeout(function(){ if (stop) stop.abort(); }, 45000);
+      return fetch(BRANDLOOM + '/p/widget/mediterrano/aanvraag', { method:'POST', body:d, signal: stop ? stop.signal : undefined })
+        .then(function(r){ return r.json().then(function(j){ if (!r.ok || !j.ok) throw new Error(j.fout || r.status); return j.nummer || ''; }); })
+        .finally(function(){ clearTimeout(klok); });
+    });
+  }
+
   form.addEventListener('submit', function(e){
     e.preventDefault();
     var btn = form.querySelector('button[type=submit]');
@@ -2417,11 +2458,16 @@ html.sok-open{overflow:hidden}
     }
     foutEl.hidden = true;
     btn.disabled = true; btn.textContent = NL ? 'Versturen…' : 'Enviando…';
+    /* Rechtstreeks naar Brandloom. Netlify geeft een aanvraag soms laat of niet door en krijgt daarom
+       alleen een kopie; Brandloom herkent die aan lead_id. Lukt rechtstreeks niet, dan telt Netlify. */
     var data = new FormData(form);
-    fetch('/', {
-      method:'POST',
-      body: data
-    }).then(function(r){
+    var nummer = '';
+    function naarNetlify(){ return fetch('/', { method:'POST', body: data }); }
+    naarBrandloom(data).then(function(n){
+      nummer = n;
+      naarNetlify().catch(function(){});
+      return { ok: true };
+    }, naarNetlify).then(function(r){
       if (r.ok){
         var studioName = (document.getElementById('estudio')||{}).value || '';
         var studioLine = document.getElementById('successStudioLine');
@@ -2430,7 +2476,8 @@ html.sok-open{overflow:hidden}
         }
         var refEl = document.getElementById('successRef');
         var leadIdField = document.getElementById('lead_id_field');
-        if (refEl && leadIdField && leadIdField.value) refEl.textContent = (NL ? 'Referentie: ' : 'Referencia: ') + leadIdField.value;
+        var ref = nummer || (leadIdField && leadIdField.value);
+        if (refEl && ref) refEl.textContent = (NL ? 'Referentie: ' : 'Referencia: ') + ref;
         /* In de laag als die open is, anders op de pagina (zie de laag verderop). */
         if (window.MP_LAAG) window.MP_LAAG.verstuurd();
         else { if (wizardEl) wizardEl.style.display='none'; success.style.display='block'; success.scrollIntoView({behavior:'smooth', block:'start'}); }
