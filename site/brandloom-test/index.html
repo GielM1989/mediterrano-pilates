@@ -1449,6 +1449,33 @@ footer a{white-space:nowrap}
 .gA-tl{grid-template-columns:1fr;gap:16px;padding:20px 20px 22px}.gA-tl:before{left:38px;right:auto;top:40px;bottom:60px;border-top:none;border-left:2px dashed #D3C29E}
 .gA-tl li{padding-left:54px;min-height:38px}.gA-tl .n{position:absolute;left:0;top:0;margin:0}.gA-end{padding:16px 20px;align-items:flex-start}}
 .gm-b{color:var(--ochre);font-weight:800}</style>
+<style data-mp="sokwidget">
+/* Sokkenwidget van Brandloom (testpagina): het blok in het formulier en de schermvullende laag. */
+.sokblok{display:flex;align-items:center;gap:16px}
+.sokblok-beeld{flex:none;width:112px;height:112px;border-radius:14px;background:#fff;border:1px solid var(--line);object-fit:contain}
+.sokblok-beeld.is-leeg{object-fit:cover}
+.sokblok-tekst{flex:1;min-width:0}
+.sokblok .mw-q{margin:0 0 4px}
+.sokblok p{margin:0;font-size:.92rem;line-height:1.45;color:#5c5a50}
+.sokblok ul{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}
+.sokblok li{padding:4px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:.82rem;font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+.sokblok-knop{display:block;width:100%;min-height:52px;margin-top:16px;border:0;border-radius:999px;background:var(--terra-2);color:#fff;font:700 1.02rem 'Inter',sans-serif;cursor:pointer}
+.sokblok-knop:hover{background:#9c4825}
+.sokblok-knop.is-klaar{border:2px solid var(--terra-2);background:#fff;color:var(--terra-2)}
+.sokblok-knop:focus-visible,.sokblok-uit:focus-visible,.soklaag-dicht:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.sokblok-uit{display:block;min-height:44px;margin:4px auto -10px;padding:0 14px;border:0;background:none;color:#6b6a60;font:500 .86rem 'Inter',sans-serif;text-decoration:underline;cursor:pointer}
+@media (max-width:420px){.sokblok{align-items:flex-start;gap:12px}.sokblok-beeld{width:88px;height:88px}}
+.soklaag{position:fixed;inset:0;width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:0;border:0;background:var(--cream);overflow:hidden}
+.soklaag::backdrop{background:var(--cream)}
+.soklaag iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0}
+.soklaag.is-gereed iframe{opacity:1}
+.soklaag-wacht{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-weight:600;color:var(--green)}
+.soklaag-wacht i{width:34px;height:34px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--terra);animation:soklaag 1s linear infinite}
+@keyframes soklaag{to{transform:rotate(360deg)}}
+.soklaag-dicht{position:absolute;top:18px;right:18px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer}
+.soklaag.is-gereed .soklaag-wacht,.soklaag.is-gereed .soklaag-dicht{display:none}
+html.sok-open{overflow:hidden}
+</style>
 <style data-mp-lang7>/* 7 talen in de taalknop: compacter op smalle schermen, zodat de WhatsApp-knop in beeld blijft */@media (max-width:420px){html body .lang-switch{gap:0;padding:2px}html body .lang-switch a{padding:5px 4px;letter-spacing:0}}@media (max-width:359px){html body .lang-switch a{padding:5px 2px;font-size:.68rem}}</style>
 <style data-mp-navfit>/* menubalk desktop: knop "gratis mockup" en taalknop altijd volledig zichtbaar; menulinks wijken als de ruimte krap is */@media (min-width:940px){html body .nav-links{flex:1 1 0;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}html body .nav-links a{flex:none}html body .nav-inner>.lang-switch,html body .nav-inner>.nav-cta,html body .nav-inner>.brand-lockup{flex:none}}@media (min-width:940px) and (max-width:1599px){html body .lang-switch a{padding:5px 6px;letter-spacing:.02em}}@media (min-width:940px) and (max-width:1439px){html body .brand-tag{display:none}}</style>
 <style data-mp-lang8>/* 8 talen in de taalknop: nog compacter op smalle schermen, zodat de WhatsApp-knop in beeld blijft */@media (max-width:480px){html body .lang-switch{gap:0;padding:2px}html body .lang-switch a{padding:5px 3px;letter-spacing:0}}@media (max-width:374px){html body .lang-switch a{padding:5px 2px;font-size:.66rem}}@media (max-width:339px){html body .lang-switch a{padding:4px 1px;font-size:.62rem}}</style>
@@ -2008,6 +2035,7 @@ footer a{white-space:nowrap}
           <input type="hidden" name="language" value="es">
           <input type="hidden" name="lead_id" id="lead_id_field">
           <input type="hidden" name="productos_elegidos" id="productos_elegidos_field">
+          <input type="hidden" name="sokconfig" id="sokconfig">
           <p class="hidden-field" style="display:none"><label>No rellenar: <input name="bot-field"></label></p>
 
           <h3 class="mw-q" style="margin:0 0 6px">¿Qué productos quieres <span class="fx">personalizar</span>?</h3>
@@ -2036,6 +2064,20 @@ footer a{white-space:nowrap}
             </div>
 
           <div id="mwSockOpts" class="mw-sock-panel" hidden>
+              <!-- Sokkenwidget van Brandloom. Zonder script of zonder widget blijft het kleurenblok eronder staan. -->
+              <div id="sokBlok" hidden>
+                <div class="sokblok">
+                  <img class="sokblok-beeld is-leeg" id="sokBeeld" src="/images/product-sokken.jpg" width="112" height="112" alt="">
+                  <div class="sokblok-tekst">
+                    <h3 class="mw-q" id="sokKop">Diseña tu <span class="fx">calcetín</span></h3>
+                    <p id="sokUitleg"></p>
+                    <ul id="sokKeuzes" hidden></ul>
+                  </div>
+                </div>
+                <button type="button" class="sokblok-knop" id="sokKnop">Diseñar mi calcetín</button>
+                <button type="button" class="sokblok-uit" id="sokUit">Mejor sin calcetines</button>
+              </div>
+              <div id="mwSockOud">
               <h3 class="mw-q" style="margin:0 0 14px">El color de tus calcetines</h3>
               <div class="mw-color-grid" id="mwSockColors">
                 <button type="button" class="mw-swatch" data-color="Negro"><span class="mw-swatch-dot" style="--sw:#26241F"></span><span class="mw-swatch-label">Negro</span></button>
@@ -2056,6 +2098,7 @@ footer a{white-space:nowrap}
               <div class="mw-field-custom-color" id="mwCustomColor" hidden>
                 <label for="customColorInput">¿Qué color tienes en mente?</label>
                 <input type="text" id="customColorInput" name="color_otro" placeholder="Ej. terracota suave, lavanda…">
+              </div>
               </div>
               <input type="hidden" name="color_calcetin" id="sockColor">
 
@@ -2290,6 +2333,11 @@ footer a{white-space:nowrap}
 })();
 </script>
 
+<dialog class="soklaag" id="sokLaag">
+  <div class="soklaag-wacht" role="status"><i aria-hidden="true"></i><span id="sokWacht">Preparando tu calcetín</span></div>
+  <button type="button" class="soklaag-dicht" id="sokDicht" aria-label="Cerrar">×</button>
+</dialog>
+
 <!-- ============ MOCKUP WIZARD LOGICA ============ -->
 <script>
 (function(){
@@ -2324,7 +2372,9 @@ footer a{white-space:nowrap}
   productGrid.addEventListener('click', function(e){
     var card = e.target.closest('.mw-card');
     if (!card) return;
-    setCard(card, !card.classList.contains('is-selected'));
+    /* De sokkaart opent de widget; uitzetten kan in het blok eronder. */
+    if (card === sockCard && sok.werkt()){ setCard(card, true); sok.open(); }
+    else setCard(card, !card.classList.contains('is-selected'));
     track('mockup_product_selected', {product: card.getAttribute('data-product')});
   });
 
@@ -2413,6 +2463,12 @@ footer a{white-space:nowrap}
       reader.readAsDataURL(file);
     } else { logoPreview.hidden = true; }
     track('mockup_logo_uploaded', {});
+    if (sok) sok.logoAnders();
+  }
+  function wisLogo(){
+    fileInput.value=''; state.logoFile=null;
+    dzEmpty.hidden=false; dzFile.hidden=true; logoPreview.hidden=true; logoPreview.src='';
+    if (sok) sok.logoAnders();
   }
 
   dropzone.addEventListener('click', function(e){
@@ -2437,9 +2493,176 @@ footer a{white-space:nowrap}
   if (replaceBtn) replaceBtn.addEventListener('click', function(e){ e.stopPropagation(); fileInput.value=''; fileInput.click(); });
   if (removeBtn) removeBtn.addEventListener('click', function(e){
     e.stopPropagation();
-    fileInput.value=''; state.logoFile=null;
-    dzEmpty.hidden=false; dzFile.hidden=true; logoPreview.hidden=true; logoPreview.src='';
+    wisLogo();
   });
+
+  /* ---------- Sokkenwidget van Brandloom ----------
+     Een iframe in een schermvullende laag. Hij meldt "gereed", "dicht", "klaar" en "beeld"; wij sturen
+     "stand" (het logo en het aantal uit dit formulier). Komt "gereed" niet binnen 8 seconden, dan
+     verschijnt het gewone kleurenblok en werkt het formulier zoals voorheen. */
+  var sok = (function(){
+    var NL = new URLSearchParams(location.search).get('widget') === 'nl';
+    var LOKAAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+    var HERKOMST = LOKAAL ? 'http://localhost:' + (new URLSearchParams(location.search).get('poort') || '3000') : 'https://brandloom.cogenta.nl';
+    var T = NL ? {
+      kop:'Ontwerp je <span class="fx">sok</span>', uitleg:'Kies kleur, stijl en zool en zie je logo meteen op de sok.', knop:'Ontwerp mijn sok',
+      klaar:'Zo wordt <span class="fx">jouw sok</span>', wijzig:'Wijzigen', uit:'Toch geen sokken', wacht:'Je sok wordt klaargezet', dicht:'Sluiten', naam:'Ontwerp je sok', beeld:'Jouw sok', tekst:'Tekst'
+    } : {
+      kop:'Diseña tu <span class="fx">calcetín</span>', uitleg:'Elige color, estilo y suela, y mira tu logo en el calcetín al momento.', knop:'Diseñar mi calcetín',
+      klaar:'Así será <span class="fx">tu calcetín</span>', wijzig:'Cambiar', uit:'Mejor sin calcetines', wacht:'Preparando tu calcetín', dicht:'Cerrar', naam:'Diseña tu calcetín', beeld:'Tu calcetín', tekst:'Texto'
+    };
+    var AANTAL = {meer:'Más de 200', onbekend:'Aún no lo sé'};
+    var REGEL = /^Texto en el calcetín: ".*"(\r?\n)*/;
+    var el = function(id){ return document.getElementById(id); };
+    var blok = el('sokBlok'), oud = el('mwSockOud'), knop = el('sokKnop'), lijst = el('sokKeuzes'), plaatje = el('sokBeeld');
+    var configVeld = el('sokconfig'), bericht = el('bericht'), chips = el('mwQtyChips'), aantalVeld = el('qtyWanted');
+    var laag = el('sokLaag'), iframe = null, klok = null, gereed = false, stuk = false;
+    var keuze = null, vanWidget = null, vulBezig = false, terugKnop = null;
+    var inGeschiedenis = false, wachtOpTerug = false, naTerug = null;
+
+    configVeld.value = '';
+    el('sokKop').innerHTML = T.kop; el('sokUitleg').textContent = T.uitleg; knop.textContent = T.knop;
+    el('sokUit').textContent = T.uit; el('sokWacht').textContent = T.wacht;
+    el('sokDicht').setAttribute('aria-label', T.dicht); laag.setAttribute('aria-label', T.naam);
+    blok.hidden = false; oud.hidden = true;
+
+    function gekozen(){ return state.products.indexOf('Calcetines antideslizantes') > -1; }
+
+    function stuurStand(){
+      if (!iframe || !gereed) return;
+      var a = aantalVeld.value;
+      iframe.contentWindow.postMessage({
+        bron:'brandloom-sok', soort:'stand', logo: state.logoFile || null,
+        aantal: a === AANTAL.meer ? 'meer' : a === AANTAL.onbekend ? 'onbekend' : a
+      }, HERKOMST);
+    }
+
+    function open(){
+      if (wachtOpTerug){ naTerug = open; return; }
+      if (laag.open || stuk) return;
+      terugKnop = document.activeElement;
+      document.documentElement.classList.add('sok-open');
+      laag.showModal();
+      history.pushState({sok:1}, ''); inGeschiedenis = true;
+      if (!iframe){
+        iframe = document.createElement('iframe');
+        iframe.title = T.naam;
+        iframe.referrerPolicy = 'origin';
+        iframe.src = HERKOMST + '/p/widget/mediterrano?taal=' + (NL ? 'nl' : 'es');
+        laag.insertBefore(iframe, laag.firstChild);
+        klok = setTimeout(vangnet, 8000);
+      } else if (gereed){ stuurStand(); iframe.focus(); }
+      else klok = setTimeout(vangnet, 8000);
+    }
+    function sluit(viaTerug, naar){
+      clearTimeout(klok);
+      if (!laag.open) return;
+      laag.close();
+      document.documentElement.classList.remove('sok-open');
+      if (inGeschiedenis && !viaTerug){ wachtOpTerug = true; history.back(); }
+      inGeschiedenis = false;
+      var f = naar || terugKnop;
+      if (f && f.focus) f.focus({preventScroll: !naar});
+      if (naar) blok.scrollIntoView({block:'center'});
+    }
+    window.addEventListener('popstate', function(){
+      if (wachtOpTerug){ wachtOpTerug = false; var na = naTerug; naTerug = null; if (na) na(); return; }
+      sluit(true);
+    });
+    laag.addEventListener('cancel', function(e){ e.preventDefault(); sluit(); });
+    el('sokDicht').addEventListener('click', function(){ sluit(); });
+
+    /* Widget niet bereikbaar: het gewone kleurenblok, en de kaart werkt weer als aan/uit. */
+    function vangnet(){
+      if (gereed) return;
+      stuk = true;
+      if (iframe){ iframe.remove(); iframe = null; }
+      blok.hidden = true; oud.hidden = false;
+      sluit(false, oud.querySelector('.mw-swatch'));
+    }
+
+    function zetChip(waarde){
+      Array.prototype.forEach.call(chips.querySelectorAll('.mw-chip'), function(c){ c.classList.toggle('is-selected', c.getAttribute('data-qty') === waarde); });
+      aantalVeld.value = waarde;
+    }
+    function zetTekst(tekst){
+      var rest = bericht.value.replace(REGEL, '');
+      bericht.value = tekst ? 'Texto en el calcetín: "' + tekst.replace(/["\r\n]/g, "'") + '"' + (rest ? '\n' + rest : '') : rest;
+    }
+    function zetLogo(file){
+      if (file){
+        if (file === state.logoFile) return;
+        vulBezig = true;
+        var dt = new DataTransfer(); dt.items.add(file); fileInput.files = dt.files;
+        handleFile(fileInput.files[0] || file);
+        vulBezig = false;
+        vanWidget = state.logoFile;
+      } else if (vanWidget && state.logoFile === vanWidget){
+        vulBezig = true; wisLogo(); vulBezig = false; vanWidget = null;
+      }
+    }
+    /* Haar sok in de velden van het formulier. Zonder sokken gaat er niets van de widget mee. */
+    function vul(){
+      if (!keuze) return;
+      var mee = gekozen(), tekst = mee ? keuze.tekst : null;
+      configVeld.value = mee ? JSON.stringify(keuze.config) : '';
+      var staal = keuze.kleur.code && Array.prototype.filter.call(document.querySelectorAll('#mwSockColors .mw-swatch'), function(s){
+        return s.getAttribute('data-color').toLowerCase().replace(/ /g,'-') === keuze.kleur.code;
+      })[0];
+      sockColor.value = !mee ? '' : keuze.kleur.code ? (staal ? staal.getAttribute('data-color') : keuze.kleur.naam) : 'Otro';
+      customInput.value = mee && !keuze.kleur.code ? keuze.kleur.naam : '';
+      el('sockTech').value = mee && keuze.techniek === 'geborduurd' ? 'Bordado' : 'Tejido';
+      zetTekst(tekst);
+    }
+    function toon(){
+      if (!keuze) return;
+      el('sokKop').innerHTML = T.klaar; el('sokUitleg').hidden = true;
+      if (keuze.beeld){ plaatje.src = keuze.beeld; plaatje.alt = T.beeld; plaatje.classList.remove('is-leeg'); }
+      lijst.innerHTML = ''; lijst.hidden = false;
+      keuze.woorden.concat(keuze.tekst ? [T.tekst + ': ' + keuze.tekst] : []).forEach(function(w){
+        var li = document.createElement('li'); li.textContent = w; lijst.appendChild(li);
+      });
+      knop.textContent = T.wijzig; knop.classList.add('is-klaar');
+    }
+    function woorden(x){ return Array.isArray(x) ? x.filter(function(w){ return typeof w === 'string'; }).slice(0, 12) : []; }
+    function beeldVan(x){ return typeof x === 'string' && /^data:image\/(jpeg|png);base64,/.test(x) ? x : null; }
+
+    window.addEventListener('message', function(e){
+      if (!iframe || e.origin !== HERKOMST || e.source !== iframe.contentWindow) return;
+      var d = e.data;
+      if (!d || typeof d !== 'object' || d.bron !== 'brandloom-sok') return;
+      if (d.soort === 'gereed'){
+        gereed = true; clearTimeout(klok); laag.classList.add('is-gereed');
+        stuurStand(); if (laag.open) iframe.focus();
+      } else if (d.soort === 'dicht'){ sluit(); }
+      else if (d.soort === 'beeld' && keuze){ keuze.beeld = beeldVan(d.beeld) || keuze.beeld; toon(); }
+      else if (d.soort === 'klaar' && d.config && d.kleur){
+        keuze = {config:d.config, kleur:d.kleur, techniek:d.techniek, tekst: typeof d.tekst === 'string' ? d.tekst : null, beeld: beeldVan(d.beeld), woorden: woorden(d.woorden)};
+        if (sockCard && !gekozen()) setCard(sockCard, true);
+        zetChip(AANTAL[d.aantalKeuze] || String(d.aantalKeuze || ''));
+        zetLogo(d.logo instanceof File ? d.logo : null);
+        vul(); toon();
+        track('sokwidget_klaar', {});
+        sluit(false, knop);
+      }
+    });
+
+    /* Verandert ze later het aantal of het logo in het formulier, dan loopt haar sok mee. */
+    chips.addEventListener('click', function(e){
+      if (!keuze || !e.target.closest('.mw-chip')) return;
+      var a = aantalVeld.value === AANTAL.meer ? '200' : aantalVeld.value;
+      if (/^\d+$/.test(a)) keuze.config.aantal = Number(a); else delete keuze.config.aantal;
+      vul();
+    });
+    knop.addEventListener('click', open);
+    el('sokUit').addEventListener('click', function(){ if (sockCard){ setCard(sockCard, false); vul(); sockCard.focus(); } });
+
+    return {
+      open: open,
+      werkt: function(){ return !stuk; },
+      logoAnders: function(){ if (!vulBezig && keuze) stuurStand(); }
+    };
+  })();
 
   function makeLeadId(){
     var y = new Date().getFullYear();
