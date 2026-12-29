@@ -2538,22 +2538,41 @@
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mediterranopilates.com/fr/blog/chaussettes-pilates-reformer/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://mediterranopilates.com/it/blog/calze-pilates-reformer/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mediterranopilates.com/blog/calcetines-pilates-reformer/" />
   </url>
   <url>
     <loc>https://mediterranopilates.com/it/blog/calze-pilates-reformer/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mediterranopilates.com/fr/blog/chaussettes-pilates-reformer/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://mediterranopilates.com/it/blog/calze-pilates-reformer/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mediterranopilates.com/blog/calcetines-pilates-reformer/" />
   </url>
   <url>
     <loc>https://mediterranopilates.com/fr/blog/chaussettes-yoga-antiderapantes/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mediterranopilates.com/fr/blog/chaussettes-yoga-antiderapantes/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://mediterranopilates.com/it/blog/calze-yoga-antiscivolo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mediterranopilates.com/blog/calcetines-yoga-antideslizantes/" />
   </url>
   <url>
     <loc>https://mediterranopilates.com/it/blog/calze-yoga-antiscivolo/</loc>
     <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mediterranopilates.com/fr/blog/chaussettes-yoga-antiderapantes/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://mediterranopilates.com/it/blog/calze-yoga-antiscivolo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mediterranopilates.com/blog/calcetines-yoga-antideslizantes/" />
+  </url>
+  <!-- Artikelen reformer en yoga ES (2026-12-29) -->
+  <url>
+    <loc>https://mediterranopilates.com/blog/calcetines-pilates-reformer/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mediterranopilates.com/blog/calcetines-pilates-reformer/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mediterranopilates.com/fr/blog/chaussettes-pilates-reformer/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://mediterranopilates.com/it/blog/calze-pilates-reformer/" />
+  </url>
+  <url>
+    <loc>https://mediterranopilates.com/blog/calcetines-yoga-antideslizantes/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mediterranopilates.com/blog/calcetines-yoga-antideslizantes/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://mediterranopilates.com/fr/blog/chaussettes-yoga-antiderapantes/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://mediterranopilates.com/it/blog/calze-yoga-antiscivolo/" />
   </url>
