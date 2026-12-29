@@ -9,6 +9,11 @@ TPL="blog/calcetines-antideslizantes-para-pilates"
 IDX={"en":"/en/blog/","de":"/de/blog/","nl":"/nl/blog/","pt":"/pt/blog/","sv":"/sv/blogg/"}
 P="max-width:none;color:#4c554d;margin-bottom:18px"
 e=lambda t: html.escape(t,quote=False)
+MOB='<style>@media(max-width:600px){[data-mp-tbl] th,[data-mp-tbl] td{padding:8px 5px!important;font-size:.8rem;hyphens:auto}}</style>'
+def table(tb, h2style=' style="margin-top:44px"'):
+    th="".join(f'<th style="text-align:left;padding:10px 12px;border-bottom:2px solid var(--line)">{e(c)}</th>' for c in tb["cols"])
+    trs="".join("<tr>"+"".join(f'<td style="padding:10px 12px;border-bottom:1px solid var(--line);{"font-weight:700;" if j==0 else ""}">{e(c)}</td>' for j,c in enumerate(r))+"</tr>" for r in tb["rows"])
+    return (f'\n    <h2{h2style}>{e(tb["h2"])}</h2>\n    {MOB}\n    <div data-mp-tbl style="overflow-x:auto;margin-bottom:18px"><table style="width:100%;border-collapse:collapse;font-size:.95rem;background:#fff;border-radius:14px;color:#2a3a2f"><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table></div>\n')
 U={k:{"es":f"/blog/{ES[k]['slug']}/","fr":f"/fr/blog/{FR[k]['slug']}/","it":f"/it/blog/{IT[k]['slug']}/"} for k in ES}
 tpl=open(f"{S}/{TPL}/index.html",encoding="utf-8").read(); old="/"+TPL+"/"
 def alts(k): return "".join(f'<link rel="alternate" hreflang="{l}" href="{B}{U[k][l]}">\n' for l in ("es","fr","it"))
@@ -40,11 +45,14 @@ for k,a in ES.items():
     s=re.sub(r"<h1>[\s\S]*?</h1>",lambda m:f'<h1>{e(a["h1a"])} <span class="fx">{e(a["h1b"])}</span></h1>',s,count=1)
     s=re.sub(r'<p class="sub">[\s\S]*?</p>',lambda m:f'<p class="sub">{e(a["sub"])}</p>',s,count=1)
     s=re.sub(r'<time datetime="[^"]+">[^<]*</time>',f'<time datetime="{DATE}">{DATESTR}</time>',s,count=1)
-    links=" y ".join(f'<a href="{h}" style="color:var(--terra-2);text-decoration:underline">{e(t)}</a>' for t,h in a["links"])
+    _l=[f'<a href="{h}" style="color:var(--terra-2);text-decoration:underline">{e(t[0].lower()+t[1:])}</a>' for t,h in a["links"]]
+    links=", ".join(_l[:-1])+" y "+_l[-1]
     body=[f'    <p style="{P}">{e(a["intro"])}</p>\n']
     for i,(h2,t) in enumerate(a["sections"]):
         st="" if i==0 else ' style="margin-top:44px"'
         body.append(f'\n    <h2{st}>{e(h2)}</h2>\n    <p style="{P}">{e(t)}</p>\n')
+        tb=a.get("table")
+        if tb and tb["after"]==i: body.append(table(tb))
     body.append(f'\n    <p style="{P}">Para saber más: {links}.</p>\n')
     s=re.sub(r'(<section class="sheet cream art">\s*<div class="wrap"[^>]*>\n)[\s\S]*?(  </div>\n</section>)',lambda m:m.group(1)+"".join(body)+m.group(2),s,count=1)
     det="".join(f'      <details>\n        <summary><span class="qn">{i+1:02d}</span>{e(q)}</summary>\n        <p>{e(an)}</p>\n      </details>\n' for i,(q,an) in enumerate(a["faq"]))
@@ -92,7 +100,7 @@ for k,a in ES.items():
     if line not in s: s=s.replace(anchor,anchor+line,1); anchor=line
 open(p,"w",encoding="utf-8").write(s)
 # interne links
-LINKS=[("blog/calcetines-antideslizantes-para-pilates",f' Si das clases de reformer, lee también nuestra guía de <a href="{U["reformer"]["es"]}" style="color:var(--terra-2);text-decoration:underline">calcetines para pilates reformer</a>.'),
+LINKS=[
        ("merchandising-estudios-yoga",f' ¿Dudas sobre si tus alumnos necesitan calcetines? Lee nuestra guía de <a href="{U["yoga"]["es"]}" style="color:inherit;text-decoration:underline">calcetines de yoga antideslizantes</a>.')]
 for page,ins in LINKS:
     p=f"{S}/{page}/index.html"; s=open(p,encoding="utf-8").read()
